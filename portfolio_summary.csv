@@ -9,14 +9,14 @@ High Risk All,EOG,6.31,226.9,2.44,94.5,99.0
 High Risk All,XOM,5.92,240.8,2.85,80.8,90.5
 High Risk All,SCCO,5.75,192.7,1.96,130.1,99.9
 High Risk All,AMT,5.02,241.3,2.13,122.9,100.0
-Medium Risk All,ITUB4,35.5,124.8,2.76,25.9,54.4
-Medium Risk All,PG,16.56,290.9,3.04,40.9,41.0
-Medium Risk All,MMM,8.55,218.1,2.12,45.3,56.3
-Medium Risk All,SNY,7.18,133.1,2.56,34.5,59.3
-Medium Risk All,EMR,6.28,500.2,2.83,74.7,81.6
-Medium Risk All,ENGI11,5.99,214.2,4.65,35.6,69.5
-Medium Risk All,REGN,3.86,520.3,3.2,81.2,99.2
-Medium Risk All,XOM,2.76,240.8,2.85,80.8,90.5
+Medium Risk All,ITUB4,32.12,124.8,2.76,25.9,54.4
+Medium Risk All,PG,17.94,290.9,3.04,40.9,41.0
+Medium Risk All,REGN,10.61,520.3,3.2,81.2,99.2
+Medium Risk All,MMM,9.78,218.1,2.12,45.3,56.3
+Medium Risk All,EMR,5.63,500.2,2.83,74.7,81.6
+Medium Risk All,ENGI11,4.58,214.2,4.65,35.6,69.5
+Medium Risk All,EQTL3,4.14,109.3,2.92,41.5,73.7
+Medium Risk All,XOM,2.5,240.8,2.85,80.8,90.5
 Low Risk All,ITSA3,43.49,54.0,3.99,9.3,24.9
 Low Risk All,KO,13.66,30.9,2.83,24.2,22.6
 Low Risk All,ITUB4,6.51,124.8,2.76,25.9,54.4
@@ -27,16 +27,16 @@ Low Risk All,ENEV3,2.79,74.2,2.88,18.0,38.4
 Low Risk All,ENGI11,1.94,214.2,4.65,35.6,69.5
 High Risk Brazilian,ITUB4,50.0,124.8,2.76,25.9,54.4
 High Risk Brazilian,CSMG3,21.43,99.4,1.95,56.5,85.2
-High Risk Brazilian,ENGI11,9.14,214.2,4.65,35.6,69.5
-High Risk Brazilian,EQTL3,7.8,62.1,1.84,46.8,77.0
-Medium Risk Brazilian,ITSA3,28.26,54.0,3.99,9.3,24.9
-Medium Risk Brazilian,LEVE3,18.85,65.8,2.43,24.3,51.7
-Medium Risk Brazilian,ITUB4,15.73,124.8,2.76,25.9,54.4
-Medium Risk Brazilian,CSMG3,12.02,99.4,1.95,56.5,85.2
-Medium Risk Brazilian,CSAN3,5.22,33.8,3.25,9.4,26.7
-Medium Risk Brazilian,ENEV3,2.27,74.2,2.88,18.0,38.4
-Medium Risk Brazilian,ENGI11,1.73,214.2,4.65,35.6,69.5
-Medium Risk Brazilian,EQTL3,1.59,62.1,1.84,46.8,77.0
+High Risk Brazilian,ENGI11,8.74,214.2,4.65,35.6,69.5
+High Risk Brazilian,EQTL3,8.19,109.3,2.92,41.5,73.7
+Medium Risk Brazilian,ITSA3,28.88,54.0,3.99,9.3,24.9
+Medium Risk Brazilian,LEVE3,18.81,65.8,2.43,24.3,51.7
+Medium Risk Brazilian,ITUB4,15.0,124.8,2.76,25.9,54.4
+Medium Risk Brazilian,CSMG3,12.24,99.4,1.95,56.5,85.2
+Medium Risk Brazilian,CSAN3,5.69,33.8,3.25,9.4,26.7
+Medium Risk Brazilian,ENEV3,2.44,74.2,2.88,18.0,38.4
+Medium Risk Brazilian,ENGI11,1.76,214.2,4.65,35.6,69.5
+Medium Risk Brazilian,EQTL3,1.52,109.3,2.92,41.5,73.7
 Low Risk Brazilian,SANB4,18.94,35.5,2.37,10.7,26.4
 Low Risk Brazilian,GGBR3,17.67,55.8,2.33,16.0,26.7
 Low Risk Brazilian,ITSA3,17.54,54.0,3.99,9.3,24.9
@@ -86,8 +86,8 @@ High Risk International 3,REGN,20.0,520.3,3.2,81.2,99.2
 Medium Risk All 3,ENGI11,44.44,214.2,4.65,35.6,69.5
 Medium Risk All 3,EMR,33.33,500.2,2.83,74.7,81.6
 Medium Risk All 3,REGN,22.22,520.3,3.2,81.2,99.2
-Medium Risk Brazilian 3,ITUB4,63.64,124.8,2.76,25.9,54.4
-Medium Risk Brazilian 3,ENGI11,18.18,214.2,4.65,35.6,69.5
+Medium Risk Brazilian 3,ENGI11,33.64,214.2,4.65,35.6,69.5
+Medium Risk Brazilian 3,EQTL3,31.08,109.3,2.92,41.5,73.7
 Medium Risk International 3,EMR,37.5,500.2,2.83,74.7,81.6
 Medium Risk International 3,PG,37.5,290.9,3.04,40.9,41.0
 Medium Risk International 3,REGN,25.0,520.3,3.2,81.2,99.2
@@ -105,8 +105,8 @@ High Risk All 5,EMR,11.61,500.2,2.83,74.7,81.6
 High Risk All 5,AMT,9.82,241.3,2.13,122.9,100.0
 High Risk Brazilian 5,ITUB4,50.0,124.8,2.76,25.9,54.4
 High Risk Brazilian 5,CSMG3,21.43,99.4,1.95,56.5,85.2
-High Risk Brazilian 5,ENGI11,9.14,214.2,4.65,35.6,69.5
-High Risk Brazilian 5,EQTL3,7.8,62.1,1.84,46.8,77.0
+High Risk Brazilian 5,ENGI11,8.74,214.2,4.65,35.6,69.5
+High Risk Brazilian 5,EQTL3,8.19,109.3,2.92,41.5,73.7
 High Risk International 5,INTC,35.71,354.3,3.06,127.3,100.0
 High Risk International 5,XOM,28.57,240.8,2.85,80.8,90.5
 High Risk International 5,REGN,14.29,520.3,3.2,81.2,99.2
@@ -116,9 +116,9 @@ Medium Risk All 5,EMR,25.0,500.2,2.83,74.7,81.6
 Medium Risk All 5,PG,25.0,290.9,3.04,40.9,41.0
 Medium Risk All 5,ENGI11,16.67,214.2,4.65,35.6,69.5
 Medium Risk All 5,REGN,16.67,520.3,3.2,81.2,99.2
-Medium Risk Brazilian 5,ITSA3,47.61,54.0,3.99,9.3,24.9
-Medium Risk Brazilian 5,ITUB4,16.03,124.8,2.76,25.9,54.4
-Medium Risk Brazilian 5,ENGI11,7.21,214.2,4.65,35.6,69.5
+Medium Risk Brazilian 5,ITUB4,63.64,124.8,2.76,25.9,54.4
+Medium Risk Brazilian 5,ENGI11,6.47,214.2,4.65,35.6,69.5
+Medium Risk Brazilian 5,EQTL3,6.1,109.3,2.92,41.5,73.7
 Medium Risk International 5,XOM,33.33,240.8,2.85,80.8,90.5
 Medium Risk International 5,PG,25.0,290.9,3.04,40.9,41.0
 Medium Risk International 5,REGN,16.67,520.3,3.2,81.2,99.2
@@ -147,8 +147,8 @@ High Risk All 10,SCCO,5.75,192.7,1.96,130.1,99.9
 High Risk All 10,AMT,5.02,241.3,2.13,122.9,100.0
 High Risk Brazilian 10,ITUB4,50.0,124.8,2.76,25.9,54.4
 High Risk Brazilian 10,CSMG3,21.43,99.4,1.95,56.5,85.2
-High Risk Brazilian 10,ENGI11,9.14,214.2,4.65,35.6,69.5
-High Risk Brazilian 10,EQTL3,7.8,62.1,1.84,46.8,77.0
+High Risk Brazilian 10,ENGI11,8.74,214.2,4.65,35.6,69.5
+High Risk Brazilian 10,EQTL3,8.19,109.3,2.92,41.5,73.7
 High Risk International 10,PG,19.04,290.9,3.04,40.9,41.0
 High Risk International 10,XOM,14.02,240.8,2.85,80.8,90.5
 High Risk International 10,INTC,13.31,354.3,3.06,127.3,100.0
@@ -159,22 +159,22 @@ High Risk International 10,MMM,6.0,218.1,2.12,45.3,56.3
 High Risk International 10,EMR,4.93,500.2,2.83,74.7,81.6
 High Risk International 10,SCCO,4.17,192.7,1.96,130.1,99.9
 High Risk International 10,AMT,3.93,241.3,2.13,122.9,100.0
-Medium Risk All 10,ITUB4,35.5,124.8,2.76,25.9,54.4
-Medium Risk All 10,PG,16.56,290.9,3.04,40.9,41.0
-Medium Risk All 10,MMM,8.55,218.1,2.12,45.3,56.3
-Medium Risk All 10,SNY,7.18,133.1,2.56,34.5,59.3
-Medium Risk All 10,EMR,6.28,500.2,2.83,74.7,81.6
-Medium Risk All 10,ENGI11,5.99,214.2,4.65,35.6,69.5
-Medium Risk All 10,REGN,3.86,520.3,3.2,81.2,99.2
-Medium Risk All 10,XOM,2.76,240.8,2.85,80.8,90.5
-Medium Risk Brazilian 10,ITSA3,28.26,54.0,3.99,9.3,24.9
-Medium Risk Brazilian 10,LEVE3,18.85,65.8,2.43,24.3,51.7
-Medium Risk Brazilian 10,ITUB4,15.73,124.8,2.76,25.9,54.4
-Medium Risk Brazilian 10,CSMG3,12.02,99.4,1.95,56.5,85.2
-Medium Risk Brazilian 10,CSAN3,5.22,33.8,3.25,9.4,26.7
-Medium Risk Brazilian 10,ENEV3,2.27,74.2,2.88,18.0,38.4
-Medium Risk Brazilian 10,ENGI11,1.73,214.2,4.65,35.6,69.5
-Medium Risk Brazilian 10,EQTL3,1.59,62.1,1.84,46.8,77.0
+Medium Risk All 10,ITUB4,32.12,124.8,2.76,25.9,54.4
+Medium Risk All 10,PG,17.94,290.9,3.04,40.9,41.0
+Medium Risk All 10,REGN,10.61,520.3,3.2,81.2,99.2
+Medium Risk All 10,MMM,9.78,218.1,2.12,45.3,56.3
+Medium Risk All 10,EMR,5.63,500.2,2.83,74.7,81.6
+Medium Risk All 10,ENGI11,4.58,214.2,4.65,35.6,69.5
+Medium Risk All 10,EQTL3,4.14,109.3,2.92,41.5,73.7
+Medium Risk All 10,XOM,2.5,240.8,2.85,80.8,90.5
+Medium Risk Brazilian 10,ITSA3,28.88,54.0,3.99,9.3,24.9
+Medium Risk Brazilian 10,LEVE3,18.81,65.8,2.43,24.3,51.7
+Medium Risk Brazilian 10,ITUB4,15.0,124.8,2.76,25.9,54.4
+Medium Risk Brazilian 10,CSMG3,12.24,99.4,1.95,56.5,85.2
+Medium Risk Brazilian 10,CSAN3,5.69,33.8,3.25,9.4,26.7
+Medium Risk Brazilian 10,ENEV3,2.44,74.2,2.88,18.0,38.4
+Medium Risk Brazilian 10,ENGI11,1.76,214.2,4.65,35.6,69.5
+Medium Risk Brazilian 10,EQTL3,1.52,109.3,2.92,41.5,73.7
 Medium Risk International 10,INTC,20.25,354.3,3.06,127.3,100.0
 Medium Risk International 10,XOM,17.89,240.8,2.85,80.8,90.5
 Medium Risk International 10,EMR,11.65,500.2,2.83,74.7,81.6
@@ -213,7 +213,7 @@ Low Risk International 10,PG,3.47,290.9,3.04,40.9,41.0
 Low Risk International 10,REGN,2.9,520.3,3.2,81.2,99.2
 High Risk All 20,ITUB4,17.38,124.8,2.76,25.9,54.4
 High Risk All 20,PG,11.34,290.9,3.04,40.9,41.0
-High Risk All 20,EQTL3,9.49,62.1,1.84,46.8,77.0
+High Risk All 20,EQTL3,9.49,109.3,2.92,41.5,73.7
 High Risk All 20,REGN,7.84,520.3,3.2,81.2,99.2
 High Risk All 20,INTC,7.84,354.3,3.06,127.3,100.0
 High Risk All 20,MS,6.72,144.6,1.87,114.0,99.7
@@ -229,10 +229,10 @@ High Risk All 20,EMR,1.19,500.2,2.83,74.7,81.6
 High Risk All 20,SCCO,1.07,192.7,1.96,130.1,99.9
 High Risk All 20,NUE,0.88,74.6,1.74,145.9,100.0
 High Risk Brazilian 20,ITUB4,50.0,124.8,2.76,25.9,54.4
-High Risk Brazilian 20,UNIP6,13.09,31.5,1.21,73.6,99.4
-High Risk Brazilian 20,ENGI11,8.61,214.2,4.65,35.6,69.5
-High Risk Brazilian 20,CSMG3,8.34,99.4,1.95,56.5,85.2
-High Risk Brazilian 20,EQTL3,7.05,62.1,1.84,46.8,77.0
+High Risk Brazilian 20,UNIP6,13.21,31.5,1.21,73.6,99.4
+High Risk Brazilian 20,CSMG3,8.22,99.4,1.95,56.5,85.2
+High Risk Brazilian 20,ENGI11,8.2,214.2,4.65,35.6,69.5
+High Risk Brazilian 20,EQTL3,7.46,109.3,2.92,41.5,73.7
 High Risk International 20,PG,19.13,290.9,3.04,40.9,41.0
 High Risk International 20,EOG,12.61,226.9,2.44,94.5,99.0
 High Risk International 20,INTC,12.57,354.3,3.06,127.3,100.0
@@ -246,35 +246,35 @@ High Risk International 20,NUE,2.26,74.6,1.74,145.9,100.0
 High Risk International 20,SCCO,2.15,192.7,1.96,130.1,99.9
 High Risk International 20,EMR,1.94,500.2,2.83,74.7,81.6
 High Risk International 20,AMT,1.87,241.3,2.13,122.9,100.0
-Medium Risk All 20,ITSA3,28.47,54.0,3.99,9.3,24.9
-Medium Risk All 20,CSMG3,8.12,99.4,1.95,56.5,85.2
-Medium Risk All 20,KO,8.01,30.9,2.83,24.2,22.6
-Medium Risk All 20,ITUB4,7.57,124.8,2.76,25.9,54.4
-Medium Risk All 20,REGN,6.66,520.3,3.2,81.2,99.2
-Medium Risk All 20,LEVE3,4.95,65.8,2.43,24.3,51.7
-Medium Risk All 20,INTC,4.8,354.3,3.06,127.3,100.0
-Medium Risk All 20,CSAN3,4.76,33.8,3.25,9.4,26.7
-Medium Risk All 20,SNY,3.64,133.1,2.56,34.5,59.3
-Medium Risk All 20,MMM,2.67,218.1,2.12,45.3,56.3
-Medium Risk All 20,PG,2.32,290.9,3.04,40.9,41.0
-Medium Risk All 20,EMR,2.03,500.2,2.83,74.7,81.6
-Medium Risk All 20,EOG,1.53,226.9,2.44,94.5,99.0
-Medium Risk All 20,ENEV3,1.4,74.2,2.88,18.0,38.4
-Medium Risk All 20,EQTL3,1.29,62.1,1.84,46.8,77.0
-Medium Risk All 20,ENGI11,1.17,214.2,4.65,35.6,69.5
-Medium Risk All 20,XOM,0.91,240.8,2.85,80.8,90.5
-Medium Risk All 20,JD,0.16,21.8,1.91,24.5,60.1
-Medium Risk Brazilian 20,ITSA3,22.19,54.0,3.99,9.3,24.9
-Medium Risk Brazilian 20,SANB4,13.82,35.5,2.37,10.7,26.4
-Medium Risk Brazilian 20,GGBR3,12.6,55.8,2.33,16.0,26.7
-Medium Risk Brazilian 20,LEVE3,12.53,65.8,2.43,24.3,51.7
-Medium Risk Brazilian 20,ITUB4,7.73,124.8,2.76,25.9,54.4
-Medium Risk Brazilian 20,CSMG3,6.14,99.4,1.95,56.5,85.2
-Medium Risk Brazilian 20,ALUP3,5.87,36.1,2.26,14.1,28.4
-Medium Risk Brazilian 20,CSAN3,3.6,33.8,3.25,9.4,26.7
-Medium Risk Brazilian 20,ENEV3,1.52,74.2,2.88,18.0,38.4
-Medium Risk Brazilian 20,ENGI11,1.22,214.2,4.65,35.6,69.5
-Medium Risk Brazilian 20,EQTL3,1.05,62.1,1.84,46.8,77.0
+Medium Risk All 20,ITSA3,28.46,54.0,3.99,9.3,24.9
+Medium Risk All 20,CSMG3,8.16,99.4,1.95,56.5,85.2
+Medium Risk All 20,KO,7.61,30.9,2.83,24.2,22.6
+Medium Risk All 20,ITUB4,7.33,124.8,2.76,25.9,54.4
+Medium Risk All 20,REGN,7.04,520.3,3.2,81.2,99.2
+Medium Risk All 20,LEVE3,5.44,65.8,2.43,24.3,51.7
+Medium Risk All 20,INTC,4.97,354.3,3.06,127.3,100.0
+Medium Risk All 20,CSAN3,4.7,33.8,3.25,9.4,26.7
+Medium Risk All 20,SNY,3.25,133.1,2.56,34.5,59.3
+Medium Risk All 20,MMM,2.73,218.1,2.12,45.3,56.3
+Medium Risk All 20,PG,2.24,290.9,3.04,40.9,41.0
+Medium Risk All 20,EMR,2.02,500.2,2.83,74.7,81.6
+Medium Risk All 20,ENEV3,1.79,74.2,2.88,18.0,38.4
+Medium Risk All 20,EOG,1.6,226.9,2.44,94.5,99.0
+Medium Risk All 20,ENGI11,1.11,214.2,4.65,35.6,69.5
+Medium Risk All 20,EQTL3,1.05,109.3,2.92,41.5,73.7
+Medium Risk All 20,XOM,0.96,240.8,2.85,80.8,90.5
+Medium Risk All 20,JD,0.15,21.8,1.91,24.5,60.1
+Medium Risk Brazilian 20,ITSA3,22.37,54.0,3.99,9.3,24.9
+Medium Risk Brazilian 20,SANB4,14.13,35.5,2.37,10.7,26.4
+Medium Risk Brazilian 20,GGBR3,12.58,55.8,2.33,16.0,26.7
+Medium Risk Brazilian 20,LEVE3,11.99,65.8,2.43,24.3,51.7
+Medium Risk Brazilian 20,ITUB4,7.5,124.8,2.76,25.9,54.4
+Medium Risk Brazilian 20,CSMG3,6.28,99.4,1.95,56.5,85.2
+Medium Risk Brazilian 20,ALUP3,5.64,36.1,2.26,14.1,28.4
+Medium Risk Brazilian 20,CSAN3,4.41,33.8,3.25,9.4,26.7
+Medium Risk Brazilian 20,ENEV3,1.6,74.2,2.88,18.0,38.4
+Medium Risk Brazilian 20,ENGI11,1.21,214.2,4.65,35.6,69.5
+Medium Risk Brazilian 20,EQTL3,1.01,109.3,2.92,41.5,73.7
 Medium Risk International 20,INTC,16.26,354.3,3.06,127.3,100.0
 Medium Risk International 20,XOM,13.57,240.8,2.85,80.8,90.5
 Medium Risk International 20,MS,11.21,144.6,1.87,114.0,99.7
@@ -304,21 +304,21 @@ Low Risk All 20,ENEV3,1.01,74.2,2.88,18.0,38.4
 Low Risk All 20,ENGI11,0.78,214.2,4.65,35.6,69.5
 Low Risk All 20,MMM,0.36,218.1,2.12,45.3,56.3
 Low Risk All 20,BRKM6,0.14,8.7,1.78,12.7,45.7
-Low Risk Brazilian 20,ABEV3,12.53,2.5,0.36,9.3,20.9
-Low Risk Brazilian 20,SANB4,12.3,35.5,2.37,10.7,26.4
-Low Risk Brazilian 20,ITSA3,10.01,54.0,3.99,9.3,24.9
-Low Risk Brazilian 20,LEVE3,5.11,65.8,2.43,24.3,51.7
-Low Risk Brazilian 20,KLBN4,3.86,4.2,1.84,2.0,7.2
-Low Risk Brazilian 20,BRKM6,3.86,8.7,1.78,12.7,45.7
-Low Risk Brazilian 20,EALT4,3.86,2.0,1.35,11.5,33.1
-Low Risk Brazilian 20,ALUP3,3.28,36.1,2.26,14.1,28.4
-Low Risk Brazilian 20,ITUB4,3.02,124.8,2.76,25.9,54.4
-Low Risk Brazilian 20,CSAN3,1.92,33.8,3.25,9.4,26.7
-Low Risk Brazilian 20,BBDC4,1.6,6.7,0.55,19.8,56.3
-Low Risk Brazilian 20,RAIL3,1.33,2.9,0.34,14.8,36.0
-Low Risk Brazilian 20,GGBR3,0.86,55.8,2.33,16.0,26.7
-Low Risk Brazilian 20,ENEV3,0.76,74.2,2.88,18.0,38.4
-Low Risk Brazilian 20,ENGI11,0.61,214.2,4.65,35.6,69.5
+Low Risk Brazilian 20,ITSA3,13.82,54.0,3.99,9.3,24.9
+Low Risk Brazilian 20,SANB4,11.9,35.5,2.37,10.7,26.4
+Low Risk Brazilian 20,ABEV3,11.84,2.5,0.36,9.3,20.9
+Low Risk Brazilian 20,LEVE3,5.81,65.8,2.43,24.3,51.7
+Low Risk Brazilian 20,KLBN4,3.79,4.2,1.84,2.0,7.2
+Low Risk Brazilian 20,BRKM6,3.79,8.7,1.78,12.7,45.7
+Low Risk Brazilian 20,EALT4,3.79,2.0,1.35,11.5,33.1
+Low Risk Brazilian 20,ALUP3,3.75,36.1,2.26,14.1,28.4
+Low Risk Brazilian 20,ITUB4,3.61,124.8,2.76,25.9,54.4
+Low Risk Brazilian 20,CSAN3,2.37,33.8,3.25,9.4,26.7
+Low Risk Brazilian 20,GGBR3,1.29,55.8,2.33,16.0,26.7
+Low Risk Brazilian 20,RAIL3,1.21,2.9,0.34,14.8,36.0
+Low Risk Brazilian 20,ENEV3,0.84,74.2,2.88,18.0,38.4
+Low Risk Brazilian 20,ENGI11,0.64,214.2,4.65,35.6,69.5
+Low Risk Brazilian 20,EQTL3,0.53,109.3,2.92,41.5,73.7
 Low Risk International 20,BBD,21.13,7.7,1.95,5.3,19.6
 Low Risk International 20,MMM,10.95,218.1,2.12,45.3,56.3
 Low Risk International 20,BSBR,8.01,2.8,0.83,5.3,14.1
@@ -363,19 +363,19 @@ Sector Finances International,BSBR,25.8,2.8,0.83,5.3,14.1
 Sector Finances International,BRK-A,25.8,-100.0,0.42,199.9,100.0
 Sector Finances International,SCHW,13.7,12.4,0.64,32.8,71.3
 Sector Finances International,MS,8.9,144.6,1.87,114.0,99.7
-Sector Energy All,CSAN3,16.76,33.8,3.25,9.4,26.7
-Sector Energy All,ENEV3,16.76,74.2,2.88,18.0,38.4
-Sector Energy All,ENGI11,11.64,214.2,4.65,35.6,69.5
-Sector Energy All,EQTL3,11.21,62.1,1.84,46.8,77.0
-Sector Energy All,XOM,4.23,240.8,2.85,80.8,90.5
-Sector Energy All,EOG,3.41,226.9,2.44,94.5,99.0
-Sector Energy All,AEP,2.14,68.1,1.45,68.8,95.5
+Sector Energy All,CSAN3,16.95,33.8,3.25,9.4,26.7
+Sector Energy All,ENEV3,16.95,74.2,2.88,18.0,38.4
+Sector Energy All,ENGI11,10.78,214.2,4.65,35.6,69.5
+Sector Energy All,EQTL3,10.58,109.3,2.92,41.5,73.7
+Sector Energy All,XOM,4.6,240.8,2.85,80.8,90.5
+Sector Energy All,EOG,3.69,226.9,2.44,94.5,99.0
+Sector Energy All,AEP,2.22,68.1,1.45,68.8,95.5
 Sector Energy All,ALUP3,0.34,36.1,2.26,14.1,28.4
-Sector Energy Brazilian,CSAN3,18.4,33.8,3.25,9.4,26.7
-Sector Energy Brazilian,ALUP3,13.48,36.1,2.26,14.1,28.4
-Sector Energy Brazilian,ENEV3,5.34,74.2,2.88,18.0,38.4
-Sector Energy Brazilian,ENGI11,4.26,214.2,4.65,35.6,69.5
-Sector Energy Brazilian,EQTL3,3.34,62.1,1.84,46.8,77.0
+Sector Energy Brazilian,CSAN3,18.47,33.8,3.25,9.4,26.7
+Sector Energy Brazilian,ALUP3,13.16,36.1,2.26,14.1,28.4
+Sector Energy Brazilian,ENEV3,5.52,74.2,2.88,18.0,38.4
+Sector Energy Brazilian,ENGI11,3.93,214.2,4.65,35.6,69.5
+Sector Energy Brazilian,EQTL3,3.51,109.3,2.92,41.5,73.7
 Sector Energy International,CIG,24.58,2.7,1.26,2.2,6.3
 Sector Energy International,PBR,24.58,3.5,0.43,17.2,57.1
 Sector Energy International,XOM,12.24,240.8,2.85,80.8,90.5
@@ -419,14 +419,14 @@ Momentum All,EOG,7.22,226.9,2.44,94.5,99.0
 Momentum All,XOM,6.51,240.8,2.85,80.8,90.5
 Momentum All,EMR,5.6,500.2,2.83,74.7,81.6
 Momentum All,AMT,3.19,241.3,2.13,122.9,100.0
-Momentum Brazilian,ITSA3,16.56,54.0,3.99,9.3,24.9
-Momentum Brazilian,GGBR3,11.75,55.8,2.33,16.0,26.7
-Momentum Brazilian,LEVE3,8.04,65.8,2.43,24.3,51.7
-Momentum Brazilian,ENEV3,6.44,74.2,2.88,18.0,38.4
-Momentum Brazilian,ENGI11,5.21,214.2,4.65,35.6,69.5
-Momentum Brazilian,ITUB4,5.11,124.8,2.76,25.9,54.4
-Momentum Brazilian,EQTL3,4.43,62.1,1.84,46.8,77.0
-Momentum Brazilian,CSMG3,3.9,99.4,1.95,56.5,85.2
+Momentum Brazilian,ITSA3,17.78,54.0,3.99,9.3,24.9
+Momentum Brazilian,GGBR3,12.31,55.8,2.33,16.0,26.7
+Momentum Brazilian,LEVE3,7.75,65.8,2.43,24.3,51.7
+Momentum Brazilian,ENEV3,6.52,74.2,2.88,18.0,38.4
+Momentum Brazilian,ITUB4,5.32,124.8,2.76,25.9,54.4
+Momentum Brazilian,ENGI11,4.95,214.2,4.65,35.6,69.5
+Momentum Brazilian,EQTL3,4.17,109.3,2.92,41.5,73.7
+Momentum Brazilian,CSMG3,4.12,99.4,1.95,56.5,85.2
 Momentum International,PG,21.43,290.9,3.04,40.9,41.0
 Momentum International,XOM,12.31,240.8,2.85,80.8,90.5
 Momentum International,EOG,10.74,226.9,2.44,94.5,99.0
@@ -459,22 +459,22 @@ Mean Reversion International,PLD,10.54,-98.8,0.52,112.0,99.7
 Mean Reversion International,AMGN,8.46,-28.0,1.2,67.7,92.0
 Mean Reversion International,TSLA,4.8,-99.9,-0.26,125.3,100.0
 Mean Reversion International,TSM,3.96,-100.0,-1.18,146.8,100.0
-Quality All,CSAN3,14.72,33.8,3.25,9.4,26.7
-Quality All,ITSA3,14.19,54.0,3.99,9.3,24.9
-Quality All,PG,11.21,290.9,3.04,40.9,41.0
-Quality All,ENEV3,10.99,74.2,2.88,18.0,38.4
-Quality All,ENGI11,9.22,214.2,4.65,35.6,69.5
-Quality All,XOM,4.72,240.8,2.85,80.8,90.5
-Quality All,INTC,2.64,354.3,3.06,127.3,100.0
-Quality All,REGN,2.62,520.3,3.2,81.2,99.2
-Quality Brazilian,SANB4,12.86,35.5,2.37,10.7,26.4
-Quality Brazilian,CSAN3,12.48,33.8,3.25,9.4,26.7
-Quality Brazilian,ITSA3,10.41,54.0,3.99,9.3,24.9
-Quality Brazilian,GGBR3,8.41,55.8,2.33,16.0,26.7
-Quality Brazilian,LEVE3,5.77,65.8,2.43,24.3,51.7
-Quality Brazilian,ENEV3,5.0,74.2,2.88,18.0,38.4
-Quality Brazilian,ENGI11,4.0,214.2,4.65,35.6,69.5
-Quality Brazilian,ITUB4,3.23,124.8,2.76,25.9,54.4
+Quality All,CSAN3,15.09,33.8,3.25,9.4,26.7
+Quality All,ITSA3,14.63,54.0,3.99,9.3,24.9
+Quality All,PG,10.6,290.9,3.04,40.9,41.0
+Quality All,ENEV3,9.52,74.2,2.88,18.0,38.4
+Quality All,ENGI11,7.51,214.2,4.65,35.6,69.5
+Quality All,EQTL3,7.17,109.3,2.92,41.5,73.7
+Quality All,REGN,2.6,520.3,3.2,81.2,99.2
+Quality All,INTC,2.56,354.3,3.06,127.3,100.0
+Quality Brazilian,SANB4,14.89,35.5,2.37,10.7,26.4
+Quality Brazilian,CSAN3,14.53,33.8,3.25,9.4,26.7
+Quality Brazilian,ITSA3,12.87,54.0,3.99,9.3,24.9
+Quality Brazilian,LEVE3,6.41,65.8,2.43,24.3,51.7
+Quality Brazilian,ENEV3,5.47,74.2,2.88,18.0,38.4
+Quality Brazilian,ENGI11,3.99,214.2,4.65,35.6,69.5
+Quality Brazilian,ITUB4,3.61,124.8,2.76,25.9,54.4
+Quality Brazilian,EQTL3,3.41,109.3,2.92,41.5,73.7
 Quality International,PG,17.88,290.9,3.04,40.9,41.0
 Quality International,KO,17.88,30.9,2.83,24.2,22.6
 Quality International,SNY,16.63,133.1,2.56,34.5,59.3
@@ -493,11 +493,11 @@ Value All,MMM,6.0,218.1,2.12,45.3,56.3
 Value All,REGN,5.33,520.3,3.2,81.2,99.2
 Value All,INTC,5.2,354.3,3.06,127.3,100.0
 Value All,EMR,3.39,500.2,2.83,74.7,81.6
-Value Brazilian,ITSA3,7.18,54.0,3.99,9.3,24.9
-Value Brazilian,GGBR3,4.96,55.8,2.33,16.0,26.7
-Value Brazilian,ENEV3,3.26,74.2,2.88,18.0,38.4
-Value Brazilian,ENGI11,2.38,214.2,4.65,35.6,69.5
-Value Brazilian,ITUB4,2.07,124.8,2.76,25.9,54.4
+Value Brazilian,ITSA3,9.96,54.0,3.99,9.3,24.9
+Value Brazilian,ENEV3,3.96,74.2,2.88,18.0,38.4
+Value Brazilian,ENGI11,2.66,214.2,4.65,35.6,69.5
+Value Brazilian,ITUB4,2.61,124.8,2.76,25.9,54.4
+Value Brazilian,EQTL3,2.45,109.3,2.92,41.5,73.7
 Value International,PG,19.84,290.9,3.04,40.9,41.0
 Value International,SNY,18.65,133.1,2.56,34.5,59.3
 Value International,INTC,9.62,354.3,3.06,127.3,100.0
@@ -517,14 +517,14 @@ Growth All,EOG,7.34,226.9,2.44,94.5,99.0
 Growth All,XOM,6.55,240.8,2.85,80.8,90.5
 Growth All,EMR,5.58,500.2,2.83,74.7,81.6
 Growth All,AMT,3.24,241.3,2.13,122.9,100.0
-Growth Brazilian,ITSA3,16.56,54.0,3.99,9.3,24.9
-Growth Brazilian,GGBR3,11.75,55.8,2.33,16.0,26.7
-Growth Brazilian,LEVE3,8.04,65.8,2.43,24.3,51.7
-Growth Brazilian,ENEV3,6.44,74.2,2.88,18.0,38.4
-Growth Brazilian,ENGI11,5.21,214.2,4.65,35.6,69.5
-Growth Brazilian,ITUB4,5.11,124.8,2.76,25.9,54.4
-Growth Brazilian,EQTL3,4.43,62.1,1.84,46.8,77.0
-Growth Brazilian,CSMG3,3.9,99.4,1.95,56.5,85.2
+Growth Brazilian,ITSA3,17.78,54.0,3.99,9.3,24.9
+Growth Brazilian,GGBR3,12.31,55.8,2.33,16.0,26.7
+Growth Brazilian,LEVE3,7.75,65.8,2.43,24.3,51.7
+Growth Brazilian,ENEV3,6.52,74.2,2.88,18.0,38.4
+Growth Brazilian,ITUB4,5.32,124.8,2.76,25.9,54.4
+Growth Brazilian,ENGI11,4.95,214.2,4.65,35.6,69.5
+Growth Brazilian,EQTL3,4.17,109.3,2.92,41.5,73.7
+Growth Brazilian,CSMG3,4.12,99.4,1.95,56.5,85.2
 Growth International,PG,19.84,290.9,3.04,40.9,41.0
 Growth International,SNY,18.65,133.1,2.56,34.5,59.3
 Growth International,INTC,9.62,354.3,3.06,127.3,100.0
@@ -619,31 +619,31 @@ Swing Trading International,SCHW,5.87,12.4,0.64,32.8,71.3
 Swing Trading International,INTC,5.8,354.3,3.06,127.3,100.0
 Swing Trading International,REGN,5.8,520.3,3.2,81.2,99.2
 Swing Trading International,EOG,5.66,226.9,2.44,94.5,99.0
-Risk Parity All,CSAN3,11.54,33.8,3.25,9.4,26.7
-Risk Parity All,KO,11.54,30.9,2.83,24.2,22.6
-Risk Parity All,SANB4,10.1,35.5,2.37,10.7,26.4
-Risk Parity All,ITSA3,9.44,54.0,3.99,9.3,24.9
-Risk Parity All,PG,6.8,290.9,3.04,40.9,41.0
-Risk Parity All,ENEV3,5.72,74.2,2.88,18.0,38.4
-Risk Parity All,ENGI11,5.14,214.2,4.65,35.6,69.5
-Risk Parity All,SNY,4.1,133.1,2.56,34.5,59.3
-Risk Parity All,ITUB4,3.8,124.8,2.76,25.9,54.4
-Risk Parity All,XOM,3.6,240.8,2.85,80.8,90.5
-Risk Parity All,REGN,2.29,520.3,3.2,81.2,99.2
-Risk Parity All,INTC,1.97,354.3,3.06,127.3,100.0
+Risk Parity All,CSAN3,11.05,33.8,3.25,9.4,26.7
+Risk Parity All,KO,11.05,30.9,2.83,24.2,22.6
+Risk Parity All,SANB4,11.05,35.5,2.37,10.7,26.4
+Risk Parity All,PG,9.48,290.9,3.04,40.9,41.0
+Risk Parity All,ITSA3,9.41,54.0,3.99,9.3,24.9
+Risk Parity All,ENEV3,5.07,74.2,2.88,18.0,38.4
+Risk Parity All,ENGI11,4.34,214.2,4.65,35.6,69.5
+Risk Parity All,EQTL3,3.94,109.3,2.92,41.5,73.7
+Risk Parity All,XOM,3.81,240.8,2.85,80.8,90.5
+Risk Parity All,ITUB4,3.45,124.8,2.76,25.9,54.4
+Risk Parity All,REGN,2.42,520.3,3.2,81.2,99.2
+Risk Parity All,INTC,1.95,354.3,3.06,127.3,100.0
 Risk Parity All,EMR,0.89,500.2,2.83,74.7,81.6
-Risk Parity Brazilian,KLBN4,11.61,4.2,1.84,2.0,7.2
-Risk Parity Brazilian,BRKM6,11.61,8.7,1.78,12.7,45.7
-Risk Parity Brazilian,ALUP3,8.95,36.1,2.26,14.1,28.4
-Risk Parity Brazilian,SANB4,7.09,35.5,2.37,10.7,26.4
-Risk Parity Brazilian,CSAN3,5.71,33.8,3.25,9.4,26.7
-Risk Parity Brazilian,ITSA3,5.71,54.0,3.99,9.3,24.9
-Risk Parity Brazilian,GGBR3,4.17,55.8,2.33,16.0,26.7
-Risk Parity Brazilian,LEVE3,2.86,65.8,2.43,24.3,51.7
-Risk Parity Brazilian,ENEV3,2.45,74.2,2.88,18.0,38.4
-Risk Parity Brazilian,ENGI11,1.91,214.2,4.65,35.6,69.5
-Risk Parity Brazilian,ITUB4,1.72,124.8,2.76,25.9,54.4
-Risk Parity Brazilian,CSMG3,1.36,99.4,1.95,56.5,85.2
+Risk Parity Brazilian,KLBN4,10.99,4.2,1.84,2.0,7.2
+Risk Parity Brazilian,BRKM6,10.99,8.7,1.78,12.7,45.7
+Risk Parity Brazilian,ALUP3,10.59,36.1,2.26,14.1,28.4
+Risk Parity Brazilian,CSAN3,6.61,33.8,3.25,9.4,26.7
+Risk Parity Brazilian,SANB4,6.61,35.5,2.37,10.7,26.4
+Risk Parity Brazilian,ITSA3,5.98,54.0,3.99,9.3,24.9
+Risk Parity Brazilian,GGBR3,4.92,55.8,2.33,16.0,26.7
+Risk Parity Brazilian,LEVE3,2.95,65.8,2.43,24.3,51.7
+Risk Parity Brazilian,ENEV3,2.4,74.2,2.88,18.0,38.4
+Risk Parity Brazilian,ENGI11,1.84,214.2,4.65,35.6,69.5
+Risk Parity Brazilian,ITUB4,1.6,124.8,2.76,25.9,54.4
+Risk Parity Brazilian,EQTL3,1.52,109.3,2.92,41.5,73.7
 Risk Parity International,PG,14.5,290.9,3.04,40.9,41.0
 Risk Parity International,KO,14.5,30.9,2.83,24.2,22.6
 Risk Parity International,BBD,14.5,7.7,1.95,5.3,19.6
@@ -674,17 +674,17 @@ Max Sharpe All,AMZN,1.33,-60.4,0.15,143.3,100.0
 Max Sharpe All,CAT,0.67,-77.2,0.28,102.1,97.5
 Max Sharpe All,ADI,0.67,-100.0,-3.24,123.8,100.0
 Max Sharpe Brazilian,ALUP11,14.0,-89.9,-0.64,24.0,50.2
-Max Sharpe Brazilian,ENGI11,12.5,214.2,4.65,35.6,69.5
 Max Sharpe Brazilian,GGBR3,12.5,55.8,2.33,16.0,26.7
+Max Sharpe Brazilian,EQTL3,12.5,109.3,2.92,41.5,73.7
+Max Sharpe Brazilian,ENGI11,12.5,214.2,4.65,35.6,69.5
 Max Sharpe Brazilian,CSAN3,11.19,33.8,3.25,9.4,26.7
 Max Sharpe Brazilian,ENEV3,10.94,74.2,2.88,18.0,38.4
-Max Sharpe Brazilian,BRKM6,10.49,8.7,1.78,12.7,45.7
 Max Sharpe Brazilian,BBDC4,8.42,6.7,0.55,19.8,56.3
 Max Sharpe Brazilian,CSMG3,8.06,99.4,1.95,56.5,85.2
-Max Sharpe Brazilian,EQTL3,6.39,62.1,1.84,46.8,77.0
-Max Sharpe Brazilian,ABEV3,2.18,2.5,0.36,9.3,20.9
+Max Sharpe Brazilian,BRKM6,5.89,8.7,1.78,12.7,45.7
 Max Sharpe Brazilian,CYRE3,0.67,0.1,0.14,28.8,64.5
 Max Sharpe Brazilian,EALT4,0.67,2.0,1.35,11.5,33.1
+Max Sharpe Brazilian,ABEV3,0.67,2.5,0.36,9.3,20.9
 Max Sharpe International,EMR,9.99,500.2,2.83,74.7,81.6
 Max Sharpe International,INTC,9.33,354.3,3.06,127.3,100.0
 Max Sharpe International,XOM,9.33,240.8,2.85,80.8,90.5
@@ -720,25 +720,25 @@ Min Variance All,CAT,3.88,-77.2,0.28,102.1,97.5
 Min Variance All,NFLX,3.62,72.5,1.62,120.3,100.0
 Min Variance All,NUE,3.38,74.6,1.74,145.9,100.0
 Min Variance All,AMZN,2.1,-60.4,0.15,143.3,100.0
+Min Variance Brazilian,EQTL3,12.5,109.3,2.92,41.5,73.7
 Min Variance Brazilian,ENGI11,12.5,214.2,4.65,35.6,69.5
-Min Variance Brazilian,LEVE3,11.21,65.8,2.43,24.3,51.7
 Min Variance Brazilian,ENEV3,10.94,74.2,2.88,18.0,38.4
-Min Variance Brazilian,GGBR3,10.75,55.8,2.33,16.0,26.7
+Min Variance Brazilian,LEVE3,10.49,65.8,2.43,24.3,51.7
+Min Variance Brazilian,GGBR3,10.12,55.8,2.33,16.0,26.7
 Min Variance Brazilian,CSMG3,8.06,99.4,1.95,56.5,85.2
-Min Variance Brazilian,SANB4,7.16,35.5,2.37,10.7,26.4
-Min Variance Brazilian,EQTL3,6.39,62.1,1.84,46.8,77.0
-Min Variance Brazilian,ITSA4,5.48,21.5,2.71,10.5,29.1
+Min Variance Brazilian,SANB4,6.85,35.5,2.37,10.7,26.4
 Min Variance Brazilian,ITUB4,5.16,124.8,2.76,25.9,54.4
-Min Variance Brazilian,BRKM6,3.7,8.7,1.78,12.7,45.7
+Min Variance Brazilian,ITSA4,4.76,21.5,2.71,10.5,29.1
 Min Variance Brazilian,VALE3,3.5,6.8,0.7,92.8,99.1
+Min Variance Brazilian,BRKM6,3.05,8.7,1.78,12.7,45.7
 Min Variance Brazilian,UNIP6,2.63,31.5,1.21,73.6,99.4
-Min Variance Brazilian,EALT4,2.43,2.0,1.35,11.5,33.1
-Min Variance Brazilian,ALUP11,2.21,-89.9,-0.64,24.0,50.2
-Min Variance Brazilian,BBDC4,1.99,6.7,0.55,19.8,56.3
-Min Variance Brazilian,RAIL3,1.58,2.9,0.34,14.8,36.0
+Min Variance Brazilian,ALUP11,2.16,-89.9,-0.64,24.0,50.2
+Min Variance Brazilian,EALT4,1.77,2.0,1.35,11.5,33.1
+Min Variance Brazilian,BBDC4,1.34,6.7,0.55,19.8,56.3
 Min Variance Brazilian,CYRE3,1.0,0.1,0.14,28.8,64.5
-Min Variance Brazilian,RADL3,0.67,-8.6,0.28,22.8,55.0
-Min Variance Brazilian,SIMH3,0.61,6.1,0.72,24.0,58.3
+Min Variance Brazilian,RAIL3,0.79,2.9,0.34,14.8,36.0
+Min Variance Brazilian,SIMH3,0.5,6.1,0.72,24.0,58.3
+Min Variance Brazilian,RADL3,0.5,-8.6,0.28,22.8,55.0
 Min Variance International,TXN,7.0,-68.3,0.38,145.0,100.0
 Min Variance International,MELI,7.0,-100.0,-0.57,130.9,95.7
 Min Variance International,SCCO,7.0,192.7,1.96,130.1,99.9
@@ -765,7 +765,7 @@ Max Diversification All,BRK-A,7.95,-100.0,0.42,199.9,100.0
 Max Diversification All,CAT,7.07,-77.2,0.28,102.1,97.5
 Max Diversification All,BSBR,5.12,2.8,0.83,5.3,14.1
 Max Diversification All,ABEV3,5.12,2.5,0.36,9.3,20.9
-Max Diversification All,BBD,5.1,7.7,1.95,5.3,19.6
+Max Diversification All,BBD,5.11,7.7,1.95,5.3,19.6
 Max Diversification All,BRKM6,5.1,8.7,1.78,12.7,45.7
 Max Diversification All,BBDC4,5.08,6.7,0.55,19.8,56.3
 Max Diversification All,AEP,4.74,68.1,1.45,68.8,95.5
@@ -773,18 +773,18 @@ Max Diversification All,AMT,4.39,241.3,2.13,122.9,100.0
 Max Diversification All,ALUP11,4.05,-89.9,-0.64,24.0,50.2
 Max Diversification All,AEM,3.45,-6.4,1.23,120.9,100.0
 Max Diversification All,AMGN,3.17,-28.0,1.2,67.7,92.0
-Max Diversification Brazilian,ABEV3,10.11,2.5,0.36,9.3,20.9
-Max Diversification Brazilian,CYRE3,10.11,0.1,0.14,28.8,64.5
-Max Diversification Brazilian,EALT4,10.11,2.0,1.35,11.5,33.1
-Max Diversification Brazilian,BRKM6,7.96,8.7,1.78,12.7,45.7
-Max Diversification Brazilian,BBDC4,5.66,6.7,0.55,19.8,56.3
-Max Diversification Brazilian,EQTL3,5.07,62.1,1.84,46.8,77.0
-Max Diversification Brazilian,CSAN3,4.39,33.8,3.25,9.4,26.7
-Max Diversification Brazilian,CSMG3,4.29,99.4,1.95,56.5,85.2
-Max Diversification Brazilian,ENEV3,4.08,74.2,2.88,18.0,38.4
-Max Diversification Brazilian,GGBR3,4.0,55.8,2.33,16.0,26.7
-Max Diversification Brazilian,ENGI11,3.53,214.2,4.65,35.6,69.5
-Max Diversification Brazilian,ALUP11,0.34,-89.9,-0.64,24.0,50.2
+Max Diversification Brazilian,ABEV3,9.98,2.5,0.36,9.3,20.9
+Max Diversification Brazilian,CYRE3,9.98,0.1,0.14,28.8,64.5
+Max Diversification Brazilian,EALT4,9.98,2.0,1.35,11.5,33.1
+Max Diversification Brazilian,BRKM6,9.38,8.7,1.78,12.7,45.7
+Max Diversification Brazilian,BBDC4,6.39,6.7,0.55,19.8,56.3
+Max Diversification Brazilian,CSAN3,4.48,33.8,3.25,9.4,26.7
+Max Diversification Brazilian,CSMG3,4.38,99.4,1.95,56.5,85.2
+Max Diversification Brazilian,ENEV3,4.15,74.2,2.88,18.0,38.4
+Max Diversification Brazilian,GGBR3,4.09,55.8,2.33,16.0,26.7
+Max Diversification Brazilian,ENGI11,3.57,214.2,4.65,35.6,69.5
+Max Diversification Brazilian,EQTL3,3.33,109.3,2.92,41.5,73.7
+Max Diversification Brazilian,ALUP11,0.35,-89.9,-0.64,24.0,50.2
 Max Diversification International,AMZN,13.89,-60.4,0.15,143.3,100.0
 Max Diversification International,NUE,13.13,74.6,1.74,145.9,100.0
 Max Diversification International,NFLX,11.97,72.5,1.62,120.3,100.0
@@ -806,8 +806,8 @@ Concentrated All,INTC,20.0,354.3,3.06,127.3,100.0
 Concentrated All,EMR,20.0,500.2,2.83,74.7,81.6
 Concentrated All,PG,20.0,290.9,3.04,40.9,41.0
 Concentrated Brazilian,ENGI11,20.0,214.2,4.65,35.6,69.5
-Concentrated Brazilian,ITSA3,20.0,54.0,3.99,9.3,24.9
 Concentrated Brazilian,ITUB4,20.0,124.8,2.76,25.9,54.4
+Concentrated Brazilian,ITSA3,20.0,54.0,3.99,9.3,24.9
 Concentrated International,REGN,20.0,520.3,3.2,81.2,99.2
 Concentrated International,EMR,20.0,500.2,2.83,74.7,81.6
 Concentrated International,INTC,20.0,354.3,3.06,127.3,100.0
@@ -828,30 +828,30 @@ Mega Diversified All,REGN,5.6,520.3,3.2,81.2,99.2
 Mega Diversified All,NFLX,3.16,72.5,1.62,120.3,100.0
 Mega Diversified All,NUE,2.83,74.6,1.74,145.9,100.0
 Mega Diversified All,BRK-A,2.8,-100.0,0.42,199.9,100.0
-Mega Diversified All,TSLA,2.8,-99.9,-0.26,125.3,100.0
 Mega Diversified All,SLB,2.8,71.4,1.42,125.4,100.0
-Mega Diversified All,PLD,2.8,-98.8,0.52,112.0,99.7
 Mega Diversified All,HAL,2.8,-11.7,0.43,110.2,100.0
+Mega Diversified All,ADI,2.8,-100.0,-3.24,123.8,100.0
 Mega Diversified All,VALE3,2.8,6.8,0.7,92.8,99.1
 Mega Diversified All,CAT,2.8,-77.2,0.28,102.1,97.5
-Mega Diversified All,ADI,2.8,-100.0,-3.24,123.8,100.0
+Mega Diversified All,PLD,2.8,-98.8,0.52,112.0,99.7
+Mega Diversified All,TSLA,2.8,-99.9,-0.26,125.3,100.0
 Mega Diversified All,TSM,2.46,-100.0,-1.18,146.8,100.0
 Mega Diversified All,AMZN,1.12,-60.4,0.15,143.3,100.0
 Mega Diversified All,LRCX,0.5,-100.0,-2.01,136.2,100.0
 Mega Diversified Brazilian,ENGI11,12.5,214.2,4.65,35.6,69.5
-Mega Diversified Brazilian,LEVE3,10.99,65.8,2.43,24.3,51.7
-Mega Diversified Brazilian,ENEV3,10.94,74.2,2.88,18.0,38.4
-Mega Diversified Brazilian,GGBR3,10.41,55.8,2.33,16.0,26.7
-Mega Diversified Brazilian,ITSA3,9.34,54.0,3.99,9.3,24.9
+Mega Diversified Brazilian,ENEV3,10.9,74.2,2.88,18.0,38.4
+Mega Diversified Brazilian,EQTL3,10.79,109.3,2.92,41.5,73.7
+Mega Diversified Brazilian,LEVE3,10.22,65.8,2.43,24.3,51.7
+Mega Diversified Brazilian,GGBR3,9.75,55.8,2.33,16.0,26.7
+Mega Diversified Brazilian,ITSA3,8.62,54.0,3.99,9.3,24.9
 Mega Diversified Brazilian,CSMG3,7.92,99.4,1.95,56.5,85.2
-Mega Diversified Brazilian,EQTL3,6.39,62.1,1.84,46.8,77.0
-Mega Diversified Brazilian,SANB4,6.33,35.5,2.37,10.7,26.4
-Mega Diversified Brazilian,CSAN3,5.47,33.8,3.25,9.4,26.7
+Mega Diversified Brazilian,SANB4,5.61,35.5,2.37,10.7,26.4
 Mega Diversified Brazilian,ITUB4,5.16,124.8,2.76,25.9,54.4
+Mega Diversified Brazilian,CSAN3,4.73,33.8,3.25,9.4,26.7
 Mega Diversified Brazilian,VALE3,2.8,6.8,0.7,92.8,99.1
 Mega Diversified Brazilian,UNIP6,2.63,31.5,1.21,73.6,99.4
-Mega Diversified Brazilian,ALUP11,2.15,-89.9,-0.64,24.0,50.2
-Mega Diversified Brazilian,BRKM6,1.47,8.7,1.78,12.7,45.7
+Mega Diversified Brazilian,ALUP11,2.11,-89.9,-0.64,24.0,50.2
+Mega Diversified Brazilian,BRKM6,0.76,8.7,1.78,12.7,45.7
 Mega Diversified Brazilian,RADL3,0.5,-8.6,0.28,22.8,55.0
 Mega Diversified Brazilian,SIMH3,0.5,6.1,0.72,24.0,58.3
 Mega Diversified Brazilian,BBDC4,0.5,6.7,0.55,19.8,56.3
@@ -860,31 +860,31 @@ Mega Diversified Brazilian,RAIL3,0.5,2.9,0.34,14.8,36.0
 Mega Diversified Brazilian,EALT4,0.5,2.0,1.35,11.5,33.1
 Mega Diversified Brazilian,ABEV3,0.5,2.5,0.36,9.3,20.9
 Mega Diversified Brazilian,KLBN4,0.5,4.2,1.84,2.0,7.2
-Mega Diversified International,SCCO,5.47,192.7,1.96,130.1,99.9
-Mega Diversified International,REGN,5.46,520.3,3.2,81.2,99.2
-Mega Diversified International,INTC,5.45,354.3,3.06,127.3,100.0
-Mega Diversified International,EMR,5.44,500.2,2.83,74.7,81.6
-Mega Diversified International,EOG,5.43,226.9,2.44,94.5,99.0
-Mega Diversified International,XOM,5.43,240.8,2.85,80.8,90.5
-Mega Diversified International,MS,5.42,144.6,1.87,114.0,99.7
-Mega Diversified International,AMT,5.42,241.3,2.13,122.9,100.0
-Mega Diversified International,AEP,5.42,68.1,1.45,68.8,95.5
-Mega Diversified International,MELI,5.41,-100.0,-0.57,130.9,95.7
-Mega Diversified International,AEM,5.4,-6.4,1.23,120.9,100.0
-Mega Diversified International,AMGN,5.38,-28.0,1.2,67.7,92.0
-Mega Diversified International,TXN,5.37,-68.3,0.38,145.0,100.0
+Mega Diversified International,MELI,5.21,-100.0,-0.57,130.9,95.7
+Mega Diversified International,TXN,5.21,-68.3,0.38,145.0,100.0
+Mega Diversified International,AMT,5.21,241.3,2.13,122.9,100.0
+Mega Diversified International,SCCO,5.21,192.7,1.96,130.1,99.9
+Mega Diversified International,AEM,5.21,-6.4,1.23,120.9,100.0
+Mega Diversified International,INTC,5.21,354.3,3.06,127.3,100.0
+Mega Diversified International,MS,5.21,144.6,1.87,114.0,99.7
+Mega Diversified International,EOG,5.21,226.9,2.44,94.5,99.0
+Mega Diversified International,AEP,5.21,68.1,1.45,68.8,95.5
+Mega Diversified International,AMGN,5.21,-28.0,1.2,67.7,92.0
+Mega Diversified International,EMR,5.21,500.2,2.83,74.7,81.6
+Mega Diversified International,REGN,5.21,520.3,3.2,81.2,99.2
+Mega Diversified International,XOM,5.21,240.8,2.85,80.8,90.5
 Mega Diversified International,NFLX,3.16,72.5,1.62,120.3,100.0
 Mega Diversified International,NUE,2.83,74.6,1.74,145.9,100.0
 Mega Diversified International,BRK-A,2.8,-100.0,0.42,199.9,100.0
+Mega Diversified International,TSM,2.8,-100.0,-1.18,146.8,100.0
+Mega Diversified International,LRCX,2.8,-100.0,-2.01,136.2,100.0
 Mega Diversified International,TSLA,2.8,-99.9,-0.26,125.3,100.0
 Mega Diversified International,SLB,2.8,71.4,1.42,125.4,100.0
 Mega Diversified International,PLD,2.8,-98.8,0.52,112.0,99.7
 Mega Diversified International,HAL,2.8,-11.7,0.43,110.2,100.0
 Mega Diversified International,ADI,2.8,-100.0,-3.24,123.8,100.0
 Mega Diversified International,CAT,2.8,-77.2,0.28,102.1,97.5
-Mega Diversified International,TSM,2.3,-100.0,-1.18,146.8,100.0
 Mega Diversified International,AMZN,1.12,-60.4,0.15,143.3,100.0
-Mega Diversified International,LRCX,0.5,-100.0,-2.01,136.2,100.0
 Barbell All,ENEV3,23.17,74.2,2.88,18.0,38.4
 Barbell All,REGN,12.59,520.3,3.2,81.2,99.2
 Barbell All,INTC,12.35,354.3,3.06,127.3,100.0
@@ -914,16 +914,16 @@ Inverse Vol All,ADI,0.45,-100.0,-3.24,123.8,100.0
 Inverse Vol All,AMZN,0.39,-60.4,0.15,143.3,100.0
 Inverse Vol All,BRK-A,0.28,-100.0,0.42,199.9,100.0
 Inverse Vol Brazilian,ABEV3,5.4,2.5,0.36,9.3,20.9
-Inverse Vol Brazilian,CSAN3,5.35,33.8,3.25,9.4,26.7
-Inverse Vol Brazilian,EALT4,4.36,2.0,1.35,11.5,33.1
-Inverse Vol Brazilian,BRKM6,3.98,8.7,1.78,12.7,45.7
+Inverse Vol Brazilian,CSAN3,5.34,33.8,3.25,9.4,26.7
+Inverse Vol Brazilian,EALT4,4.35,2.0,1.35,11.5,33.1
+Inverse Vol Brazilian,BRKM6,3.97,8.7,1.78,12.7,45.7
 Inverse Vol Brazilian,GGBR3,3.14,55.8,2.33,16.0,26.7
 Inverse Vol Brazilian,ENEV3,2.79,74.2,2.88,18.0,38.4
-Inverse Vol Brazilian,BBDC4,2.54,6.7,0.55,19.8,56.3
+Inverse Vol Brazilian,BBDC4,2.53,6.7,0.55,19.8,56.3
 Inverse Vol Brazilian,ALUP11,2.09,-89.9,-0.64,24.0,50.2
-Inverse Vol Brazilian,CYRE3,1.75,0.1,0.14,28.8,64.5
+Inverse Vol Brazilian,CYRE3,1.74,0.1,0.14,28.8,64.5
 Inverse Vol Brazilian,ENGI11,1.41,214.2,4.65,35.6,69.5
-Inverse Vol Brazilian,EQTL3,1.07,62.1,1.84,46.8,77.0
+Inverse Vol Brazilian,EQTL3,1.21,109.3,2.92,41.5,73.7
 Inverse Vol Brazilian,CSMG3,0.89,99.4,1.95,56.5,85.2
 Inverse Vol International,CIG,46.18,2.7,1.26,2.2,6.3
 Inverse Vol International,BSBR,19.33,2.8,0.83,5.3,14.1
@@ -954,19 +954,19 @@ Kelly All,CSMG3,5.54,99.4,1.95,56.5,85.2
 Kelly All,BSBR,5.12,2.8,0.83,5.3,14.1
 Kelly All,AMZN,0.77,-60.4,0.15,143.3,100.0
 Kelly All,ALUP3,0.6,36.1,2.26,14.1,28.4
-Kelly Brazilian,ABEV3,9.36,2.5,0.36,9.3,20.9
-Kelly Brazilian,BRKM6,9.36,8.7,1.78,12.7,45.7
-Kelly Brazilian,ENGI11,9.36,214.2,4.65,35.6,69.5
-Kelly Brazilian,GGBR3,9.36,55.8,2.33,16.0,26.7
-Kelly Brazilian,CSAN3,8.38,33.8,3.25,9.4,26.7
-Kelly Brazilian,ENEV3,8.19,74.2,2.88,18.0,38.4
-Kelly Brazilian,ITSA3,7.31,54.0,3.99,9.3,24.9
-Kelly Brazilian,BBDC4,6.3,6.7,0.55,19.8,56.3
-Kelly Brazilian,CSMG3,6.03,99.4,1.95,56.5,85.2
-Kelly Brazilian,EQTL3,4.78,62.1,1.84,46.8,77.0
-Kelly Brazilian,ITUB4,3.86,124.8,2.76,25.9,54.4
-Kelly Brazilian,ALUP3,0.65,36.1,2.26,14.1,28.4
-Kelly Brazilian,CYRE3,0.44,0.1,0.14,28.8,64.5
+Kelly Brazilian,ABEV3,8.95,2.5,0.36,9.3,20.9
+Kelly Brazilian,BRKM6,8.95,8.7,1.78,12.7,45.7
+Kelly Brazilian,ENGI11,8.95,214.2,4.65,35.6,69.5
+Kelly Brazilian,EQTL3,8.95,109.3,2.92,41.5,73.7
+Kelly Brazilian,GGBR3,8.95,55.8,2.33,16.0,26.7
+Kelly Brazilian,CSAN3,8.01,33.8,3.25,9.4,26.7
+Kelly Brazilian,ENEV3,7.83,74.2,2.88,18.0,38.4
+Kelly Brazilian,ITSA3,6.99,54.0,3.99,9.3,24.9
+Kelly Brazilian,BBDC4,6.03,6.7,0.55,19.8,56.3
+Kelly Brazilian,CSMG3,5.77,99.4,1.95,56.5,85.2
+Kelly Brazilian,ITUB4,3.69,124.8,2.76,25.9,54.4
+Kelly Brazilian,ALUP3,0.62,36.1,2.26,14.1,28.4
+Kelly Brazilian,CYRE3,0.42,0.1,0.14,28.8,64.5
 Kelly International,AMGN,8.08,-28.0,1.2,67.7,92.0
 Kelly International,AMT,8.08,241.3,2.13,122.9,100.0
 Kelly International,BBD,8.08,7.7,1.95,5.3,19.6
@@ -1137,18 +1137,18 @@ Mega Diversified All 3,ADI,5.82,-100.0,-3.24,123.8,100.0
 Mega Diversified All 3,NUE,5.04,74.6,1.74,145.9,100.0
 Mega Diversified All 3,AMZN,4.41,-60.4,0.15,143.3,100.0
 Mega Diversified Brazilian 3,ENGI11,12.5,214.2,4.65,35.6,69.5
-Mega Diversified Brazilian 3,LEVE3,12.5,65.8,2.43,24.3,51.7
-Mega Diversified Brazilian 3,GGBR3,12.5,55.8,2.33,16.0,26.7
+Mega Diversified Brazilian 3,EQTL3,12.5,109.3,2.92,41.5,73.7
+Mega Diversified Brazilian 3,LEVE3,12.08,65.8,2.43,24.3,51.7
+Mega Diversified Brazilian 3,GGBR3,11.84,55.8,2.33,16.0,26.7
 Mega Diversified Brazilian 3,ENEV3,10.94,74.2,2.88,18.0,38.4
 Mega Diversified Brazilian 3,CSMG3,8.06,99.4,1.95,56.5,85.2
-Mega Diversified Brazilian 3,EQTL3,6.39,62.1,1.84,46.8,77.0
-Mega Diversified Brazilian 3,BBDC4,6.38,6.7,0.55,19.8,56.3
 Mega Diversified Brazilian 3,ITUB4,5.16,124.8,2.76,25.9,54.4
-Mega Diversified Brazilian 3,RADL3,4.99,-8.6,0.28,22.8,55.0
+Mega Diversified Brazilian 3,BBDC4,4.79,6.7,0.55,19.8,56.3
 Mega Diversified Brazilian 3,VALE3,4.67,6.8,0.7,92.8,99.1
+Mega Diversified Brazilian 3,RADL3,3.42,-8.6,0.28,22.8,55.0
 Mega Diversified Brazilian 3,UNIP6,2.63,31.5,1.21,73.6,99.4
-Mega Diversified Brazilian 3,ALUP11,2.33,-89.9,-0.64,24.0,50.2
 Mega Diversified Brazilian 3,SIMH3,2.33,6.1,0.72,24.0,58.3
+Mega Diversified Brazilian 3,ALUP11,2.25,-89.9,-0.64,24.0,50.2
 Mega Diversified Brazilian 3,CYRE3,1.33,0.1,0.14,28.8,64.5
 Mega Diversified International 3,AMT,9.33,241.3,2.13,122.9,100.0
 Mega Diversified International 3,AEM,9.33,-6.4,1.23,120.9,100.0
@@ -1214,9 +1214,9 @@ Sector Finances International 5,MS,8.9,144.6,1.87,114.0,99.7
 Sector Energy All 5,ENGI11,25.86,214.2,4.65,35.6,69.5
 Sector Energy All 5,XOM,12.81,240.8,2.85,80.8,90.5
 Sector Energy All 5,EOG,9.62,226.9,2.44,94.5,99.0
-Sector Energy Brazilian 5,CSAN3,26.58,33.8,3.25,9.4,26.7
-Sector Energy Brazilian 5,ENEV3,11.81,74.2,2.88,18.0,38.4
-Sector Energy Brazilian 5,ENGI11,8.46,214.2,4.65,35.6,69.5
+Sector Energy Brazilian 5,CSAN3,26.84,33.8,3.25,9.4,26.7
+Sector Energy Brazilian 5,ENGI11,10.23,214.2,4.65,35.6,69.5
+Sector Energy Brazilian 5,EQTL3,9.24,109.3,2.92,41.5,73.7
 Sector Energy International 5,CIG,26.14,2.7,1.26,2.2,6.3
 Sector Energy International 5,SLB,22.34,71.4,1.42,125.4,100.0
 Sector Energy International 5,XOM,20.83,240.8,2.85,80.8,90.5
@@ -1249,9 +1249,9 @@ Momentum All 5,REGN,22.42,520.3,3.2,81.2,99.2
 Momentum All 5,INTC,22.18,354.3,3.06,127.3,100.0
 Momentum All 5,EMR,16.67,500.2,2.83,74.7,81.6
 Momentum All 5,AMT,14.37,241.3,2.13,122.9,100.0
-Momentum Brazilian 5,ENGI11,18.01,214.2,4.65,35.6,69.5
-Momentum Brazilian 5,ITUB4,16.11,124.8,2.76,25.9,54.4
-Momentum Brazilian 5,CSMG3,10.36,99.4,1.95,56.5,85.2
+Momentum Brazilian 5,ENGI11,15.53,214.2,4.65,35.6,69.5
+Momentum Brazilian 5,EQTL3,14.64,109.3,2.92,41.5,73.7
+Momentum Brazilian 5,ITUB4,12.67,124.8,2.76,25.9,54.4
 Momentum International 5,PG,24.36,290.9,3.04,40.9,41.0
 Momentum International 5,REGN,22.42,520.3,3.2,81.2,99.2
 Momentum International 5,INTC,22.18,354.3,3.06,127.3,100.0
@@ -1296,9 +1296,9 @@ Growth All 5,REGN,22.42,520.3,3.2,81.2,99.2
 Growth All 5,INTC,22.18,354.3,3.06,127.3,100.0
 Growth All 5,EMR,16.67,500.2,2.83,74.7,81.6
 Growth All 5,AMT,14.37,241.3,2.13,122.9,100.0
-Growth Brazilian 5,ENGI11,18.01,214.2,4.65,35.6,69.5
-Growth Brazilian 5,ITUB4,16.11,124.8,2.76,25.9,54.4
-Growth Brazilian 5,CSMG3,10.36,99.4,1.95,56.5,85.2
+Growth Brazilian 5,ENGI11,15.53,214.2,4.65,35.6,69.5
+Growth Brazilian 5,EQTL3,14.64,109.3,2.92,41.5,73.7
+Growth Brazilian 5,ITUB4,12.67,124.8,2.76,25.9,54.4
 Growth International 5,PG,24.36,290.9,3.04,40.9,41.0
 Growth International 5,REGN,22.42,520.3,3.2,81.2,99.2
 Growth International 5,INTC,22.18,354.3,3.06,127.3,100.0
@@ -1380,7 +1380,7 @@ Min Variance All 5,AMZN,20.0,-60.4,0.15,143.3,100.0
 Min Variance Brazilian 5,VALE3,20.0,6.8,0.7,92.8,99.1
 Min Variance Brazilian 5,UNIP6,20.0,31.5,1.21,73.6,99.4
 Min Variance Brazilian 5,CSMG3,20.0,99.4,1.95,56.5,85.2
-Min Variance Brazilian 5,EQTL3,20.0,62.1,1.84,46.8,77.0
+Min Variance Brazilian 5,EQTL3,20.0,109.3,2.92,41.5,73.7
 Min Variance Brazilian 5,ENGI11,20.0,214.2,4.65,35.6,69.5
 Min Variance International 5,BRK-A,20.0,-100.0,0.42,199.9,100.0
 Min Variance International 5,TSM,20.0,-100.0,-1.18,146.8,100.0
@@ -1407,8 +1407,8 @@ Concentrated All 5,INTC,20.0,354.3,3.06,127.3,100.0
 Concentrated All 5,EMR,20.0,500.2,2.83,74.7,81.6
 Concentrated All 5,PG,20.0,290.9,3.04,40.9,41.0
 Concentrated Brazilian 5,ENGI11,20.0,214.2,4.65,35.6,69.5
-Concentrated Brazilian 5,ITSA3,20.0,54.0,3.99,9.3,24.9
 Concentrated Brazilian 5,ITUB4,20.0,124.8,2.76,25.9,54.4
+Concentrated Brazilian 5,ITSA3,20.0,54.0,3.99,9.3,24.9
 Concentrated International 5,REGN,20.0,520.3,3.2,81.2,99.2
 Concentrated International 5,EMR,20.0,500.2,2.83,74.7,81.6
 Concentrated International 5,INTC,20.0,354.3,3.06,127.3,100.0
@@ -1430,18 +1430,18 @@ Mega Diversified All 5,ADI,5.82,-100.0,-3.24,123.8,100.0
 Mega Diversified All 5,NUE,5.04,74.6,1.74,145.9,100.0
 Mega Diversified All 5,AMZN,4.41,-60.4,0.15,143.3,100.0
 Mega Diversified Brazilian 5,ENGI11,12.5,214.2,4.65,35.6,69.5
-Mega Diversified Brazilian 5,LEVE3,12.5,65.8,2.43,24.3,51.7
-Mega Diversified Brazilian 5,GGBR3,12.5,55.8,2.33,16.0,26.7
+Mega Diversified Brazilian 5,EQTL3,12.5,109.3,2.92,41.5,73.7
+Mega Diversified Brazilian 5,LEVE3,12.08,65.8,2.43,24.3,51.7
+Mega Diversified Brazilian 5,GGBR3,11.84,55.8,2.33,16.0,26.7
 Mega Diversified Brazilian 5,ENEV3,10.94,74.2,2.88,18.0,38.4
 Mega Diversified Brazilian 5,CSMG3,8.06,99.4,1.95,56.5,85.2
-Mega Diversified Brazilian 5,EQTL3,6.39,62.1,1.84,46.8,77.0
-Mega Diversified Brazilian 5,BBDC4,6.38,6.7,0.55,19.8,56.3
 Mega Diversified Brazilian 5,ITUB4,5.16,124.8,2.76,25.9,54.4
-Mega Diversified Brazilian 5,RADL3,4.99,-8.6,0.28,22.8,55.0
+Mega Diversified Brazilian 5,BBDC4,4.79,6.7,0.55,19.8,56.3
 Mega Diversified Brazilian 5,VALE3,4.67,6.8,0.7,92.8,99.1
+Mega Diversified Brazilian 5,RADL3,3.42,-8.6,0.28,22.8,55.0
 Mega Diversified Brazilian 5,UNIP6,2.63,31.5,1.21,73.6,99.4
-Mega Diversified Brazilian 5,ALUP11,2.33,-89.9,-0.64,24.0,50.2
 Mega Diversified Brazilian 5,SIMH3,2.33,6.1,0.72,24.0,58.3
+Mega Diversified Brazilian 5,ALUP11,2.25,-89.9,-0.64,24.0,50.2
 Mega Diversified Brazilian 5,CYRE3,1.33,0.1,0.14,28.8,64.5
 Mega Diversified International 5,AMT,9.33,241.3,2.13,122.9,100.0
 Mega Diversified International 5,AEM,9.33,-6.4,1.23,120.9,100.0
@@ -1525,19 +1525,19 @@ Sector Finances International 10,BSBR,25.8,2.8,0.83,5.3,14.1
 Sector Finances International 10,BRK-A,25.8,-100.0,0.42,199.9,100.0
 Sector Finances International 10,SCHW,13.7,12.4,0.64,32.8,71.3
 Sector Finances International 10,MS,8.9,144.6,1.87,114.0,99.7
-Sector Energy All 10,CSAN3,16.76,33.8,3.25,9.4,26.7
-Sector Energy All 10,ENEV3,16.76,74.2,2.88,18.0,38.4
-Sector Energy All 10,ENGI11,11.64,214.2,4.65,35.6,69.5
-Sector Energy All 10,EQTL3,11.21,62.1,1.84,46.8,77.0
-Sector Energy All 10,XOM,4.23,240.8,2.85,80.8,90.5
-Sector Energy All 10,EOG,3.41,226.9,2.44,94.5,99.0
-Sector Energy All 10,AEP,2.14,68.1,1.45,68.8,95.5
+Sector Energy All 10,CSAN3,16.95,33.8,3.25,9.4,26.7
+Sector Energy All 10,ENEV3,16.95,74.2,2.88,18.0,38.4
+Sector Energy All 10,ENGI11,10.78,214.2,4.65,35.6,69.5
+Sector Energy All 10,EQTL3,10.58,109.3,2.92,41.5,73.7
+Sector Energy All 10,XOM,4.6,240.8,2.85,80.8,90.5
+Sector Energy All 10,EOG,3.69,226.9,2.44,94.5,99.0
+Sector Energy All 10,AEP,2.22,68.1,1.45,68.8,95.5
 Sector Energy All 10,ALUP3,0.34,36.1,2.26,14.1,28.4
-Sector Energy Brazilian 10,CSAN3,18.4,33.8,3.25,9.4,26.7
-Sector Energy Brazilian 10,ALUP3,13.48,36.1,2.26,14.1,28.4
-Sector Energy Brazilian 10,ENEV3,5.34,74.2,2.88,18.0,38.4
-Sector Energy Brazilian 10,ENGI11,4.26,214.2,4.65,35.6,69.5
-Sector Energy Brazilian 10,EQTL3,3.34,62.1,1.84,46.8,77.0
+Sector Energy Brazilian 10,CSAN3,18.47,33.8,3.25,9.4,26.7
+Sector Energy Brazilian 10,ALUP3,13.16,36.1,2.26,14.1,28.4
+Sector Energy Brazilian 10,ENEV3,5.52,74.2,2.88,18.0,38.4
+Sector Energy Brazilian 10,ENGI11,3.93,214.2,4.65,35.6,69.5
+Sector Energy Brazilian 10,EQTL3,3.51,109.3,2.92,41.5,73.7
 Sector Energy International 10,CIG,24.58,2.7,1.26,2.2,6.3
 Sector Energy International 10,PBR,24.58,3.5,0.43,17.2,57.1
 Sector Energy International 10,XOM,12.24,240.8,2.85,80.8,90.5
@@ -1581,14 +1581,14 @@ Momentum All 10,EOG,7.22,226.9,2.44,94.5,99.0
 Momentum All 10,XOM,6.51,240.8,2.85,80.8,90.5
 Momentum All 10,EMR,5.6,500.2,2.83,74.7,81.6
 Momentum All 10,AMT,3.19,241.3,2.13,122.9,100.0
-Momentum Brazilian 10,ITSA3,16.56,54.0,3.99,9.3,24.9
-Momentum Brazilian 10,GGBR3,11.75,55.8,2.33,16.0,26.7
-Momentum Brazilian 10,LEVE3,8.04,65.8,2.43,24.3,51.7
-Momentum Brazilian 10,ENEV3,6.44,74.2,2.88,18.0,38.4
-Momentum Brazilian 10,ENGI11,5.21,214.2,4.65,35.6,69.5
-Momentum Brazilian 10,ITUB4,5.11,124.8,2.76,25.9,54.4
-Momentum Brazilian 10,EQTL3,4.43,62.1,1.84,46.8,77.0
-Momentum Brazilian 10,CSMG3,3.9,99.4,1.95,56.5,85.2
+Momentum Brazilian 10,ITSA3,17.78,54.0,3.99,9.3,24.9
+Momentum Brazilian 10,GGBR3,12.31,55.8,2.33,16.0,26.7
+Momentum Brazilian 10,LEVE3,7.75,65.8,2.43,24.3,51.7
+Momentum Brazilian 10,ENEV3,6.52,74.2,2.88,18.0,38.4
+Momentum Brazilian 10,ITUB4,5.32,124.8,2.76,25.9,54.4
+Momentum Brazilian 10,ENGI11,4.95,214.2,4.65,35.6,69.5
+Momentum Brazilian 10,EQTL3,4.17,109.3,2.92,41.5,73.7
+Momentum Brazilian 10,CSMG3,4.12,99.4,1.95,56.5,85.2
 Momentum International 10,PG,21.43,290.9,3.04,40.9,41.0
 Momentum International 10,XOM,12.31,240.8,2.85,80.8,90.5
 Momentum International 10,EOG,10.74,226.9,2.44,94.5,99.0
@@ -1621,22 +1621,22 @@ Mean Reversion International 10,PLD,10.54,-98.8,0.52,112.0,99.7
 Mean Reversion International 10,AMGN,8.46,-28.0,1.2,67.7,92.0
 Mean Reversion International 10,TSLA,4.8,-99.9,-0.26,125.3,100.0
 Mean Reversion International 10,TSM,3.96,-100.0,-1.18,146.8,100.0
-Quality All 10,CSAN3,14.72,33.8,3.25,9.4,26.7
-Quality All 10,ITSA3,14.19,54.0,3.99,9.3,24.9
-Quality All 10,PG,11.21,290.9,3.04,40.9,41.0
-Quality All 10,ENEV3,10.99,74.2,2.88,18.0,38.4
-Quality All 10,ENGI11,9.22,214.2,4.65,35.6,69.5
-Quality All 10,XOM,4.72,240.8,2.85,80.8,90.5
-Quality All 10,INTC,2.64,354.3,3.06,127.3,100.0
-Quality All 10,REGN,2.62,520.3,3.2,81.2,99.2
-Quality Brazilian 10,SANB4,12.86,35.5,2.37,10.7,26.4
-Quality Brazilian 10,CSAN3,12.48,33.8,3.25,9.4,26.7
-Quality Brazilian 10,ITSA3,10.41,54.0,3.99,9.3,24.9
-Quality Brazilian 10,GGBR3,8.41,55.8,2.33,16.0,26.7
-Quality Brazilian 10,LEVE3,5.77,65.8,2.43,24.3,51.7
-Quality Brazilian 10,ENEV3,5.0,74.2,2.88,18.0,38.4
-Quality Brazilian 10,ENGI11,4.0,214.2,4.65,35.6,69.5
-Quality Brazilian 10,ITUB4,3.23,124.8,2.76,25.9,54.4
+Quality All 10,CSAN3,15.09,33.8,3.25,9.4,26.7
+Quality All 10,ITSA3,14.63,54.0,3.99,9.3,24.9
+Quality All 10,PG,10.6,290.9,3.04,40.9,41.0
+Quality All 10,ENEV3,9.52,74.2,2.88,18.0,38.4
+Quality All 10,ENGI11,7.51,214.2,4.65,35.6,69.5
+Quality All 10,EQTL3,7.17,109.3,2.92,41.5,73.7
+Quality All 10,REGN,2.6,520.3,3.2,81.2,99.2
+Quality All 10,INTC,2.56,354.3,3.06,127.3,100.0
+Quality Brazilian 10,SANB4,14.89,35.5,2.37,10.7,26.4
+Quality Brazilian 10,CSAN3,14.53,33.8,3.25,9.4,26.7
+Quality Brazilian 10,ITSA3,12.87,54.0,3.99,9.3,24.9
+Quality Brazilian 10,LEVE3,6.41,65.8,2.43,24.3,51.7
+Quality Brazilian 10,ENEV3,5.47,74.2,2.88,18.0,38.4
+Quality Brazilian 10,ENGI11,3.99,214.2,4.65,35.6,69.5
+Quality Brazilian 10,ITUB4,3.61,124.8,2.76,25.9,54.4
+Quality Brazilian 10,EQTL3,3.41,109.3,2.92,41.5,73.7
 Quality International 10,PG,17.88,290.9,3.04,40.9,41.0
 Quality International 10,KO,17.88,30.9,2.83,24.2,22.6
 Quality International 10,SNY,16.63,133.1,2.56,34.5,59.3
@@ -1655,11 +1655,11 @@ Value All 10,MMM,6.0,218.1,2.12,45.3,56.3
 Value All 10,REGN,5.33,520.3,3.2,81.2,99.2
 Value All 10,INTC,5.2,354.3,3.06,127.3,100.0
 Value All 10,EMR,3.39,500.2,2.83,74.7,81.6
-Value Brazilian 10,ITSA3,7.18,54.0,3.99,9.3,24.9
-Value Brazilian 10,GGBR3,4.96,55.8,2.33,16.0,26.7
-Value Brazilian 10,ENEV3,3.26,74.2,2.88,18.0,38.4
-Value Brazilian 10,ENGI11,2.38,214.2,4.65,35.6,69.5
-Value Brazilian 10,ITUB4,2.07,124.8,2.76,25.9,54.4
+Value Brazilian 10,ITSA3,9.96,54.0,3.99,9.3,24.9
+Value Brazilian 10,ENEV3,3.96,74.2,2.88,18.0,38.4
+Value Brazilian 10,ENGI11,2.66,214.2,4.65,35.6,69.5
+Value Brazilian 10,ITUB4,2.61,124.8,2.76,25.9,54.4
+Value Brazilian 10,EQTL3,2.45,109.3,2.92,41.5,73.7
 Value International 10,PG,19.84,290.9,3.04,40.9,41.0
 Value International 10,SNY,18.65,133.1,2.56,34.5,59.3
 Value International 10,INTC,9.62,354.3,3.06,127.3,100.0
@@ -1679,14 +1679,14 @@ Growth All 10,EOG,7.34,226.9,2.44,94.5,99.0
 Growth All 10,XOM,6.55,240.8,2.85,80.8,90.5
 Growth All 10,EMR,5.58,500.2,2.83,74.7,81.6
 Growth All 10,AMT,3.24,241.3,2.13,122.9,100.0
-Growth Brazilian 10,ITSA3,16.56,54.0,3.99,9.3,24.9
-Growth Brazilian 10,GGBR3,11.75,55.8,2.33,16.0,26.7
-Growth Brazilian 10,LEVE3,8.04,65.8,2.43,24.3,51.7
-Growth Brazilian 10,ENEV3,6.44,74.2,2.88,18.0,38.4
-Growth Brazilian 10,ENGI11,5.21,214.2,4.65,35.6,69.5
-Growth Brazilian 10,ITUB4,5.11,124.8,2.76,25.9,54.4
-Growth Brazilian 10,EQTL3,4.43,62.1,1.84,46.8,77.0
-Growth Brazilian 10,CSMG3,3.9,99.4,1.95,56.5,85.2
+Growth Brazilian 10,ITSA3,17.78,54.0,3.99,9.3,24.9
+Growth Brazilian 10,GGBR3,12.31,55.8,2.33,16.0,26.7
+Growth Brazilian 10,LEVE3,7.75,65.8,2.43,24.3,51.7
+Growth Brazilian 10,ENEV3,6.52,74.2,2.88,18.0,38.4
+Growth Brazilian 10,ITUB4,5.32,124.8,2.76,25.9,54.4
+Growth Brazilian 10,ENGI11,4.95,214.2,4.65,35.6,69.5
+Growth Brazilian 10,EQTL3,4.17,109.3,2.92,41.5,73.7
+Growth Brazilian 10,CSMG3,4.12,99.4,1.95,56.5,85.2
 Growth International 10,PG,19.84,290.9,3.04,40.9,41.0
 Growth International 10,SNY,18.65,133.1,2.56,34.5,59.3
 Growth International 10,INTC,9.62,354.3,3.06,127.3,100.0
@@ -1781,22 +1781,22 @@ Swing Trading International 10,SCHW,5.87,12.4,0.64,32.8,71.3
 Swing Trading International 10,INTC,5.8,354.3,3.06,127.3,100.0
 Swing Trading International 10,REGN,5.8,520.3,3.2,81.2,99.2
 Swing Trading International 10,EOG,5.66,226.9,2.44,94.5,99.0
-Risk Parity All 10,CSAN3,14.1,33.8,3.25,9.4,26.7
-Risk Parity All 10,ITSA3,13.79,54.0,3.99,9.3,24.9
-Risk Parity All 10,KO,11.99,30.9,2.83,24.2,22.6
-Risk Parity All 10,ENEV3,10.53,74.2,2.88,18.0,38.4
-Risk Parity All 10,ENGI11,8.62,214.2,4.65,35.6,69.5
-Risk Parity All 10,PG,8.52,290.9,3.04,40.9,41.0
-Risk Parity All 10,INTC,2.2,354.3,3.06,127.3,100.0
-Risk Parity All 10,REGN,2.05,520.3,3.2,81.2,99.2
-Risk Parity Brazilian 10,SANB4,12.86,35.5,2.37,10.7,26.4
-Risk Parity Brazilian 10,CSAN3,12.48,33.8,3.25,9.4,26.7
-Risk Parity Brazilian 10,ITSA3,10.41,54.0,3.99,9.3,24.9
-Risk Parity Brazilian 10,GGBR3,8.41,55.8,2.33,16.0,26.7
-Risk Parity Brazilian 10,LEVE3,5.77,65.8,2.43,24.3,51.7
-Risk Parity Brazilian 10,ENEV3,5.0,74.2,2.88,18.0,38.4
-Risk Parity Brazilian 10,ENGI11,4.0,214.2,4.65,35.6,69.5
-Risk Parity Brazilian 10,ITUB4,3.23,124.8,2.76,25.9,54.4
+Risk Parity All 10,ITSA3,15.04,54.0,3.99,9.3,24.9
+Risk Parity All 10,CSAN3,15.04,33.8,3.25,9.4,26.7
+Risk Parity All 10,KO,12.5,30.9,2.83,24.2,22.6
+Risk Parity All 10,ENEV3,8.32,74.2,2.88,18.0,38.4
+Risk Parity All 10,ENGI11,6.18,214.2,4.65,35.6,69.5
+Risk Parity All 10,EQTL3,5.62,109.3,2.92,41.5,73.7
+Risk Parity All 10,PG,5.56,290.9,3.04,40.9,41.0
+Risk Parity All 10,REGN,1.65,520.3,3.2,81.2,99.2
+Risk Parity Brazilian 10,SANB4,14.89,35.5,2.37,10.7,26.4
+Risk Parity Brazilian 10,CSAN3,14.53,33.8,3.25,9.4,26.7
+Risk Parity Brazilian 10,ITSA3,12.87,54.0,3.99,9.3,24.9
+Risk Parity Brazilian 10,LEVE3,6.41,65.8,2.43,24.3,51.7
+Risk Parity Brazilian 10,ENEV3,5.47,74.2,2.88,18.0,38.4
+Risk Parity Brazilian 10,ENGI11,3.99,214.2,4.65,35.6,69.5
+Risk Parity Brazilian 10,ITUB4,3.61,124.8,2.76,25.9,54.4
+Risk Parity Brazilian 10,EQTL3,3.41,109.3,2.92,41.5,73.7
 Risk Parity International 10,PG,17.91,290.9,3.04,40.9,41.0
 Risk Parity International 10,BBD,17.91,7.7,1.95,5.3,19.6
 Risk Parity International 10,KO,15.82,30.9,2.83,24.2,22.6
@@ -1808,10 +1808,10 @@ Risk Parity International 10,INTC,5.78,354.3,3.06,127.3,100.0
 Risk Parity International 10,REGN,5.33,520.3,3.2,81.2,99.2
 Risk Parity International 10,EMR,3.67,500.2,2.83,74.7,81.6
 Max Sharpe All 10,ALUP11,17.14,-89.9,-0.64,24.0,50.2
-Max Sharpe All 10,BBD,12.5,7.7,1.95,5.3,19.6
-Max Sharpe All 10,AMT,12.5,241.3,2.13,122.9,100.0
-Max Sharpe All 10,AMGN,12.5,-28.0,1.2,67.7,92.0
 Max Sharpe All 10,ABEV3,12.5,2.5,0.36,9.3,20.9
+Max Sharpe All 10,AMGN,12.5,-28.0,1.2,67.7,92.0
+Max Sharpe All 10,AMT,12.5,241.3,2.13,122.9,100.0
+Max Sharpe All 10,BBD,12.5,7.7,1.95,5.3,19.6
 Max Sharpe All 10,AEP,11.81,68.1,1.45,68.8,95.5
 Max Sharpe All 10,AEM,9.63,-6.4,1.23,120.9,100.0
 Max Sharpe All 10,BBDC4,8.42,6.7,0.55,19.8,56.3
@@ -1846,14 +1846,14 @@ Min Variance All 10,SLB,9.76,71.4,1.42,125.4,100.0
 Min Variance All 10,NUE,9.44,74.6,1.74,145.9,100.0
 Min Variance All 10,AMZN,9.37,-60.4,0.15,143.3,100.0
 Min Variance Brazilian 10,ALUP11,21.0,-89.9,-0.64,24.0,50.2
+Min Variance Brazilian 10,EQTL3,12.5,109.3,2.92,41.5,73.7
 Min Variance Brazilian 10,ENGI11,12.5,214.2,4.65,35.6,69.5
 Min Variance Brazilian 10,LEVE3,12.5,65.8,2.43,24.3,51.7
-Min Variance Brazilian 10,CSMG3,8.88,99.4,1.95,56.5,85.2
-Min Variance Brazilian 10,VALE3,8.27,6.8,0.7,92.8,99.1
-Min Variance Brazilian 10,EQTL3,7.91,62.1,1.84,46.8,77.0
-Min Variance Brazilian 10,ITUB4,7.2,124.8,2.76,25.9,54.4
-Min Variance Brazilian 10,UNIP6,5.74,31.5,1.21,73.6,99.4
-Min Variance Brazilian 10,CYRE3,5.37,0.1,0.14,28.8,64.5
+Min Variance Brazilian 10,CSMG3,8.52,99.4,1.95,56.5,85.2
+Min Variance Brazilian 10,VALE3,7.72,6.8,0.7,92.8,99.1
+Min Variance Brazilian 10,ITUB4,6.32,124.8,2.76,25.9,54.4
+Min Variance Brazilian 10,UNIP6,4.39,31.5,1.21,73.6,99.4
+Min Variance Brazilian 10,CYRE3,3.91,0.1,0.14,28.8,64.5
 Min Variance International 10,INTC,12.5,354.3,3.06,127.3,100.0
 Min Variance International 10,MELI,9.94,-100.0,-0.57,130.9,95.7
 Min Variance International 10,SCCO,9.89,192.7,1.96,130.1,99.9
@@ -1902,9 +1902,9 @@ Concentrated All 10,PG,12.5,290.9,3.04,40.9,41.0
 Concentrated Brazilian 10,ENGI11,12.5,214.2,4.65,35.6,69.5
 Concentrated Brazilian 10,ITUB4,12.5,124.8,2.76,25.9,54.4
 Concentrated Brazilian 10,ITSA3,12.5,54.0,3.99,9.3,24.9
+Concentrated Brazilian 10,EQTL3,12.5,109.3,2.92,41.5,73.7
 Concentrated Brazilian 10,ENEV3,12.5,74.2,2.88,18.0,38.4
 Concentrated Brazilian 10,CSAN3,12.5,33.8,3.25,9.4,26.7
-Concentrated Brazilian 10,LEVE3,12.5,65.8,2.43,24.3,51.7
 Concentrated International 10,REGN,12.5,520.3,3.2,81.2,99.2
 Concentrated International 10,EMR,12.5,500.2,2.83,74.7,81.6
 Concentrated International 10,INTC,12.5,354.3,3.06,127.3,100.0
@@ -1929,18 +1929,18 @@ Mega Diversified All 10,ADI,5.82,-100.0,-3.24,123.8,100.0
 Mega Diversified All 10,NUE,5.04,74.6,1.74,145.9,100.0
 Mega Diversified All 10,AMZN,4.41,-60.4,0.15,143.3,100.0
 Mega Diversified Brazilian 10,ENGI11,12.5,214.2,4.65,35.6,69.5
-Mega Diversified Brazilian 10,LEVE3,12.5,65.8,2.43,24.3,51.7
-Mega Diversified Brazilian 10,GGBR3,12.5,55.8,2.33,16.0,26.7
+Mega Diversified Brazilian 10,EQTL3,12.5,109.3,2.92,41.5,73.7
+Mega Diversified Brazilian 10,LEVE3,12.08,65.8,2.43,24.3,51.7
+Mega Diversified Brazilian 10,GGBR3,11.84,55.8,2.33,16.0,26.7
 Mega Diversified Brazilian 10,ENEV3,10.94,74.2,2.88,18.0,38.4
 Mega Diversified Brazilian 10,CSMG3,8.06,99.4,1.95,56.5,85.2
-Mega Diversified Brazilian 10,EQTL3,6.39,62.1,1.84,46.8,77.0
-Mega Diversified Brazilian 10,BBDC4,6.38,6.7,0.55,19.8,56.3
 Mega Diversified Brazilian 10,ITUB4,5.16,124.8,2.76,25.9,54.4
-Mega Diversified Brazilian 10,RADL3,4.99,-8.6,0.28,22.8,55.0
+Mega Diversified Brazilian 10,BBDC4,4.79,6.7,0.55,19.8,56.3
 Mega Diversified Brazilian 10,VALE3,4.67,6.8,0.7,92.8,99.1
+Mega Diversified Brazilian 10,RADL3,3.42,-8.6,0.28,22.8,55.0
 Mega Diversified Brazilian 10,UNIP6,2.63,31.5,1.21,73.6,99.4
-Mega Diversified Brazilian 10,ALUP11,2.33,-89.9,-0.64,24.0,50.2
 Mega Diversified Brazilian 10,SIMH3,2.33,6.1,0.72,24.0,58.3
+Mega Diversified Brazilian 10,ALUP11,2.25,-89.9,-0.64,24.0,50.2
 Mega Diversified Brazilian 10,CYRE3,1.33,0.1,0.14,28.8,64.5
 Mega Diversified International 10,AMT,9.33,241.3,2.13,122.9,100.0
 Mega Diversified International 10,AEM,9.33,-6.4,1.23,120.9,100.0
@@ -2067,23 +2067,23 @@ Sector Finances International 20,BSBR,25.8,2.8,0.83,5.3,14.1
 Sector Finances International 20,BRK-A,25.8,-100.0,0.42,199.9,100.0
 Sector Finances International 20,SCHW,13.7,12.4,0.64,32.8,71.3
 Sector Finances International 20,MS,8.9,144.6,1.87,114.0,99.7
-Sector Energy All 20,CSAN3,12.07,33.8,3.25,9.4,26.7
-Sector Energy All 20,CIG,12.07,2.7,1.26,2.2,6.3
-Sector Energy All 20,PBR,12.07,3.5,0.43,17.2,57.1
-Sector Energy All 20,ENEV3,8.0,74.2,2.88,18.0,38.4
-Sector Energy All 20,ENGI11,4.72,214.2,4.65,35.6,69.5
-Sector Energy All 20,EQTL3,4.47,62.1,1.84,46.8,77.0
-Sector Energy All 20,SLB,3.05,71.4,1.42,125.4,100.0
-Sector Energy All 20,XOM,2.17,240.8,2.85,80.8,90.5
-Sector Energy All 20,HAL,2.16,-11.7,0.43,110.2,100.0
-Sector Energy All 20,EOG,1.79,226.9,2.44,94.5,99.0
-Sector Energy All 20,AEP,1.01,68.1,1.45,68.8,95.5
+Sector Energy All 20,CSAN3,12.09,33.8,3.25,9.4,26.7
+Sector Energy All 20,CIG,12.09,2.7,1.26,2.2,6.3
+Sector Energy All 20,PBR,12.09,3.5,0.43,17.2,57.1
+Sector Energy All 20,ENEV3,7.78,74.2,2.88,18.0,38.4
+Sector Energy All 20,ENGI11,4.41,214.2,4.65,35.6,69.5
+Sector Energy All 20,EQTL3,4.19,109.3,2.92,41.5,73.7
+Sector Energy All 20,SLB,3.14,71.4,1.42,125.4,100.0
+Sector Energy All 20,XOM,2.38,240.8,2.85,80.8,90.5
+Sector Energy All 20,HAL,2.3,-11.7,0.43,110.2,100.0
+Sector Energy All 20,EOG,1.95,226.9,2.44,94.5,99.0
+Sector Energy All 20,AEP,1.05,68.1,1.45,68.8,95.5
 Sector Energy All 20,ALUP3,0.24,36.1,2.26,14.1,28.4
-Sector Energy Brazilian 20,CSAN3,18.4,33.8,3.25,9.4,26.7
-Sector Energy Brazilian 20,ALUP3,13.48,36.1,2.26,14.1,28.4
-Sector Energy Brazilian 20,ENEV3,5.34,74.2,2.88,18.0,38.4
-Sector Energy Brazilian 20,ENGI11,4.26,214.2,4.65,35.6,69.5
-Sector Energy Brazilian 20,EQTL3,3.34,62.1,1.84,46.8,77.0
+Sector Energy Brazilian 20,CSAN3,18.47,33.8,3.25,9.4,26.7
+Sector Energy Brazilian 20,ALUP3,13.16,36.1,2.26,14.1,28.4
+Sector Energy Brazilian 20,ENEV3,5.52,74.2,2.88,18.0,38.4
+Sector Energy Brazilian 20,ENGI11,3.93,214.2,4.65,35.6,69.5
+Sector Energy Brazilian 20,EQTL3,3.51,109.3,2.92,41.5,73.7
 Sector Energy International 20,CIG,24.58,2.7,1.26,2.2,6.3
 Sector Energy International 20,PBR,24.58,3.5,0.43,17.2,57.1
 Sector Energy International 20,XOM,12.24,240.8,2.85,80.8,90.5
@@ -2119,39 +2119,39 @@ Sector Health International 20,REGN,25.0,520.3,3.2,81.2,99.2
 Sector Health International 20,SNY,25.0,133.1,2.56,34.5,59.3
 Sector Health International 20,VRTX,25.0,26.2,1.57,64.2,60.2
 Sector Health International 20,AMGN,25.0,-28.0,1.2,67.7,92.0
-Momentum All 20,CSMG3,12.06,99.4,1.95,56.5,85.2
-Momentum All 20,ENEV3,12.06,74.2,2.88,18.0,38.4
-Momentum All 20,NFLX,12.06,72.5,1.62,120.3,100.0
-Momentum All 20,SLB,4.61,71.4,1.42,125.4,100.0
-Momentum All 20,ITUB4,3.88,124.8,2.76,25.9,54.4
-Momentum All 20,PG,3.58,290.9,3.04,40.9,41.0
-Momentum All 20,SNY,3.1,133.1,2.56,34.5,59.3
-Momentum All 20,EOG,2.84,226.9,2.44,94.5,99.0
-Momentum All 20,REGN,2.77,520.3,3.2,81.2,99.2
-Momentum All 20,INTC,2.75,354.3,3.06,127.3,100.0
-Momentum All 20,XOM,2.57,240.8,2.85,80.8,90.5
+Momentum All 20,EQTL3,12.01,109.3,2.92,41.5,73.7
+Momentum All 20,ENEV3,12.01,74.2,2.88,18.0,38.4
+Momentum All 20,NFLX,12.01,72.5,1.62,120.3,100.0
+Momentum All 20,CSMG3,5.1,99.4,1.95,56.5,85.2
+Momentum All 20,ITUB4,3.67,124.8,2.76,25.9,54.4
+Momentum All 20,PG,3.56,290.9,3.04,40.9,41.0
+Momentum All 20,SNY,3.09,133.1,2.56,34.5,59.3
+Momentum All 20,EOG,2.85,226.9,2.44,94.5,99.0
+Momentum All 20,REGN,2.79,520.3,3.2,81.2,99.2
+Momentum All 20,INTC,2.74,354.3,3.06,127.3,100.0
+Momentum All 20,XOM,2.58,240.8,2.85,80.8,90.5
 Momentum All 20,MMM,2.5,218.1,2.12,45.3,56.3
 Momentum All 20,MS,2.29,144.6,1.87,114.0,99.7
-Momentum All 20,AMT,2.08,241.3,2.13,122.9,100.0
-Momentum All 20,EMR,1.99,500.2,2.83,74.7,81.6
+Momentum All 20,AMT,2.09,241.3,2.13,122.9,100.0
+Momentum All 20,EMR,2.0,500.2,2.83,74.7,81.6
 Momentum All 20,SCCO,1.76,192.7,1.96,130.1,99.9
 Momentum All 20,ENGI11,1.73,214.2,4.65,35.6,69.5
-Momentum All 20,NUE,1.25,74.6,1.74,145.9,100.0
-Momentum Brazilian 20,BRKM6,10.29,8.7,1.78,12.7,45.7
-Momentum Brazilian 20,ALUP3,7.87,36.1,2.26,14.1,28.4
-Momentum Brazilian 20,SANB4,4.68,35.5,2.37,10.7,26.4
-Momentum Brazilian 20,CSAN3,4.35,33.8,3.25,9.4,26.7
-Momentum Brazilian 20,ITSA3,4.1,54.0,3.99,9.3,24.9
-Momentum Brazilian 20,GGBR3,2.93,55.8,2.33,16.0,26.7
-Momentum Brazilian 20,UNIP6,2.18,31.5,1.21,73.6,99.4
-Momentum Brazilian 20,LEVE3,2.09,65.8,2.43,24.3,51.7
-Momentum Brazilian 20,ENEV3,1.76,74.2,2.88,18.0,38.4
-Momentum Brazilian 20,BBDC4,1.72,6.7,0.55,19.8,56.3
-Momentum Brazilian 20,ITUB4,1.45,124.8,2.76,25.9,54.4
-Momentum Brazilian 20,ENGI11,1.43,214.2,4.65,35.6,69.5
-Momentum Brazilian 20,SIMH3,1.33,6.1,0.72,24.0,58.3
-Momentum Brazilian 20,EQTL3,1.27,62.1,1.84,46.8,77.0
-Momentum Brazilian 20,CSMG3,1.12,99.4,1.95,56.5,85.2
+Momentum All 20,NUE,1.21,74.6,1.74,145.9,100.0
+Momentum Brazilian 20,BRKM6,9.78,8.7,1.78,12.7,45.7
+Momentum Brazilian 20,ALUP3,8.02,36.1,2.26,14.1,28.4
+Momentum Brazilian 20,CSAN3,6.06,33.8,3.25,9.4,26.7
+Momentum Brazilian 20,SANB4,4.85,35.5,2.37,10.7,26.4
+Momentum Brazilian 20,ITSA3,4.48,54.0,3.99,9.3,24.9
+Momentum Brazilian 20,GGBR3,3.2,55.8,2.33,16.0,26.7
+Momentum Brazilian 20,UNIP6,2.29,31.5,1.21,73.6,99.4
+Momentum Brazilian 20,LEVE3,2.12,65.8,2.43,24.3,51.7
+Momentum Brazilian 20,ENEV3,1.82,74.2,2.88,18.0,38.4
+Momentum Brazilian 20,BBDC4,1.81,6.7,0.55,19.8,56.3
+Momentum Brazilian 20,ITUB4,1.49,124.8,2.76,25.9,54.4
+Momentum Brazilian 20,ENGI11,1.41,214.2,4.65,35.6,69.5
+Momentum Brazilian 20,SIMH3,1.35,6.1,0.72,24.0,58.3
+Momentum Brazilian 20,CSMG3,1.21,99.4,1.95,56.5,85.2
+Momentum Brazilian 20,EQTL3,1.18,109.3,2.92,41.5,73.7
 Momentum International 20,BBD,15.48,7.7,1.95,5.3,19.6
 Momentum International 20,VRTX,12.01,26.2,1.57,64.2,60.2
 Momentum International 20,JD,8.9,21.8,1.91,24.5,60.1
@@ -2172,23 +2172,23 @@ Momentum International 20,SCCO,2.68,192.7,1.96,130.1,99.9
 Momentum International 20,AMT,2.68,241.3,2.13,122.9,100.0
 Momentum International 20,EMR,2.53,500.2,2.83,74.7,81.6
 Momentum International 20,AEP,2.33,68.1,1.45,68.8,95.5
-Mean Reversion All 20,AMZN,16.98,-60.4,0.15,143.3,100.0
-Mean Reversion All 20,BRK-A,7.6,-100.0,0.42,199.9,100.0
-Mean Reversion All 20,HAL,7.59,-11.7,0.43,110.2,100.0
-Mean Reversion All 20,CAT,7.55,-77.2,0.28,102.1,97.5
-Mean Reversion All 20,SAP,7.44,-14.1,-0.01,78.2,95.9
-Mean Reversion All 20,PLD,7.18,-98.8,0.52,112.0,99.7
-Mean Reversion All 20,ADI,5.88,-100.0,-3.24,123.8,100.0
-Mean Reversion All 20,TSLA,5.47,-99.9,-0.26,125.3,100.0
-Mean Reversion All 20,LRCX,5.3,-100.0,-2.01,136.2,100.0
-Mean Reversion All 20,TSM,5.26,-100.0,-1.18,146.8,100.0
-Mean Reversion All 20,TXN,4.17,-68.3,0.38,145.0,100.0
-Mean Reversion All 20,MELI,3.8,-100.0,-0.57,130.9,95.7
-Mean Reversion All 20,AEM,3.72,-6.4,1.23,120.9,100.0
-Mean Reversion All 20,AMGN,3.15,-28.0,1.2,67.7,92.0
-Mean Reversion All 20,RADL3,2.97,-8.6,0.28,22.8,55.0
-Mean Reversion All 20,CMG,2.97,-13.8,0.71,25.4,54.1
-Mean Reversion All 20,ALUP11,2.96,-89.9,-0.64,24.0,50.2
+Mean Reversion All 20,AMZN,15.86,-60.4,0.15,143.3,100.0
+Mean Reversion All 20,HAL,8.01,-11.7,0.43,110.2,100.0
+Mean Reversion All 20,BRK-A,8.0,-100.0,0.42,199.9,100.0
+Mean Reversion All 20,CAT,7.87,-77.2,0.28,102.1,97.5
+Mean Reversion All 20,SAP,7.84,-14.1,-0.01,78.2,95.9
+Mean Reversion All 20,PLD,6.78,-98.8,0.52,112.0,99.7
+Mean Reversion All 20,ADI,6.56,-100.0,-3.24,123.8,100.0
+Mean Reversion All 20,TSLA,6.32,-99.9,-0.26,125.3,100.0
+Mean Reversion All 20,TSM,5.78,-100.0,-1.18,146.8,100.0
+Mean Reversion All 20,TXN,4.4,-68.3,0.38,145.0,100.0
+Mean Reversion All 20,MELI,4.0,-100.0,-0.57,130.9,95.7
+Mean Reversion All 20,AEM,3.91,-6.4,1.23,120.9,100.0
+Mean Reversion All 20,RADL3,3.5,-8.6,0.28,22.8,55.0
+Mean Reversion All 20,CMG,3.5,-13.8,0.71,25.4,54.1
+Mean Reversion All 20,ALUP11,3.46,-89.9,-0.64,24.0,50.2
+Mean Reversion All 20,AMGN,3.43,-28.0,1.2,67.7,92.0
+Mean Reversion All 20,LRCX,0.77,-100.0,-2.01,136.2,100.0
 Mean Reversion Brazilian 20,ALUP11,50.0,-89.9,-0.64,24.0,50.2
 Mean Reversion Brazilian 20,RADL3,50.0,-8.6,0.28,22.8,55.0
 Mean Reversion International 20,AMZN,15.78,-60.4,0.15,143.3,100.0
@@ -2206,39 +2206,39 @@ Mean Reversion International 20,AEM,4.56,-6.4,1.23,120.9,100.0
 Mean Reversion International 20,AMGN,3.87,-28.0,1.2,67.7,92.0
 Mean Reversion International 20,CMG,3.1,-13.8,0.71,25.4,54.1
 Mean Reversion International 20,LRCX,0.93,-100.0,-2.01,136.2,100.0
-Quality All 20,ITSA3,9.15,54.0,3.99,9.3,24.9
-Quality All 20,CSAN3,9.15,33.8,3.25,9.4,26.7
-Quality All 20,KO,9.15,30.9,2.83,24.2,22.6
-Quality All 20,SANB4,9.15,35.5,2.37,10.7,26.4
-Quality All 20,GGBR3,9.15,55.8,2.33,16.0,26.7
-Quality All 20,ALUP3,9.15,36.1,2.26,14.1,28.4
-Quality All 20,ENEV3,3.28,74.2,2.88,18.0,38.4
-Quality All 20,ENGI11,3.19,214.2,4.65,35.6,69.5
-Quality All 20,PG,3.16,290.9,3.04,40.9,41.0
-Quality All 20,ITUB4,3.14,124.8,2.76,25.9,54.4
-Quality All 20,LEVE3,2.8,65.8,2.43,24.3,51.7
-Quality All 20,SNY,2.32,133.1,2.56,34.5,59.3
-Quality All 20,REGN,2.31,520.3,3.2,81.2,99.2
-Quality All 20,EOG,2.04,226.9,2.44,94.5,99.0
-Quality All 20,INTC,1.66,354.3,3.06,127.3,100.0
-Quality All 20,XOM,1.48,240.8,2.85,80.8,90.5
-Quality All 20,EMR,0.83,500.2,2.83,74.7,81.6
-Quality All 20,AMT,0.56,241.3,2.13,122.9,100.0
-Quality Brazilian 20,KLBN4,8.73,4.2,1.84,2.0,7.2
-Quality Brazilian 20,BRKM6,8.73,8.7,1.78,12.7,45.7
-Quality Brazilian 20,EALT4,8.73,2.0,1.35,11.5,33.1
-Quality Brazilian 20,ALUP3,6.1,36.1,2.26,14.1,28.4
-Quality Brazilian 20,SANB4,4.26,35.5,2.37,10.7,26.4
-Quality Brazilian 20,CSAN3,3.97,33.8,3.25,9.4,26.7
-Quality Brazilian 20,ITSA3,3.94,54.0,3.99,9.3,24.9
-Quality Brazilian 20,GGBR3,2.7,55.8,2.33,16.0,26.7
-Quality Brazilian 20,LEVE3,1.81,65.8,2.43,24.3,51.7
-Quality Brazilian 20,UNIP6,1.7,31.5,1.21,73.6,99.4
-Quality Brazilian 20,ENEV3,1.47,74.2,2.88,18.0,38.4
-Quality Brazilian 20,ENGI11,1.19,214.2,4.65,35.6,69.5
-Quality Brazilian 20,ITUB4,1.15,124.8,2.76,25.9,54.4
-Quality Brazilian 20,EQTL3,1.0,62.1,1.84,46.8,77.0
-Quality Brazilian 20,CSMG3,0.88,99.4,1.95,56.5,85.2
+Quality All 20,ITSA3,10.23,54.0,3.99,9.3,24.9
+Quality All 20,CSAN3,10.23,33.8,3.25,9.4,26.7
+Quality All 20,KO,10.23,30.9,2.83,24.2,22.6
+Quality All 20,SANB4,10.23,35.5,2.37,10.7,26.4
+Quality All 20,ALUP3,10.23,36.1,2.26,14.1,28.4
+Quality All 20,LEVE3,3.62,65.8,2.43,24.3,51.7
+Quality All 20,PG,3.58,290.9,3.04,40.9,41.0
+Quality All 20,ENEV3,2.93,74.2,2.88,18.0,38.4
+Quality All 20,EOG,2.81,226.9,2.44,94.5,99.0
+Quality All 20,ITUB4,2.36,124.8,2.76,25.9,54.4
+Quality All 20,ENGI11,2.35,214.2,4.65,35.6,69.5
+Quality All 20,SNY,2.26,133.1,2.56,34.5,59.3
+Quality All 20,EQTL3,2.09,109.3,2.92,41.5,73.7
+Quality All 20,REGN,2.0,520.3,3.2,81.2,99.2
+Quality All 20,XOM,1.98,240.8,2.85,80.8,90.5
+Quality All 20,INTC,1.55,354.3,3.06,127.3,100.0
+Quality All 20,EMR,0.68,500.2,2.83,74.7,81.6
+Quality All 20,GGBR3,0.2,55.8,2.33,16.0,26.7
+Quality Brazilian 20,KLBN4,8.41,4.2,1.84,2.0,7.2
+Quality Brazilian 20,BRKM6,8.41,8.7,1.78,12.7,45.7
+Quality Brazilian 20,EALT4,8.41,2.0,1.35,11.5,33.1
+Quality Brazilian 20,ALUP3,6.33,36.1,2.26,14.1,28.4
+Quality Brazilian 20,CSAN3,4.91,33.8,3.25,9.4,26.7
+Quality Brazilian 20,SANB4,4.47,35.5,2.37,10.7,26.4
+Quality Brazilian 20,ITSA3,4.43,54.0,3.99,9.3,24.9
+Quality Brazilian 20,GGBR3,3.04,55.8,2.33,16.0,26.7
+Quality Brazilian 20,LEVE3,1.86,65.8,2.43,24.3,51.7
+Quality Brazilian 20,UNIP6,1.82,31.5,1.21,73.6,99.4
+Quality Brazilian 20,ENEV3,1.55,74.2,2.88,18.0,38.4
+Quality Brazilian 20,ITUB4,1.2,124.8,2.76,25.9,54.4
+Quality Brazilian 20,ENGI11,1.18,214.2,4.65,35.6,69.5
+Quality Brazilian 20,EQTL3,0.98,109.3,2.92,41.5,73.7
+Quality Brazilian 20,CSMG3,0.97,99.4,1.95,56.5,85.2
 Quality International 20,VRTX,12.73,26.2,1.57,64.2,60.2
 Quality International 20,CIG,9.73,2.7,1.26,2.2,6.3
 Quality International 20,BBD,8.9,7.7,1.95,5.3,19.6
@@ -2259,36 +2259,36 @@ Quality International 20,MS,2.87,144.6,1.87,114.0,99.7
 Quality International 20,AMT,2.83,241.3,2.13,122.9,100.0
 Quality International 20,SCCO,2.83,192.7,1.96,130.1,99.9
 Quality International 20,EMR,2.67,500.2,2.83,74.7,81.6
-Value All 20,ITSA3,9.72,54.0,3.99,9.3,24.9
-Value All 20,GGBR3,9.72,55.8,2.33,16.0,26.7
-Value All 20,PG,4.05,290.9,3.04,40.9,41.0
-Value All 20,ENEV3,3.75,74.2,2.88,18.0,38.4
-Value All 20,ENGI11,3.75,214.2,4.65,35.6,69.5
-Value All 20,EOG,3.43,226.9,2.44,94.5,99.0
-Value All 20,ITUB4,3.27,124.8,2.76,25.9,54.4
-Value All 20,SNY,2.82,133.1,2.56,34.5,59.3
-Value All 20,REGN,2.71,520.3,3.2,81.2,99.2
-Value All 20,INTC,2.42,354.3,3.06,127.3,100.0
-Value All 20,XOM,2.03,240.8,2.85,80.8,90.5
-Value All 20,EMR,1.05,500.2,2.83,74.7,81.6
-Value All 20,MMM,1.02,218.1,2.12,45.3,56.3
-Value All 20,AMT,0.99,241.3,2.13,122.9,100.0
-Value All 20,SCCO,0.68,192.7,1.96,130.1,99.9
-Value Brazilian 20,BRKM6,8.73,8.7,1.78,12.7,45.7
-Value Brazilian 20,KLBN4,8.73,4.2,1.84,2.0,7.2
-Value Brazilian 20,ABEV3,8.73,2.5,0.36,9.3,20.9
-Value Brazilian 20,ALUP3,6.08,36.1,2.26,14.1,28.4
-Value Brazilian 20,SANB4,4.24,35.5,2.37,10.7,26.4
-Value Brazilian 20,CSAN3,3.96,33.8,3.25,9.4,26.7
-Value Brazilian 20,ITSA3,3.93,54.0,3.99,9.3,24.9
-Value Brazilian 20,GGBR3,2.7,55.8,2.33,16.0,26.7
-Value Brazilian 20,LEVE3,1.81,65.8,2.43,24.3,51.7
-Value Brazilian 20,UNIP6,1.7,31.5,1.21,73.6,99.4
-Value Brazilian 20,ENEV3,1.47,74.2,2.88,18.0,38.4
-Value Brazilian 20,ENGI11,1.19,214.2,4.65,35.6,69.5
-Value Brazilian 20,ITUB4,1.15,124.8,2.76,25.9,54.4
-Value Brazilian 20,EQTL3,1.0,62.1,1.84,46.8,77.0
-Value Brazilian 20,CSMG3,0.88,99.4,1.95,56.5,85.2
+Value All 20,ITSA3,10.09,54.0,3.99,9.3,24.9
+Value All 20,ENEV3,6.61,74.2,2.88,18.0,38.4
+Value All 20,PG,4.18,290.9,3.04,40.9,41.0
+Value All 20,EOG,3.65,226.9,2.44,94.5,99.0
+Value All 20,ENGI11,3.6,214.2,4.65,35.6,69.5
+Value All 20,ITUB4,3.35,124.8,2.76,25.9,54.4
+Value All 20,REGN,3.07,520.3,3.2,81.2,99.2
+Value All 20,SNY,3.01,133.1,2.56,34.5,59.3
+Value All 20,EQTL3,2.95,109.3,2.92,41.5,73.7
+Value All 20,INTC,2.73,354.3,3.06,127.3,100.0
+Value All 20,XOM,2.24,240.8,2.85,80.8,90.5
+Value All 20,EMR,1.14,500.2,2.83,74.7,81.6
+Value All 20,MMM,1.13,218.1,2.12,45.3,56.3
+Value All 20,AMT,1.07,241.3,2.13,122.9,100.0
+Value All 20,SCCO,0.73,192.7,1.96,130.1,99.9
+Value Brazilian 20,BRKM6,8.41,8.7,1.78,12.7,45.7
+Value Brazilian 20,KLBN4,8.41,4.2,1.84,2.0,7.2
+Value Brazilian 20,ABEV3,8.41,2.5,0.36,9.3,20.9
+Value Brazilian 20,ALUP3,6.31,36.1,2.26,14.1,28.4
+Value Brazilian 20,CSAN3,4.92,33.8,3.25,9.4,26.7
+Value Brazilian 20,SANB4,4.46,35.5,2.37,10.7,26.4
+Value Brazilian 20,ITSA3,4.42,54.0,3.99,9.3,24.9
+Value Brazilian 20,GGBR3,3.04,55.8,2.33,16.0,26.7
+Value Brazilian 20,LEVE3,1.86,65.8,2.43,24.3,51.7
+Value Brazilian 20,UNIP6,1.82,31.5,1.21,73.6,99.4
+Value Brazilian 20,ENEV3,1.55,74.2,2.88,18.0,38.4
+Value Brazilian 20,ITUB4,1.2,124.8,2.76,25.9,54.4
+Value Brazilian 20,ENGI11,1.18,214.2,4.65,35.6,69.5
+Value Brazilian 20,EQTL3,0.98,109.3,2.92,41.5,73.7
+Value Brazilian 20,CSMG3,0.97,99.4,1.95,56.5,85.2
 Value International 20,VRTX,12.73,26.2,1.57,64.2,60.2
 Value International 20,CIG,9.73,2.7,1.26,2.2,6.3
 Value International 20,BBD,8.9,7.7,1.95,5.3,19.6
@@ -2309,40 +2309,40 @@ Value International 20,MS,2.87,144.6,1.87,114.0,99.7
 Value International 20,AMT,2.83,241.3,2.13,122.9,100.0
 Value International 20,SCCO,2.83,192.7,1.96,130.1,99.9
 Value International 20,EMR,2.67,500.2,2.83,74.7,81.6
-Growth All 20,ENEV3,13.71,74.2,2.88,18.0,38.4
-Growth All 20,SLB,8.79,71.4,1.42,125.4,100.0
-Growth All 20,ITUB4,6.12,124.8,2.76,25.9,54.4
-Growth All 20,PG,5.65,290.9,3.04,40.9,41.0
-Growth All 20,EOG,5.18,226.9,2.44,94.5,99.0
-Growth All 20,ENGI11,5.12,214.2,4.65,35.6,69.5
-Growth All 20,REGN,4.52,520.3,3.2,81.2,99.2
-Growth All 20,SNY,4.28,133.1,2.56,34.5,59.3
-Growth All 20,INTC,4.0,354.3,3.06,127.3,100.0
-Growth All 20,XOM,3.31,240.8,2.85,80.8,90.5
-Growth All 20,MS,2.5,144.6,1.87,114.0,99.7
-Growth All 20,EMR,1.91,500.2,2.83,74.7,81.6
-Growth All 20,AMT,1.77,241.3,2.13,122.9,100.0
-Growth All 20,AEP,1.75,68.1,1.45,68.8,95.5
-Growth All 20,MMM,1.56,218.1,2.12,45.3,56.3
-Growth All 20,SCCO,1.34,192.7,1.96,130.1,99.9
-Growth All 20,CSMG3,0.28,99.4,1.95,56.5,85.2
-Growth All 20,GGBR3,0.28,55.8,2.33,16.0,26.7
-Growth Brazilian 20,KLBN4,11.3,4.2,1.84,2.0,7.2
-Growth Brazilian 20,ALUP3,8.86,36.1,2.26,14.1,28.4
-Growth Brazilian 20,SANB4,5.1,35.5,2.37,10.7,26.4
-Growth Brazilian 20,CSAN3,4.73,33.8,3.25,9.4,26.7
-Growth Brazilian 20,ITSA3,4.42,54.0,3.99,9.3,24.9
-Growth Brazilian 20,GGBR3,3.18,55.8,2.33,16.0,26.7
-Growth Brazilian 20,UNIP6,2.46,31.5,1.21,73.6,99.4
-Growth Brazilian 20,LEVE3,2.3,65.8,2.43,24.3,51.7
-Growth Brazilian 20,ENEV3,1.95,74.2,2.88,18.0,38.4
-Growth Brazilian 20,BBDC4,1.93,6.7,0.55,19.8,56.3
-Growth Brazilian 20,ITUB4,1.63,124.8,2.76,25.9,54.4
-Growth Brazilian 20,ENGI11,1.59,214.2,4.65,35.6,69.5
-Growth Brazilian 20,SIMH3,1.49,6.1,0.72,24.0,58.3
-Growth Brazilian 20,EQTL3,1.43,62.1,1.84,46.8,77.0
-Growth Brazilian 20,CSMG3,1.26,99.4,1.95,56.5,85.2
-Growth Brazilian 20,RADL3,1.15,-8.6,0.28,22.8,55.0
+Growth All 20,ENEV3,12.3,74.2,2.88,18.0,38.4
+Growth All 20,EQTL3,10.24,109.3,2.92,41.5,73.7
+Growth All 20,SLB,7.93,71.4,1.42,125.4,100.0
+Growth All 20,ITUB4,5.5,124.8,2.76,25.9,54.4
+Growth All 20,PG,5.09,290.9,3.04,40.9,41.0
+Growth All 20,EOG,4.68,226.9,2.44,94.5,99.0
+Growth All 20,ENGI11,4.57,214.2,4.65,35.6,69.5
+Growth All 20,REGN,4.06,520.3,3.2,81.2,99.2
+Growth All 20,SNY,3.85,133.1,2.56,34.5,59.3
+Growth All 20,INTC,3.61,354.3,3.06,127.3,100.0
+Growth All 20,XOM,2.99,240.8,2.85,80.8,90.5
+Growth All 20,MS,2.26,144.6,1.87,114.0,99.7
+Growth All 20,EMR,1.73,500.2,2.83,74.7,81.6
+Growth All 20,AMT,1.59,241.3,2.13,122.9,100.0
+Growth All 20,AEP,1.58,68.1,1.45,68.8,95.5
+Growth All 20,MMM,1.41,218.1,2.12,45.3,56.3
+Growth All 20,SCCO,1.21,192.7,1.96,130.1,99.9
+Growth All 20,CSMG3,0.25,99.4,1.95,56.5,85.2
+Growth Brazilian 20,KLBN4,10.68,4.2,1.84,2.0,7.2
+Growth Brazilian 20,ALUP3,8.95,36.1,2.26,14.1,28.4
+Growth Brazilian 20,CSAN3,6.73,33.8,3.25,9.4,26.7
+Growth Brazilian 20,SANB4,5.25,35.5,2.37,10.7,26.4
+Growth Brazilian 20,ITSA3,4.79,54.0,3.99,9.3,24.9
+Growth Brazilian 20,GGBR3,3.45,55.8,2.33,16.0,26.7
+Growth Brazilian 20,UNIP6,2.55,31.5,1.21,73.6,99.4
+Growth Brazilian 20,LEVE3,2.32,65.8,2.43,24.3,51.7
+Growth Brazilian 20,ENEV3,2.01,74.2,2.88,18.0,38.4
+Growth Brazilian 20,BBDC4,2.01,6.7,0.55,19.8,56.3
+Growth Brazilian 20,ITUB4,1.67,124.8,2.76,25.9,54.4
+Growth Brazilian 20,ENGI11,1.56,214.2,4.65,35.6,69.5
+Growth Brazilian 20,SIMH3,1.5,6.1,0.72,24.0,58.3
+Growth Brazilian 20,CSMG3,1.35,99.4,1.95,56.5,85.2
+Growth Brazilian 20,EQTL3,1.31,109.3,2.92,41.5,73.7
+Growth Brazilian 20,RADL3,1.16,-8.6,0.28,22.8,55.0
 Growth International 20,BBD,15.45,7.7,1.95,5.3,19.6
 Growth International 20,VRTX,11.88,26.2,1.57,64.2,60.2
 Growth International 20,JD,9.36,21.8,1.91,24.5,60.1
@@ -2363,44 +2363,44 @@ Growth International 20,SCCO,2.67,192.7,1.96,130.1,99.9
 Growth International 20,AMT,2.67,241.3,2.13,122.9,100.0
 Growth International 20,EMR,2.53,500.2,2.83,74.7,81.6
 Growth International 20,AEP,2.32,68.1,1.45,68.8,95.5
-High Frequency All 20,TSM,17.28,-100.0,-1.18,146.8,100.0
-High Frequency All 20,SIMH3,9.29,6.1,0.72,24.0,58.3
-High Frequency All 20,HAL,6.18,-11.7,0.43,110.2,100.0
-High Frequency All 20,BRK-A,6.18,-100.0,0.42,199.9,100.0
-High Frequency All 20,VALE3,6.18,6.8,0.7,92.8,99.1
-High Frequency All 20,SLB,6.18,71.4,1.42,125.4,100.0
-High Frequency All 20,PLD,5.73,-98.8,0.52,112.0,99.7
-High Frequency All 20,MMM,4.62,218.1,2.12,45.3,56.3
-High Frequency All 20,ITUB4,4.2,124.8,2.76,25.9,54.4
-High Frequency All 20,TSLA,4.11,-99.9,-0.26,125.3,100.0
-High Frequency All 20,SNY,3.6,133.1,2.56,34.5,59.3
-High Frequency All 20,LRCX,3.39,-100.0,-2.01,136.2,100.0
-High Frequency All 20,MELI,3.09,-100.0,-0.57,130.9,95.7
-High Frequency All 20,BBDC4,2.97,6.7,0.55,19.8,56.3
-High Frequency All 20,RADL3,2.97,-8.6,0.28,22.8,55.0
-High Frequency All 20,GGBR3,2.95,55.8,2.33,16.0,26.7
-High Frequency All 20,AEP,2.91,68.1,1.45,68.8,95.5
-High Frequency All 20,EMR,2.88,500.2,2.83,74.7,81.6
-High Frequency All 20,ALUP11,2.76,-89.9,-0.64,24.0,50.2
-High Frequency All 20,AMGN,2.52,-28.0,1.2,67.7,92.0
-High Frequency Brazilian 20,RADL3,6.14,-8.6,0.28,22.8,55.0
-High Frequency Brazilian 20,SIMH3,6.14,6.1,0.72,24.0,58.3
-High Frequency Brazilian 20,ITUB4,6.14,124.8,2.76,25.9,54.4
-High Frequency Brazilian 20,BBDC4,6.14,6.7,0.55,19.8,56.3
-High Frequency Brazilian 20,CSAN3,6.14,33.8,3.25,9.4,26.7
-High Frequency Brazilian 20,KLBN4,6.14,4.2,1.84,2.0,7.2
-High Frequency Brazilian 20,SANB4,6.14,35.5,2.37,10.7,26.4
-High Frequency Brazilian 20,RAIL3,6.14,2.9,0.34,14.8,36.0
-High Frequency Brazilian 20,ABEV3,6.14,2.5,0.36,9.3,20.9
-High Frequency Brazilian 20,ITSA3,5.26,54.0,3.99,9.3,24.9
-High Frequency Brazilian 20,VALE3,4.69,6.8,0.7,92.8,99.1
-High Frequency Brazilian 20,GGBR3,4.08,55.8,2.33,16.0,26.7
-High Frequency Brazilian 20,EQTL3,4.02,62.1,1.84,46.8,77.0
-High Frequency Brazilian 20,ENEV3,3.76,74.2,2.88,18.0,38.4
+High Frequency All 20,SIMH3,10.82,6.1,0.72,24.0,58.3
+High Frequency All 20,VALE3,7.18,6.8,0.7,92.8,99.1
+High Frequency All 20,HAL,7.17,-11.7,0.43,110.2,100.0
+High Frequency All 20,BRK-A,7.16,-100.0,0.42,199.9,100.0
+High Frequency All 20,SLB,7.15,71.4,1.42,125.4,100.0
+High Frequency All 20,PLD,5.78,-98.8,0.52,112.0,99.7
+High Frequency All 20,MMM,5.36,218.1,2.12,45.3,56.3
+High Frequency All 20,TSLA,5.36,-99.9,-0.26,125.3,100.0
+High Frequency All 20,ITUB4,4.88,124.8,2.76,25.9,54.4
+High Frequency All 20,TSM,4.71,-100.0,-1.18,146.8,100.0
+High Frequency All 20,SNY,4.18,133.1,2.56,34.5,59.3
+High Frequency All 20,RADL3,3.74,-8.6,0.28,22.8,55.0
+High Frequency All 20,GGBR3,3.74,55.8,2.33,16.0,26.7
+High Frequency All 20,EMR,3.74,500.2,2.83,74.7,81.6
+High Frequency All 20,BBDC4,3.73,6.7,0.55,19.8,56.3
+High Frequency All 20,MELI,3.73,-100.0,-0.57,130.9,95.7
+High Frequency All 20,AEP,3.73,68.1,1.45,68.8,95.5
+High Frequency All 20,ALUP11,3.68,-89.9,-0.64,24.0,50.2
+High Frequency All 20,AMGN,3.62,-28.0,1.2,67.7,92.0
+High Frequency All 20,LRCX,0.55,-100.0,-2.01,136.2,100.0
+High Frequency Brazilian 20,RADL3,6.06,-8.6,0.28,22.8,55.0
+High Frequency Brazilian 20,SIMH3,6.06,6.1,0.72,24.0,58.3
+High Frequency Brazilian 20,ITUB4,6.06,124.8,2.76,25.9,54.4
+High Frequency Brazilian 20,BBDC4,6.06,6.7,0.55,19.8,56.3
+High Frequency Brazilian 20,CSAN3,6.06,33.8,3.25,9.4,26.7
+High Frequency Brazilian 20,KLBN4,6.06,4.2,1.84,2.0,7.2
+High Frequency Brazilian 20,SANB4,6.06,35.5,2.37,10.7,26.4
+High Frequency Brazilian 20,RAIL3,6.06,2.9,0.34,14.8,36.0
+High Frequency Brazilian 20,ABEV3,6.06,2.5,0.36,9.3,20.9
+High Frequency Brazilian 20,VALE3,6.06,6.8,0.7,92.8,99.1
+High Frequency Brazilian 20,ITSA3,5.84,54.0,3.99,9.3,24.9
+High Frequency Brazilian 20,GGBR3,4.13,55.8,2.33,16.0,26.7
+High Frequency Brazilian 20,ENEV3,3.78,74.2,2.88,18.0,38.4
 High Frequency Brazilian 20,CSMG3,3.67,99.4,1.95,56.5,85.2
-High Frequency Brazilian 20,LEVE3,3.5,65.8,2.43,24.3,51.7
-High Frequency Brazilian 20,ENGI11,3.26,214.2,4.65,35.6,69.5
-High Frequency Brazilian 20,ALUP11,0.17,-89.9,-0.64,24.0,50.2
+High Frequency Brazilian 20,LEVE3,3.51,65.8,2.43,24.3,51.7
+High Frequency Brazilian 20,ENGI11,3.25,214.2,4.65,35.6,69.5
+High Frequency Brazilian 20,EQTL3,2.89,109.3,2.92,41.5,73.7
+High Frequency Brazilian 20,ALUP11,0.18,-89.9,-0.64,24.0,50.2
 High Frequency International 20,TSM,15.53,-100.0,-1.18,146.8,100.0
 High Frequency International 20,ADI,15.53,-100.0,-3.24,123.8,100.0
 High Frequency International 20,NFLX,6.43,72.5,1.62,120.3,100.0
@@ -2421,43 +2421,43 @@ High Frequency International 20,EMR,2.7,500.2,2.83,74.7,81.6
 High Frequency International 20,AEP,2.49,68.1,1.45,68.8,95.5
 High Frequency International 20,AMGN,2.37,-28.0,1.2,67.7,92.0
 High Frequency International 20,CMG,2.14,-13.8,0.71,25.4,54.1
-Low Turnover All 20,ALUP3,10.37,36.1,2.26,14.1,28.4
-Low Turnover All 20,CSAN3,10.37,33.8,3.25,9.4,26.7
-Low Turnover All 20,KLBN4,10.37,4.2,1.84,2.0,7.2
-Low Turnover All 20,SANB4,10.37,35.5,2.37,10.7,26.4
-Low Turnover All 20,NFLX,10.37,72.5,1.62,120.3,100.0
-Low Turnover All 20,ITSA3,9.02,54.0,3.99,9.3,24.9
-Low Turnover All 20,GGBR3,6.6,55.8,2.33,16.0,26.7
-Low Turnover All 20,BBDC4,4.7,6.7,0.55,19.8,56.3
-Low Turnover All 20,SIMH3,4.07,6.1,0.72,24.0,58.3
-Low Turnover All 20,ENEV3,3.58,74.2,2.88,18.0,38.4
-Low Turnover All 20,SLB,3.56,71.4,1.42,125.4,100.0
-Low Turnover All 20,ENGI11,3.34,214.2,4.65,35.6,69.5
-Low Turnover All 20,ITUB4,3.14,124.8,2.76,25.9,54.4
-Low Turnover All 20,SNY,2.83,133.1,2.56,34.5,59.3
-Low Turnover All 20,VALE3,1.99,6.8,0.7,92.8,99.1
-Low Turnover All 20,AEP,1.28,68.1,1.45,68.8,95.5
-Low Turnover All 20,AMT,1.2,241.3,2.13,122.9,100.0
-Low Turnover All 20,EMR,1.02,500.2,2.83,74.7,81.6
-Low Turnover All 20,MMM,0.99,218.1,2.12,45.3,56.3
+Low Turnover All 20,ALUP3,10.35,36.1,2.26,14.1,28.4
+Low Turnover All 20,CSAN3,10.35,33.8,3.25,9.4,26.7
+Low Turnover All 20,KLBN4,10.35,4.2,1.84,2.0,7.2
+Low Turnover All 20,SANB4,10.35,35.5,2.37,10.7,26.4
+Low Turnover All 20,NFLX,10.35,72.5,1.62,120.3,100.0
+Low Turnover All 20,ITSA3,9.67,54.0,3.99,9.3,24.9
+Low Turnover All 20,GGBR3,6.43,55.8,2.33,16.0,26.7
+Low Turnover All 20,BBDC4,4.51,6.7,0.55,19.8,56.3
+Low Turnover All 20,SIMH3,4.18,6.1,0.72,24.0,58.3
+Low Turnover All 20,ENEV3,3.57,74.2,2.88,18.0,38.4
+Low Turnover All 20,SLB,3.52,71.4,1.42,125.4,100.0
+Low Turnover All 20,ITUB4,3.25,124.8,2.76,25.9,54.4
+Low Turnover All 20,SNY,2.93,133.1,2.56,34.5,59.3
+Low Turnover All 20,EQTL3,2.78,109.3,2.92,41.5,73.7
+Low Turnover All 20,VALE3,2.04,6.8,0.7,92.8,99.1
+Low Turnover All 20,AEP,1.35,68.1,1.45,68.8,95.5
+Low Turnover All 20,AMT,1.17,241.3,2.13,122.9,100.0
+Low Turnover All 20,MMM,1.04,218.1,2.12,45.3,56.3
+Low Turnover All 20,EMR,1.03,500.2,2.83,74.7,81.6
 Low Turnover All 20,SCCO,0.79,192.7,1.96,130.1,99.9
-Low Turnover Brazilian 20,KLBN4,11.03,4.2,1.84,2.0,7.2
-Low Turnover Brazilian 20,ABEV3,11.03,2.5,0.36,9.3,20.9
-Low Turnover Brazilian 20,ALUP3,7.37,36.1,2.26,14.1,28.4
-Low Turnover Brazilian 20,SANB4,5.24,35.5,2.37,10.7,26.4
-Low Turnover Brazilian 20,CSAN3,5.22,33.8,3.25,9.4,26.7
-Low Turnover Brazilian 20,ITSA3,4.78,54.0,3.99,9.3,24.9
-Low Turnover Brazilian 20,RAIL3,4.32,2.9,0.34,14.8,36.0
-Low Turnover Brazilian 20,GGBR3,3.25,55.8,2.33,16.0,26.7
-Low Turnover Brazilian 20,LEVE3,2.36,65.8,2.43,24.3,51.7
-Low Turnover Brazilian 20,ENEV3,1.92,74.2,2.88,18.0,38.4
-Low Turnover Brazilian 20,BBDC4,1.87,6.7,0.55,19.8,56.3
-Low Turnover Brazilian 20,ENGI11,1.54,214.2,4.65,35.6,69.5
-Low Turnover Brazilian 20,ITUB4,1.54,124.8,2.76,25.9,54.4
-Low Turnover Brazilian 20,SIMH3,1.45,6.1,0.72,24.0,58.3
-Low Turnover Brazilian 20,EQTL3,1.4,62.1,1.84,46.8,77.0
-Low Turnover Brazilian 20,VALE3,1.33,6.8,0.7,92.8,99.1
-Low Turnover Brazilian 20,CSMG3,1.28,99.4,1.95,56.5,85.2
+Low Turnover Brazilian 20,KLBN4,10.52,4.2,1.84,2.0,7.2
+Low Turnover Brazilian 20,ABEV3,10.52,2.5,0.36,9.3,20.9
+Low Turnover Brazilian 20,ALUP3,7.76,36.1,2.26,14.1,28.4
+Low Turnover Brazilian 20,CSAN3,6.56,33.8,3.25,9.4,26.7
+Low Turnover Brazilian 20,SANB4,5.43,35.5,2.37,10.7,26.4
+Low Turnover Brazilian 20,ITSA3,5.14,54.0,3.99,9.3,24.9
+Low Turnover Brazilian 20,RAIL3,3.98,2.9,0.34,14.8,36.0
+Low Turnover Brazilian 20,GGBR3,3.57,55.8,2.33,16.0,26.7
+Low Turnover Brazilian 20,LEVE3,2.37,65.8,2.43,24.3,51.7
+Low Turnover Brazilian 20,ENEV3,1.99,74.2,2.88,18.0,38.4
+Low Turnover Brazilian 20,BBDC4,1.94,6.7,0.55,19.8,56.3
+Low Turnover Brazilian 20,ITUB4,1.58,124.8,2.76,25.9,54.4
+Low Turnover Brazilian 20,ENGI11,1.51,214.2,4.65,35.6,69.5
+Low Turnover Brazilian 20,VALE3,1.48,6.8,0.7,92.8,99.1
+Low Turnover Brazilian 20,SIMH3,1.46,6.1,0.72,24.0,58.3
+Low Turnover Brazilian 20,CSMG3,1.36,99.4,1.95,56.5,85.2
+Low Turnover Brazilian 20,EQTL3,1.27,109.3,2.92,41.5,73.7
 Low Turnover International 20,VRTX,10.98,26.2,1.57,64.2,60.2
 Low Turnover International 20,NFLX,7.37,72.5,1.62,120.3,100.0
 Low Turnover International 20,NUE,6.56,74.6,1.74,145.9,100.0
@@ -2511,39 +2511,39 @@ Swing Trading International 20,XOM,4.15,240.8,2.85,80.8,90.5
 Swing Trading International 20,INTC,3.72,354.3,3.06,127.3,100.0
 Swing Trading International 20,REGN,3.62,520.3,3.2,81.2,99.2
 Swing Trading International 20,EOG,3.61,226.9,2.44,94.5,99.0
-Risk Parity All 20,ITSA3,8.93,54.0,3.99,9.3,24.9
-Risk Parity All 20,CSAN3,8.93,33.8,3.25,9.4,26.7
-Risk Parity All 20,KO,8.93,30.9,2.83,24.2,22.6
-Risk Parity All 20,SANB4,8.93,35.5,2.37,10.7,26.4
-Risk Parity All 20,ALUP3,8.93,36.1,2.26,14.1,28.4
-Risk Parity All 20,BBD,8.93,7.7,1.95,5.3,19.6
-Risk Parity All 20,GGBR3,7.39,55.8,2.33,16.0,26.7
-Risk Parity All 20,PG,2.93,290.9,3.04,40.9,41.0
-Risk Parity All 20,ENEV3,2.67,74.2,2.88,18.0,38.4
-Risk Parity All 20,LEVE3,2.42,65.8,2.43,24.3,51.7
+Risk Parity All 20,ITSA3,10.23,54.0,3.99,9.3,24.9
+Risk Parity All 20,CSAN3,10.23,33.8,3.25,9.4,26.7
+Risk Parity All 20,KO,10.23,30.9,2.83,24.2,22.6
+Risk Parity All 20,SANB4,10.23,35.5,2.37,10.7,26.4
+Risk Parity All 20,ALUP3,10.23,36.1,2.26,14.1,28.4
+Risk Parity All 20,LEVE3,3.62,65.8,2.43,24.3,51.7
+Risk Parity All 20,PG,3.58,290.9,3.04,40.9,41.0
+Risk Parity All 20,ENEV3,2.93,74.2,2.88,18.0,38.4
+Risk Parity All 20,EOG,2.81,226.9,2.44,94.5,99.0
+Risk Parity All 20,ITUB4,2.36,124.8,2.76,25.9,54.4
 Risk Parity All 20,ENGI11,2.35,214.2,4.65,35.6,69.5
-Risk Parity All 20,ITUB4,2.16,124.8,2.76,25.9,54.4
-Risk Parity All 20,EOG,2.01,226.9,2.44,94.5,99.0
-Risk Parity All 20,SNY,1.88,133.1,2.56,34.5,59.3
-Risk Parity All 20,REGN,1.56,520.3,3.2,81.2,99.2
-Risk Parity All 20,XOM,1.49,240.8,2.85,80.8,90.5
-Risk Parity All 20,INTC,1.18,354.3,3.06,127.3,100.0
-Risk Parity All 20,EMR,0.54,500.2,2.83,74.7,81.6
-Risk Parity Brazilian 20,KLBN4,8.73,4.2,1.84,2.0,7.2
-Risk Parity Brazilian 20,BRKM6,8.73,8.7,1.78,12.7,45.7
-Risk Parity Brazilian 20,EALT4,8.73,2.0,1.35,11.5,33.1
-Risk Parity Brazilian 20,ALUP3,6.1,36.1,2.26,14.1,28.4
-Risk Parity Brazilian 20,SANB4,4.26,35.5,2.37,10.7,26.4
-Risk Parity Brazilian 20,CSAN3,3.97,33.8,3.25,9.4,26.7
-Risk Parity Brazilian 20,ITSA3,3.94,54.0,3.99,9.3,24.9
-Risk Parity Brazilian 20,GGBR3,2.7,55.8,2.33,16.0,26.7
-Risk Parity Brazilian 20,LEVE3,1.81,65.8,2.43,24.3,51.7
-Risk Parity Brazilian 20,UNIP6,1.7,31.5,1.21,73.6,99.4
-Risk Parity Brazilian 20,ENEV3,1.47,74.2,2.88,18.0,38.4
-Risk Parity Brazilian 20,ENGI11,1.19,214.2,4.65,35.6,69.5
-Risk Parity Brazilian 20,ITUB4,1.15,124.8,2.76,25.9,54.4
-Risk Parity Brazilian 20,EQTL3,1.0,62.1,1.84,46.8,77.0
-Risk Parity Brazilian 20,CSMG3,0.88,99.4,1.95,56.5,85.2
+Risk Parity All 20,SNY,2.26,133.1,2.56,34.5,59.3
+Risk Parity All 20,EQTL3,2.09,109.3,2.92,41.5,73.7
+Risk Parity All 20,REGN,2.0,520.3,3.2,81.2,99.2
+Risk Parity All 20,XOM,1.98,240.8,2.85,80.8,90.5
+Risk Parity All 20,INTC,1.55,354.3,3.06,127.3,100.0
+Risk Parity All 20,EMR,0.68,500.2,2.83,74.7,81.6
+Risk Parity All 20,GGBR3,0.2,55.8,2.33,16.0,26.7
+Risk Parity Brazilian 20,KLBN4,8.41,4.2,1.84,2.0,7.2
+Risk Parity Brazilian 20,BRKM6,8.41,8.7,1.78,12.7,45.7
+Risk Parity Brazilian 20,EALT4,8.41,2.0,1.35,11.5,33.1
+Risk Parity Brazilian 20,ALUP3,6.33,36.1,2.26,14.1,28.4
+Risk Parity Brazilian 20,CSAN3,4.91,33.8,3.25,9.4,26.7
+Risk Parity Brazilian 20,SANB4,4.47,35.5,2.37,10.7,26.4
+Risk Parity Brazilian 20,ITSA3,4.43,54.0,3.99,9.3,24.9
+Risk Parity Brazilian 20,GGBR3,3.04,55.8,2.33,16.0,26.7
+Risk Parity Brazilian 20,LEVE3,1.86,65.8,2.43,24.3,51.7
+Risk Parity Brazilian 20,UNIP6,1.82,31.5,1.21,73.6,99.4
+Risk Parity Brazilian 20,ENEV3,1.55,74.2,2.88,18.0,38.4
+Risk Parity Brazilian 20,ITUB4,1.2,124.8,2.76,25.9,54.4
+Risk Parity Brazilian 20,ENGI11,1.18,214.2,4.65,35.6,69.5
+Risk Parity Brazilian 20,EQTL3,0.98,109.3,2.92,41.5,73.7
+Risk Parity Brazilian 20,CSMG3,0.97,99.4,1.95,56.5,85.2
 Risk Parity International 20,VRTX,13.03,26.2,1.57,64.2,60.2
 Risk Parity International 20,CIG,8.77,2.7,1.26,2.2,6.3
 Risk Parity International 20,BSBR,8.75,2.8,0.83,5.3,14.1
@@ -2584,29 +2584,29 @@ Max Sharpe All 20,CAT,0.5,-77.2,0.28,102.1,97.5
 Max Sharpe All 20,ADI,0.5,-100.0,-3.24,123.8,100.0
 Max Sharpe Brazilian 20,GGBR3,12.5,55.8,2.33,16.0,26.7
 Max Sharpe Brazilian 20,LEVE3,12.5,65.8,2.43,24.3,51.7
+Max Sharpe Brazilian 20,EQTL3,12.5,109.3,2.92,41.5,73.7
 Max Sharpe Brazilian 20,ENGI11,12.5,214.2,4.65,35.6,69.5
 Max Sharpe Brazilian 20,ENEV3,10.94,74.2,2.88,18.0,38.4
 Max Sharpe Brazilian 20,ALUP11,10.5,-89.9,-0.64,24.0,50.2
 Max Sharpe Brazilian 20,ITSA3,9.76,54.0,3.99,9.3,24.9
 Max Sharpe Brazilian 20,CSMG3,8.06,99.4,1.95,56.5,85.2
-Max Sharpe Brazilian 20,CSAN3,6.7,33.8,3.25,9.4,26.7
-Max Sharpe Brazilian 20,EQTL3,6.39,62.1,1.84,46.8,77.0
 Max Sharpe Brazilian 20,ITUB4,5.16,124.8,2.76,25.9,54.4
+Max Sharpe Brazilian 20,CSAN3,0.59,33.8,3.25,9.4,26.7
 Max Sharpe Brazilian 20,ABEV3,0.5,2.5,0.36,9.3,20.9
+Max Sharpe Brazilian 20,CYRE3,0.5,0.1,0.14,28.8,64.5
+Max Sharpe Brazilian 20,EALT4,0.5,2.0,1.35,11.5,33.1
+Max Sharpe Brazilian 20,BBDC4,0.5,6.7,0.55,19.8,56.3
 Max Sharpe Brazilian 20,BRKM6,0.5,8.7,1.78,12.7,45.7
 Max Sharpe Brazilian 20,KLBN4,0.5,4.2,1.84,2.0,7.2
-Max Sharpe Brazilian 20,EALT4,0.5,2.0,1.35,11.5,33.1
-Max Sharpe Brazilian 20,CYRE3,0.5,0.1,0.14,28.8,64.5
-Max Sharpe Brazilian 20,BBDC4,0.5,6.7,0.55,19.8,56.3
 Max Sharpe International 20,AEP,8.14,68.1,1.45,68.8,95.5
 Max Sharpe International 20,EMR,7.49,500.2,2.83,74.7,81.6
+Max Sharpe International 20,REGN,7.0,520.3,3.2,81.2,99.2
 Max Sharpe International 20,INTC,7.0,354.3,3.06,127.3,100.0
 Max Sharpe International 20,XOM,7.0,240.8,2.85,80.8,90.5
 Max Sharpe International 20,EOG,7.0,226.9,2.44,94.5,99.0
 Max Sharpe International 20,AMT,7.0,241.3,2.13,122.9,100.0
 Max Sharpe International 20,SCCO,7.0,192.7,1.96,130.1,99.9
 Max Sharpe International 20,MS,7.0,144.6,1.87,114.0,99.7
-Max Sharpe International 20,REGN,7.0,520.3,3.2,81.2,99.2
 Max Sharpe International 20,SNY,6.02,133.1,2.56,34.5,59.3
 Max Sharpe International 20,PG,5.75,290.9,3.04,40.9,41.0
 Max Sharpe International 20,MMM,4.68,218.1,2.12,45.3,56.3
@@ -2638,25 +2638,25 @@ Min Variance All 20,CAT,3.88,-77.2,0.28,102.1,97.5
 Min Variance All 20,NFLX,3.62,72.5,1.62,120.3,100.0
 Min Variance All 20,NUE,3.38,74.6,1.74,145.9,100.0
 Min Variance All 20,AMZN,2.1,-60.4,0.15,143.3,100.0
+Min Variance Brazilian 20,EQTL3,12.5,109.3,2.92,41.5,73.7
 Min Variance Brazilian 20,ENGI11,12.5,214.2,4.65,35.6,69.5
-Min Variance Brazilian 20,LEVE3,11.21,65.8,2.43,24.3,51.7
 Min Variance Brazilian 20,ENEV3,10.94,74.2,2.88,18.0,38.4
-Min Variance Brazilian 20,GGBR3,10.75,55.8,2.33,16.0,26.7
+Min Variance Brazilian 20,LEVE3,10.49,65.8,2.43,24.3,51.7
+Min Variance Brazilian 20,GGBR3,10.12,55.8,2.33,16.0,26.7
 Min Variance Brazilian 20,CSMG3,8.06,99.4,1.95,56.5,85.2
-Min Variance Brazilian 20,SANB4,7.16,35.5,2.37,10.7,26.4
-Min Variance Brazilian 20,EQTL3,6.39,62.1,1.84,46.8,77.0
-Min Variance Brazilian 20,ITSA4,5.48,21.5,2.71,10.5,29.1
+Min Variance Brazilian 20,SANB4,6.85,35.5,2.37,10.7,26.4
 Min Variance Brazilian 20,ITUB4,5.16,124.8,2.76,25.9,54.4
-Min Variance Brazilian 20,BRKM6,3.7,8.7,1.78,12.7,45.7
+Min Variance Brazilian 20,ITSA4,4.76,21.5,2.71,10.5,29.1
 Min Variance Brazilian 20,VALE3,3.5,6.8,0.7,92.8,99.1
+Min Variance Brazilian 20,BRKM6,3.05,8.7,1.78,12.7,45.7
 Min Variance Brazilian 20,UNIP6,2.63,31.5,1.21,73.6,99.4
-Min Variance Brazilian 20,EALT4,2.43,2.0,1.35,11.5,33.1
-Min Variance Brazilian 20,ALUP11,2.21,-89.9,-0.64,24.0,50.2
-Min Variance Brazilian 20,BBDC4,1.99,6.7,0.55,19.8,56.3
-Min Variance Brazilian 20,RAIL3,1.58,2.9,0.34,14.8,36.0
+Min Variance Brazilian 20,ALUP11,2.16,-89.9,-0.64,24.0,50.2
+Min Variance Brazilian 20,EALT4,1.77,2.0,1.35,11.5,33.1
+Min Variance Brazilian 20,BBDC4,1.34,6.7,0.55,19.8,56.3
 Min Variance Brazilian 20,CYRE3,1.0,0.1,0.14,28.8,64.5
-Min Variance Brazilian 20,RADL3,0.67,-8.6,0.28,22.8,55.0
-Min Variance Brazilian 20,SIMH3,0.61,6.1,0.72,24.0,58.3
+Min Variance Brazilian 20,RAIL3,0.79,2.9,0.34,14.8,36.0
+Min Variance Brazilian 20,SIMH3,0.5,6.1,0.72,24.0,58.3
+Min Variance Brazilian 20,RADL3,0.5,-8.6,0.28,22.8,55.0
 Min Variance International 20,TXN,7.0,-68.3,0.38,145.0,100.0
 Min Variance International 20,MELI,7.0,-100.0,-0.57,130.9,95.7
 Min Variance International 20,SCCO,7.0,192.7,1.96,130.1,99.9
@@ -2695,42 +2695,42 @@ Max Diversification All 20,AMT,3.06,241.3,2.13,122.9,100.0
 Max Diversification All 20,ALUP11,2.69,-89.9,-0.64,24.0,50.2
 Max Diversification All 20,AEM,2.4,-6.4,1.23,120.9,100.0
 Max Diversification All 20,AMGN,2.29,-28.0,1.2,67.7,92.0
-Max Diversification Brazilian 20,ABEV3,7.36,2.5,0.36,9.3,20.9
-Max Diversification Brazilian 20,BRKM6,7.36,8.7,1.78,12.7,45.7
-Max Diversification Brazilian 20,CYRE3,7.36,0.1,0.14,28.8,64.5
-Max Diversification Brazilian 20,EALT4,7.36,2.0,1.35,11.5,33.1
-Max Diversification Brazilian 20,KLBN4,7.36,4.2,1.84,2.0,7.2
-Max Diversification Brazilian 20,BBDC4,6.63,6.7,0.55,19.8,56.3
-Max Diversification Brazilian 20,ITUB4,5.16,124.8,2.76,25.9,54.4
-Max Diversification Brazilian 20,ITSA3,3.38,54.0,3.99,9.3,24.9
-Max Diversification Brazilian 20,CSAN3,3.09,33.8,3.25,9.4,26.7
-Max Diversification Brazilian 20,EQTL3,2.96,62.1,1.84,46.8,77.0
-Max Diversification Brazilian 20,GGBR3,2.64,55.8,2.33,16.0,26.7
-Max Diversification Brazilian 20,CSMG3,2.58,99.4,1.95,56.5,85.2
-Max Diversification Brazilian 20,ENEV3,2.55,74.2,2.88,18.0,38.4
-Max Diversification Brazilian 20,LEVE3,2.36,65.8,2.43,24.3,51.7
-Max Diversification Brazilian 20,ENGI11,2.21,214.2,4.65,35.6,69.5
+Max Diversification Brazilian 20,ABEV3,7.26,2.5,0.36,9.3,20.9
+Max Diversification Brazilian 20,BRKM6,7.26,8.7,1.78,12.7,45.7
+Max Diversification Brazilian 20,CYRE3,7.26,0.1,0.14,28.8,64.5
+Max Diversification Brazilian 20,EALT4,7.26,2.0,1.35,11.5,33.1
+Max Diversification Brazilian 20,KLBN4,7.26,4.2,1.84,2.0,7.2
+Max Diversification Brazilian 20,BBDC4,6.53,6.7,0.55,19.8,56.3
+Max Diversification Brazilian 20,CSAN3,5.66,33.8,3.25,9.4,26.7
+Max Diversification Brazilian 20,ITUB4,4.94,124.8,2.76,25.9,54.4
+Max Diversification Brazilian 20,ITSA3,3.32,54.0,3.99,9.3,24.9
+Max Diversification Brazilian 20,GGBR3,2.59,55.8,2.33,16.0,26.7
+Max Diversification Brazilian 20,CSMG3,2.55,99.4,1.95,56.5,85.2
+Max Diversification Brazilian 20,ENEV3,2.49,74.2,2.88,18.0,38.4
+Max Diversification Brazilian 20,LEVE3,2.3,65.8,2.43,24.3,51.7
+Max Diversification Brazilian 20,ENGI11,2.14,214.2,4.65,35.6,69.5
+Max Diversification Brazilian 20,EQTL3,1.96,109.3,2.92,41.5,73.7
 Max Diversification Brazilian 20,ALUP11,0.18,-89.9,-0.64,24.0,50.2
-Max Diversification International 20,AMZN,17.98,-60.4,0.15,143.3,100.0
-Max Diversification International 20,NUE,7.78,74.6,1.74,145.9,100.0
-Max Diversification International 20,NFLX,7.02,72.5,1.62,120.3,100.0
-Max Diversification International 20,CAT,6.23,-77.2,0.28,102.1,97.5
-Max Diversification International 20,SAP,6.19,-14.1,-0.01,78.2,95.9
-Max Diversification International 20,PLD,5.92,-98.8,0.52,112.0,99.7
-Max Diversification International 20,TSM,5.63,-100.0,-1.18,146.8,100.0
-Max Diversification International 20,TSLA,4.63,-99.9,-0.26,125.3,100.0
-Max Diversification International 20,PG,3.85,290.9,3.04,40.9,41.0
-Max Diversification International 20,LRCX,3.43,-100.0,-2.01,136.2,100.0
-Max Diversification International 20,VRTX,3.25,26.2,1.57,64.2,60.2
-Max Diversification International 20,INTC,3.17,354.3,3.06,127.3,100.0
-Max Diversification International 20,REGN,3.16,520.3,3.2,81.2,99.2
-Max Diversification International 20,XOM,3.16,240.8,2.85,80.8,90.5
-Max Diversification International 20,EOG,3.16,226.9,2.44,94.5,99.0
-Max Diversification International 20,TXN,3.15,-68.3,0.38,145.0,100.0
-Max Diversification International 20,JD,3.08,21.8,1.91,24.5,60.1
-Max Diversification International 20,AEM,3.07,-6.4,1.23,120.9,100.0
-Max Diversification International 20,CMG,3.06,-13.8,0.71,25.4,54.1
-Max Diversification International 20,AEP,3.06,68.1,1.45,68.8,95.5
+Max Diversification International 20,AMZN,16.15,-60.4,0.15,143.3,100.0
+Max Diversification International 20,NUE,8.21,74.6,1.74,145.9,100.0
+Max Diversification International 20,NFLX,7.43,72.5,1.62,120.3,100.0
+Max Diversification International 20,SAP,6.55,-14.1,-0.01,78.2,95.9
+Max Diversification International 20,CAT,6.52,-77.2,0.28,102.1,97.5
+Max Diversification International 20,TSLA,5.5,-99.9,-0.26,125.3,100.0
+Max Diversification International 20,PLD,5.46,-98.8,0.52,112.0,99.7
+Max Diversification International 20,TSM,4.41,-100.0,-1.18,146.8,100.0
+Max Diversification International 20,PG,4.07,290.9,3.04,40.9,41.0
+Max Diversification International 20,INTC,3.56,354.3,3.06,127.3,100.0
+Max Diversification International 20,CMG,3.55,-13.8,0.71,25.4,54.1
+Max Diversification International 20,JD,3.55,21.8,1.91,24.5,60.1
+Max Diversification International 20,AEP,3.55,68.1,1.45,68.8,95.5
+Max Diversification International 20,REGN,3.55,520.3,3.2,81.2,99.2
+Max Diversification International 20,XOM,3.55,240.8,2.85,80.8,90.5
+Max Diversification International 20,EOG,3.55,226.9,2.44,94.5,99.0
+Max Diversification International 20,TXN,3.54,-68.3,0.38,145.0,100.0
+Max Diversification International 20,AEM,3.43,-6.4,1.23,120.9,100.0
+Max Diversification International 20,VRTX,3.37,26.2,1.57,64.2,60.2
+Max Diversification International 20,LRCX,0.52,-100.0,-2.01,136.2,100.0
 Concentrated All 20,REGN,12.5,520.3,3.2,81.2,99.2
 Concentrated All 20,EMR,12.5,500.2,2.83,74.7,81.6
 Concentrated All 20,ENGI11,12.5,214.2,4.65,35.6,69.5
@@ -2741,9 +2741,9 @@ Concentrated All 20,PG,12.5,290.9,3.04,40.9,41.0
 Concentrated Brazilian 20,ENGI11,12.5,214.2,4.65,35.6,69.5
 Concentrated Brazilian 20,ITUB4,12.5,124.8,2.76,25.9,54.4
 Concentrated Brazilian 20,ITSA3,12.5,54.0,3.99,9.3,24.9
+Concentrated Brazilian 20,EQTL3,12.5,109.3,2.92,41.5,73.7
 Concentrated Brazilian 20,ENEV3,12.5,74.2,2.88,18.0,38.4
 Concentrated Brazilian 20,CSAN3,12.5,33.8,3.25,9.4,26.7
-Concentrated Brazilian 20,LEVE3,12.5,65.8,2.43,24.3,51.7
 Concentrated International 20,REGN,12.5,520.3,3.2,81.2,99.2
 Concentrated International 20,EMR,12.5,500.2,2.83,74.7,81.6
 Concentrated International 20,INTC,12.5,354.3,3.06,127.3,100.0
@@ -2773,24 +2773,24 @@ Mega Diversified All 20,NFLX,3.87,72.5,1.62,120.3,100.0
 Mega Diversified All 20,NUE,3.67,74.6,1.74,145.9,100.0
 Mega Diversified All 20,AMZN,2.63,-60.4,0.15,143.3,100.0
 Mega Diversified Brazilian 20,ENGI11,12.5,214.2,4.65,35.6,69.5
-Mega Diversified Brazilian 20,ENEV3,10.77,74.2,2.88,18.0,38.4
-Mega Diversified Brazilian 20,LEVE3,10.27,65.8,2.43,24.3,51.7
-Mega Diversified Brazilian 20,GGBR3,9.8,55.8,2.33,16.0,26.7
-Mega Diversified Brazilian 20,ITSA3,8.94,54.0,3.99,9.3,24.9
+Mega Diversified Brazilian 20,EQTL3,12.12,109.3,2.92,41.5,73.7
+Mega Diversified Brazilian 20,ENEV3,10.14,74.2,2.88,18.0,38.4
+Mega Diversified Brazilian 20,LEVE3,9.62,65.8,2.43,24.3,51.7
+Mega Diversified Brazilian 20,GGBR3,9.24,55.8,2.33,16.0,26.7
+Mega Diversified Brazilian 20,ITSA3,8.34,54.0,3.99,9.3,24.9
 Mega Diversified Brazilian 20,CSMG3,8.06,99.4,1.95,56.5,85.2
-Mega Diversified Brazilian 20,SANB4,6.55,35.5,2.37,10.7,26.4
-Mega Diversified Brazilian 20,EQTL3,6.39,62.1,1.84,46.8,77.0
-Mega Diversified Brazilian 20,CSAN3,5.87,33.8,3.25,9.4,26.7
+Mega Diversified Brazilian 20,SANB4,5.94,35.5,2.37,10.7,26.4
+Mega Diversified Brazilian 20,CSAN3,5.25,33.8,3.25,9.4,26.7
 Mega Diversified Brazilian 20,ITUB4,5.16,124.8,2.76,25.9,54.4
 Mega Diversified Brazilian 20,VALE3,3.5,6.8,0.7,92.8,99.1
-Mega Diversified Brazilian 20,BRKM6,2.71,8.7,1.78,12.7,45.7
 Mega Diversified Brazilian 20,UNIP6,2.63,31.5,1.21,73.6,99.4
-Mega Diversified Brazilian 20,ALUP11,2.19,-89.9,-0.64,24.0,50.2
-Mega Diversified Brazilian 20,CYRE3,1.0,0.1,0.14,28.8,64.5
-Mega Diversified Brazilian 20,BBDC4,0.98,6.7,0.55,19.8,56.3
-Mega Diversified Brazilian 20,RAIL3,0.65,2.9,0.34,14.8,36.0
-Mega Diversified Brazilian 20,RADL3,0.5,-8.6,0.28,22.8,55.0
+Mega Diversified Brazilian 20,ALUP11,2.15,-89.9,-0.64,24.0,50.2
+Mega Diversified Brazilian 20,BRKM6,2.12,8.7,1.78,12.7,45.7
+Mega Diversified Brazilian 20,CYRE3,0.75,0.1,0.14,28.8,64.5
 Mega Diversified Brazilian 20,SIMH3,0.5,6.1,0.72,24.0,58.3
+Mega Diversified Brazilian 20,BBDC4,0.5,6.7,0.55,19.8,56.3
+Mega Diversified Brazilian 20,RADL3,0.5,-8.6,0.28,22.8,55.0
+Mega Diversified Brazilian 20,RAIL3,0.5,2.9,0.34,14.8,36.0
 Mega Diversified International 20,MELI,7.0,-100.0,-0.57,130.9,95.7
 Mega Diversified International 20,TXN,7.0,-68.3,0.38,145.0,100.0
 Mega Diversified International 20,AMT,7.0,241.3,2.13,122.9,100.0
@@ -2870,21 +2870,21 @@ Inverse Vol All 20,AMT,0.31,241.3,2.13,122.9,100.0
 Inverse Vol All 20,ADI,0.31,-100.0,-3.24,123.8,100.0
 Inverse Vol All 20,AMZN,0.27,-60.4,0.15,143.3,100.0
 Inverse Vol All 20,BRK-A,0.19,-100.0,0.42,199.9,100.0
-Inverse Vol Brazilian 20,KLBN4,14.71,4.2,1.84,2.0,7.2
+Inverse Vol Brazilian 20,KLBN4,14.7,4.2,1.84,2.0,7.2
 Inverse Vol Brazilian 20,ITSA3,3.1,54.0,3.99,9.3,24.9
-Inverse Vol Brazilian 20,ABEV3,3.09,2.5,0.36,9.3,20.9
-Inverse Vol Brazilian 20,CSAN3,3.06,33.8,3.25,9.4,26.7
+Inverse Vol Brazilian 20,ABEV3,3.08,2.5,0.36,9.3,20.9
+Inverse Vol Brazilian 20,CSAN3,3.05,33.8,3.25,9.4,26.7
 Inverse Vol Brazilian 20,EALT4,2.49,2.0,1.35,11.5,33.1
 Inverse Vol Brazilian 20,BRKM6,2.27,8.7,1.78,12.7,45.7
-Inverse Vol Brazilian 20,GGBR3,1.8,55.8,2.33,16.0,26.7
-Inverse Vol Brazilian 20,ENEV3,1.6,74.2,2.88,18.0,38.4
+Inverse Vol Brazilian 20,GGBR3,1.79,55.8,2.33,16.0,26.7
+Inverse Vol Brazilian 20,ENEV3,1.59,74.2,2.88,18.0,38.4
 Inverse Vol Brazilian 20,BBDC4,1.45,6.7,0.55,19.8,56.3
 Inverse Vol Brazilian 20,ALUP11,1.19,-89.9,-0.64,24.0,50.2
 Inverse Vol Brazilian 20,LEVE3,1.18,65.8,2.43,24.3,51.7
 Inverse Vol Brazilian 20,ITUB4,1.11,124.8,2.76,25.9,54.4
 Inverse Vol Brazilian 20,CYRE3,1.0,0.1,0.14,28.8,64.5
 Inverse Vol Brazilian 20,ENGI11,0.81,214.2,4.65,35.6,69.5
-Inverse Vol Brazilian 20,EQTL3,0.61,62.1,1.84,46.8,77.0
+Inverse Vol Brazilian 20,EQTL3,0.69,109.3,2.92,41.5,73.7
 Inverse Vol Brazilian 20,CSMG3,0.51,99.4,1.95,56.5,85.2
 Inverse Vol International 20,CIG,41.68,2.7,1.26,2.2,6.3
 Inverse Vol International 20,BSBR,17.45,2.8,0.83,5.3,14.1
@@ -2924,23 +2924,23 @@ Kelly All 20,BSBR,3.91,2.8,0.83,5.3,14.1
 Kelly All 20,AMZN,0.59,-60.4,0.15,143.3,100.0
 Kelly All 20,ALUP3,0.45,36.1,2.26,14.1,28.4
 Kelly All 20,CYRE3,0.31,0.1,0.14,28.8,64.5
-Kelly Brazilian 20,ABEV3,7.37,2.5,0.36,9.3,20.9
-Kelly Brazilian 20,BRKM6,7.37,8.7,1.78,12.7,45.7
-Kelly Brazilian 20,ENGI11,7.37,214.2,4.65,35.6,69.5
-Kelly Brazilian 20,GGBR3,7.37,55.8,2.33,16.0,26.7
-Kelly Brazilian 20,LEVE3,7.37,65.8,2.43,24.3,51.7
-Kelly Brazilian 20,CSAN3,6.6,33.8,3.25,9.4,26.7
-Kelly Brazilian 20,ENEV3,6.45,74.2,2.88,18.0,38.4
-Kelly Brazilian 20,ITSA3,5.75,54.0,3.99,9.3,24.9
-Kelly Brazilian 20,BBDC4,4.96,6.7,0.55,19.8,56.3
-Kelly Brazilian 20,CSMG3,4.75,99.4,1.95,56.5,85.2
-Kelly Brazilian 20,SANB4,4.22,35.5,2.37,10.7,26.4
-Kelly Brazilian 20,EQTL3,3.77,62.1,1.84,46.8,77.0
-Kelly Brazilian 20,ITUB4,3.04,124.8,2.76,25.9,54.4
-Kelly Brazilian 20,SIMH3,1.37,6.1,0.72,24.0,58.3
-Kelly Brazilian 20,KLBN4,0.93,4.2,1.84,2.0,7.2
-Kelly Brazilian 20,ALUP3,0.51,36.1,2.26,14.1,28.4
-Kelly Brazilian 20,CYRE3,0.35,0.1,0.14,28.8,64.5
+Kelly Brazilian 20,ABEV3,7.11,2.5,0.36,9.3,20.9
+Kelly Brazilian 20,BRKM6,7.11,8.7,1.78,12.7,45.7
+Kelly Brazilian 20,ENGI11,7.11,214.2,4.65,35.6,69.5
+Kelly Brazilian 20,EQTL3,7.11,109.3,2.92,41.5,73.7
+Kelly Brazilian 20,GGBR3,7.11,55.8,2.33,16.0,26.7
+Kelly Brazilian 20,LEVE3,7.11,65.8,2.43,24.3,51.7
+Kelly Brazilian 20,CSAN3,6.37,33.8,3.25,9.4,26.7
+Kelly Brazilian 20,ENEV3,6.23,74.2,2.88,18.0,38.4
+Kelly Brazilian 20,ITSA3,5.55,54.0,3.99,9.3,24.9
+Kelly Brazilian 20,BBDC4,4.79,6.7,0.55,19.8,56.3
+Kelly Brazilian 20,CSMG3,4.58,99.4,1.95,56.5,85.2
+Kelly Brazilian 20,SANB4,4.07,35.5,2.37,10.7,26.4
+Kelly Brazilian 20,ITUB4,2.93,124.8,2.76,25.9,54.4
+Kelly Brazilian 20,SIMH3,1.32,6.1,0.72,24.0,58.3
+Kelly Brazilian 20,KLBN4,0.89,4.2,1.84,2.0,7.2
+Kelly Brazilian 20,ALUP3,0.49,36.1,2.26,14.1,28.4
+Kelly Brazilian 20,CYRE3,0.34,0.1,0.14,28.8,64.5
 Kelly International 20,AMGN,6.53,-28.0,1.2,67.7,92.0
 Kelly International 20,AMT,6.53,241.3,2.13,122.9,100.0
 Kelly International 20,BBD,6.53,7.7,1.95,5.3,19.6
