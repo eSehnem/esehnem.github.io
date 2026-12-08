@@ -1,89 +1,89 @@
 Portfolio,Stock,Weight_Pct,Return_Pct,Sharpe_Ratio,Risk_Volatility_Pct,Risk_MaxDrawdown_Pct
-High Risk All,BPAC11,31.74,260.0,2.69,43.5,76.4
-High Risk All,INTC,12.07,141.8,2.1,125.4,100.0
-High Risk All,SCHW,10.92,225.2,3.34,33.0,71.4
-High Risk All,VRTX,7.86,188.2,2.31,62.6,61.0
-High Risk All,CSMG3,5.9,133.0,2.58,59.3,87.5
-High Risk All,EMR,4.64,220.6,2.27,60.3,70.7
-High Risk All,NVS,4.33,468.0,2.65,72.6,75.1
-High Risk All,DIS,4.1,375.8,2.69,49.6,68.6
-High Risk All,AMT,3.64,238.2,2.17,131.7,100.0
-Medium Risk All,BPAC11,18.24,260.0,2.69,43.5,76.4
-Medium Risk All,PYPL,18.24,207.7,2.65,27.3,32.2
-Medium Risk All,EMR,9.87,220.6,2.27,60.3,70.7
-Medium Risk All,DIS,8.88,375.8,2.69,49.6,68.6
-Medium Risk All,VRTX,8.47,188.2,2.31,62.6,61.0
-Medium Risk All,EQTL3,7.81,97.7,2.76,40.2,72.7
-Medium Risk All,SCHW,7.26,225.2,3.34,33.0,71.4
-Medium Risk All,NVS,4.03,468.0,2.65,72.6,75.1
-Low Risk All,BBD,26.11,9.3,2.42,5.3,19.4
-Low Risk All,KO,17.65,37.1,3.16,26.5,25.9
-Low Risk All,BLAU3,12.01,36.3,2.4,12.0,32.4
-Low Risk All,PYPL,7.89,207.7,2.65,27.3,32.2
-Low Risk All,SCHW,7.17,225.2,3.34,33.0,71.4
-Low Risk All,PNVL3,5.64,59.2,3.18,14.8,37.8
-Low Risk All,ALUP3,5.05,38.7,2.43,13.7,27.8
-Low Risk All,ENEV3,3.03,55.9,2.37,18.2,38.5
-High Risk Brazilian,LEVE3,25.51,65.4,2.42,24.4,51.8
-High Risk Brazilian,BPAC11,14.95,260.0,2.69,43.5,76.4
-High Risk Brazilian,EQTL3,11.72,97.7,2.76,40.2,72.7
-High Risk Brazilian,PNVL3,9.32,59.2,3.18,14.8,37.8
-High Risk Brazilian,RDOR3,6.52,58.8,2.03,26.6,61.9
-High Risk Brazilian,CSMG3,5.06,133.0,2.58,59.3,87.5
-High Risk Brazilian,CYRE3,4.61,109.3,2.6,29.3,65.0
-Medium Risk Brazilian,LEVE3,23.4,65.4,2.42,24.4,51.8
-Medium Risk Brazilian,BPAC11,22.01,260.0,2.69,43.5,76.4
-Medium Risk Brazilian,PNVL3,8.57,59.2,3.18,14.8,37.8
-Medium Risk Brazilian,RDOR3,5.76,58.8,2.03,26.6,61.9
-Medium Risk Brazilian,ENEV3,4.72,55.9,2.37,18.2,38.5
-Medium Risk Brazilian,CYRE3,4.58,109.3,2.6,29.3,65.0
-Medium Risk Brazilian,CSMG3,4.49,133.0,2.58,59.3,87.5
-Medium Risk Brazilian,EQTL3,3.34,97.7,2.76,40.2,72.7
-Low Risk Brazilian,ABEV3,30.0,24.5,2.17,9.2,20.7
-Low Risk Brazilian,CBAV3,10.31,7.4,2.29,1.7,1.7
-Low Risk Brazilian,ALUP3,5.51,38.7,2.43,13.7,27.8
-Low Risk Brazilian,CAML3,4.04,19.5,2.26,8.5,25.3
-Low Risk Brazilian,BLAU3,3.38,36.3,2.4,12.0,32.4
-Low Risk Brazilian,ENEV3,2.56,55.9,2.37,18.2,38.5
-Low Risk Brazilian,PNVL3,1.96,59.2,3.18,14.8,37.8
-High Risk International,XOM,21.87,130.6,2.14,79.8,99.0
-High Risk International,TJX,18.0,94.6,1.66,108.0,99.6
-High Risk International,SCHW,10.23,225.2,3.34,33.0,71.4
-High Risk International,MS,9.99,121.4,1.74,104.7,95.4
-High Risk International,INTC,9.92,141.8,2.1,125.4,100.0
+High Risk All,BPAC11,23.0,260.0,2.69,43.5,76.4
+High Risk All,CSMG3,10.08,133.0,2.58,59.3,87.5
+High Risk All,DIS,9.79,375.8,2.69,49.6,68.6
+High Risk All,SCHW,9.04,225.2,3.34,33.0,71.4
+High Risk All,INTC,8.74,141.8,2.1,125.4,100.0
+High Risk All,AMT,8.71,238.2,2.17,131.7,100.0
+High Risk All,EMR,7.92,220.6,2.27,60.3,70.7
+High Risk All,VRTX,7.74,188.2,2.31,62.6,61.0
+High Risk All,NVS,4.26,468.0,2.65,72.6,75.1
+Medium Risk All,DIS,15.79,375.8,2.69,49.6,68.6
+Medium Risk All,EMR,15.79,220.6,2.27,60.3,70.7
+Medium Risk All,BPAC11,15.36,260.0,2.69,43.5,76.4
+Medium Risk All,PYPL,15.36,207.7,2.65,27.3,32.2
+Medium Risk All,VRTX,7.13,188.2,2.31,62.6,61.0
+Medium Risk All,EQTL3,6.58,97.7,2.76,40.2,72.7
+Medium Risk All,SCHW,6.11,225.2,3.34,33.0,71.4
+Medium Risk All,NVS,3.4,468.0,2.65,72.6,75.1
+Low Risk All,BBD,26.86,9.3,2.42,5.3,19.4
+Low Risk All,KO,18.75,37.1,3.16,26.5,25.9
+Low Risk All,PYPL,8.85,207.7,2.65,27.3,32.2
+Low Risk All,BLAU3,8.5,36.3,2.4,12.0,32.4
+Low Risk All,SCHW,8.04,225.2,3.34,33.0,71.4
+Low Risk All,ALUP3,5.36,38.7,2.43,13.7,27.8
+Low Risk All,PNVL3,4.0,59.2,3.18,14.8,37.8
+Low Risk All,ENEV3,3.22,55.9,2.37,18.2,38.5
+High Risk Brazilian,LEVE3,22.96,65.4,2.42,24.4,51.8
+High Risk Brazilian,CSMG3,12.12,133.0,2.58,59.3,87.5
+High Risk Brazilian,CYRE3,10.84,109.3,2.6,29.3,65.0
+High Risk Brazilian,EQTL3,10.54,97.7,2.76,40.2,72.7
+High Risk Brazilian,PNVL3,9.01,59.2,3.18,14.8,37.8
+High Risk Brazilian,BPAC11,8.15,260.0,2.69,43.5,76.4
+High Risk Brazilian,RDOR3,6.3,58.8,2.03,26.6,61.9
+Medium Risk Brazilian,LEVE3,22.11,65.4,2.42,24.4,51.8
+Medium Risk Brazilian,CYRE3,13.46,109.3,2.6,29.3,65.0
+Medium Risk Brazilian,BPAC11,11.56,260.0,2.69,43.5,76.4
+Medium Risk Brazilian,PNVL3,8.82,59.2,3.18,14.8,37.8
+Medium Risk Brazilian,CSMG3,8.65,133.0,2.58,59.3,87.5
+Medium Risk Brazilian,RDOR3,5.92,58.8,2.03,26.6,61.9
+Medium Risk Brazilian,ENEV3,4.46,55.9,2.37,18.2,38.5
+Medium Risk Brazilian,EQTL3,3.15,97.7,2.76,40.2,72.7
+Low Risk Brazilian,CAML3,13.71,19.5,2.26,8.5,25.3
+Low Risk Brazilian,CBAV3,12.5,7.4,2.29,1.7,1.7
+Low Risk Brazilian,ABEV3,11.29,24.5,2.17,9.2,20.7
+Low Risk Brazilian,BLAU3,10.55,36.3,2.4,12.0,32.4
+Low Risk Brazilian,PNVL3,6.12,59.2,3.18,14.8,37.8
+Low Risk Brazilian,ALUP3,4.59,38.7,2.43,13.7,27.8
+Low Risk Brazilian,ENEV3,2.13,55.9,2.37,18.2,38.5
+High Risk International,XOM,20.57,130.6,2.14,79.8,99.0
+High Risk International,TJX,12.58,94.6,1.66,108.0,99.6
+High Risk International,EMR,11.74,220.6,2.27,60.3,70.7
+High Risk International,SCHW,9.62,225.2,3.34,33.0,71.4
+High Risk International,MS,9.4,121.4,1.74,104.7,95.4
+High Risk International,AMT,9.34,238.2,2.17,131.7,100.0
+High Risk International,INTC,9.33,141.8,2.1,125.4,100.0
 High Risk International,VRTX,7.66,188.2,2.31,62.6,61.0
-High Risk International,EMR,6.7,220.6,2.27,60.3,70.7
-High Risk International,DIS,5.96,375.8,2.69,49.6,68.6
-High Risk International,AMT,5.33,238.2,2.17,131.7,100.0
+High Risk International,DIS,5.42,375.8,2.69,49.6,68.6
 High Risk International,NVS,4.34,468.0,2.65,72.6,75.1
 Medium Risk International,PYPL,24.52,207.7,2.65,27.3,32.2
 Medium Risk International,SCHW,15.12,225.2,3.34,33.0,71.4
 Medium Risk International,XOM,15.04,130.6,2.14,79.8,99.0
-Medium Risk International,CMG,11.44,119.5,2.28,27.2,57.2
+Medium Risk International,EMR,9.4,220.6,2.27,60.3,70.7
+Medium Risk International,CMG,8.53,119.5,2.28,27.2,57.2
+Medium Risk International,MMM,7.59,133.3,1.95,47.2,57.9
 Medium Risk International,VRTX,7.46,188.2,2.31,62.6,61.0
-Medium Risk International,EMR,6.29,220.6,2.27,60.3,70.7
-Medium Risk International,DIS,5.62,375.8,2.69,49.6,68.6
-Medium Risk International,KO,5.55,37.1,3.16,26.5,25.9
-Medium Risk International,MMM,5.08,133.3,1.95,47.2,57.9
+Medium Risk International,DIS,4.33,375.8,2.69,49.6,68.6
+Medium Risk International,KO,4.13,37.1,3.16,26.5,25.9
 Medium Risk International,NVS,3.87,468.0,2.65,72.6,75.1
-Low Risk International,CIG,21.05,3.0,1.4,2.2,6.2
-Low Risk International,PYPL,19.92,207.7,2.65,27.3,32.2
-Low Risk International,DIS,15.79,375.8,2.69,49.6,68.6
-Low Risk International,BBD,8.86,9.3,2.42,5.3,19.4
-Low Risk International,SCHW,8.07,225.2,3.34,33.0,71.4
-Low Risk International,CMG,8.02,119.5,2.28,27.2,57.2
-Low Risk International,PFE,6.7,35.4,1.61,12.1,23.3
-Low Risk International,ABEV,4.2,3.7,1.51,2.6,7.0
-Low Risk International,NVS,3.82,468.0,2.65,72.6,75.1
-Low Risk International,KO,3.58,37.1,3.16,26.5,25.9
+Low Risk International,CIG,25.0,3.0,1.4,2.2,6.2
+Low Risk International,PYPL,23.65,207.7,2.65,27.3,32.2
+Low Risk International,BBD,10.52,9.3,2.42,5.3,19.4
+Low Risk International,SCHW,9.58,225.2,3.34,33.0,71.4
+Low Risk International,PFE,7.96,35.4,1.61,12.1,23.3
+Low Risk International,CMG,7.7,119.5,2.28,27.2,57.2
+Low Risk International,NVS,4.54,468.0,2.65,72.6,75.1
+Low Risk International,ABEV,4.03,3.7,1.51,2.6,7.0
+Low Risk International,DIS,3.59,375.8,2.69,49.6,68.6
+Low Risk International,KO,3.43,37.1,3.16,26.5,25.9
 High Risk All 3,BPAC11,58.33,260.0,2.69,43.5,76.4
 High Risk All 3,DIS,25.0,375.8,2.69,49.6,68.6
 High Risk All 3,NVS,16.67,468.0,2.65,72.6,75.1
 High Risk Brazilian 3,BPAC11,50.0,260.0,2.69,43.5,76.4
 High Risk Brazilian 3,CSMG3,21.43,133.0,2.58,59.3,87.5
-High Risk International 3,NVS,40.0,468.0,2.65,72.6,75.1
+High Risk International 3,AMT,50.0,238.2,2.17,131.7,100.0
 High Risk International 3,DIS,30.0,375.8,2.69,49.6,68.6
-High Risk International 3,AMT,30.0,238.2,2.17,131.7,100.0
+High Risk International 3,NVS,20.0,468.0,2.65,72.6,75.1
 Medium Risk All 3,SCHW,58.33,225.2,3.34,33.0,71.4
 Medium Risk All 3,DIS,25.0,375.8,2.69,49.6,68.6
 Medium Risk All 3,NVS,16.67,468.0,2.65,72.6,75.1
@@ -92,24 +92,24 @@ Medium Risk International 3,SCHW,58.33,225.2,3.34,33.0,71.4
 Medium Risk International 3,DIS,25.0,375.8,2.69,49.6,68.6
 Medium Risk International 3,NVS,16.67,468.0,2.65,72.6,75.1
 Low Risk All 3,PYPL,63.64,207.7,2.65,27.3,32.2
-Low Risk Brazilian 3,PNVL3,42.86,59.2,3.18,14.8,37.8
+Low Risk Brazilian 3,PNVL3,33.33,59.2,3.18,14.8,37.8
 Low Risk International 3,SCHW,35.03,225.2,3.34,33.0,71.4
 Low Risk International 3,PYPL,34.97,207.7,2.65,27.3,32.2
 Low Risk International 3,KO,30.0,37.1,3.16,26.5,25.9
-High Risk All 5,BPAC11,58.33,260.0,2.69,43.5,76.4
-High Risk All 5,NVS,16.67,468.0,2.65,72.6,75.1
-High Risk All 5,EMR,8.79,220.6,2.27,60.3,70.7
-High Risk All 5,AMT,8.69,238.2,2.17,131.7,100.0
-High Risk All 5,DIS,7.52,375.8,2.69,49.6,68.6
+High Risk All 5,BPAC11,26.43,260.0,2.69,43.5,76.4
+High Risk All 5,AMT,25.57,238.2,2.17,131.7,100.0
+High Risk All 5,DIS,18.0,375.8,2.69,49.6,68.6
+High Risk All 5,EMR,18.0,220.6,2.27,60.3,70.7
+High Risk All 5,NVS,12.0,468.0,2.65,72.6,75.1
 High Risk Brazilian 5,BPAC11,50.0,260.0,2.69,43.5,76.4
 High Risk Brazilian 5,EQTL3,14.29,97.7,2.76,40.2,72.7
 High Risk Brazilian 5,CSMG3,10.9,133.0,2.58,59.3,87.5
 High Risk Brazilian 5,CYRE3,10.53,109.3,2.6,29.3,65.0
-High Risk International 5,SCHW,58.33,225.2,3.34,33.0,71.4
-High Risk International 5,NVS,16.67,468.0,2.65,72.6,75.1
-High Risk International 5,EMR,8.82,220.6,2.27,60.3,70.7
-High Risk International 5,AMT,8.7,238.2,2.17,131.7,100.0
-High Risk International 5,DIS,7.48,375.8,2.69,49.6,68.6
+High Risk International 5,SCHW,26.09,225.2,3.34,33.0,71.4
+High Risk International 5,AMT,25.91,238.2,2.17,131.7,100.0
+High Risk International 5,DIS,18.0,375.8,2.69,49.6,68.6
+High Risk International 5,EMR,18.0,220.6,2.27,60.3,70.7
+High Risk International 5,NVS,12.0,468.0,2.65,72.6,75.1
 Medium Risk All 5,BPAC11,22.15,260.0,2.69,43.5,76.4
 Medium Risk All 5,SCHW,21.6,225.2,3.34,33.0,71.4
 Medium Risk All 5,DIS,18.75,375.8,2.69,49.6,68.6
@@ -117,304 +117,327 @@ Medium Risk All 5,NVS,12.5,468.0,2.65,72.6,75.1
 Medium Risk Brazilian 5,BPAC11,50.0,260.0,2.69,43.5,76.4
 Medium Risk Brazilian 5,CYRE3,21.43,109.3,2.6,29.3,65.0
 Medium Risk Brazilian 5,EQTL3,9.05,97.7,2.76,40.2,72.7
-Medium Risk International 5,PYPL,29.56,207.7,2.65,27.3,32.2
-Medium Risk International 5,SCHW,28.77,225.2,3.34,33.0,71.4
-Medium Risk International 5,NVS,16.67,468.0,2.65,72.6,75.1
-Medium Risk International 5,EMR,13.46,220.6,2.27,60.3,70.7
-Medium Risk International 5,DIS,11.54,375.8,2.69,49.6,68.6
-Low Risk All 5,PYPL,41.18,207.7,2.65,27.3,32.2
-Low Risk All 5,PNVL3,17.65,59.2,3.18,14.8,37.8
-Low Risk All 5,KO,17.65,37.1,3.16,26.5,25.9
-Low Risk Brazilian 5,PNVL3,42.86,59.2,3.18,14.8,37.8
-Low Risk Brazilian 5,ALUP3,12.71,38.7,2.43,13.7,27.8
-Low Risk Brazilian 5,ENEV3,6.64,55.9,2.37,18.2,38.5
-Low Risk International 5,KO,23.08,37.1,3.16,26.5,25.9
-Low Risk International 5,DIS,23.08,375.8,2.69,49.6,68.6
-Low Risk International 5,SCHW,20.1,225.2,3.34,33.0,71.4
-Low Risk International 5,BBD,20.1,9.3,2.42,5.3,19.4
-Low Risk International 5,PYPL,13.64,207.7,2.65,27.3,32.2
-High Risk All 10,BPAC11,31.74,260.0,2.69,43.5,76.4
-High Risk All 10,INTC,12.07,141.8,2.1,125.4,100.0
-High Risk All 10,SCHW,10.92,225.2,3.34,33.0,71.4
-High Risk All 10,VRTX,7.86,188.2,2.31,62.6,61.0
-High Risk All 10,CSMG3,5.9,133.0,2.58,59.3,87.5
-High Risk All 10,EMR,4.64,220.6,2.27,60.3,70.7
-High Risk All 10,NVS,4.33,468.0,2.65,72.6,75.1
-High Risk All 10,DIS,4.1,375.8,2.69,49.6,68.6
-High Risk All 10,AMT,3.64,238.2,2.17,131.7,100.0
-High Risk Brazilian 10,LEVE3,25.51,65.4,2.42,24.4,51.8
-High Risk Brazilian 10,BPAC11,14.95,260.0,2.69,43.5,76.4
-High Risk Brazilian 10,EQTL3,11.72,97.7,2.76,40.2,72.7
-High Risk Brazilian 10,PNVL3,9.32,59.2,3.18,14.8,37.8
-High Risk Brazilian 10,RDOR3,6.52,58.8,2.03,26.6,61.9
-High Risk Brazilian 10,CSMG3,5.06,133.0,2.58,59.3,87.5
-High Risk Brazilian 10,CYRE3,4.61,109.3,2.6,29.3,65.0
-High Risk International 10,XOM,21.87,130.6,2.14,79.8,99.0
-High Risk International 10,TJX,18.0,94.6,1.66,108.0,99.6
-High Risk International 10,SCHW,10.23,225.2,3.34,33.0,71.4
-High Risk International 10,MS,9.99,121.4,1.74,104.7,95.4
-High Risk International 10,INTC,9.92,141.8,2.1,125.4,100.0
+Medium Risk International 5,PYPL,23.65,207.7,2.65,27.3,32.2
+Medium Risk International 5,SCHW,23.02,225.2,3.34,33.0,71.4
+Medium Risk International 5,DIS,20.0,375.8,2.69,49.6,68.6
+Medium Risk International 5,EMR,20.0,220.6,2.27,60.3,70.7
+Medium Risk International 5,NVS,13.33,468.0,2.65,72.6,75.1
+Low Risk All 5,PYPL,43.75,207.7,2.65,27.3,32.2
+Low Risk All 5,KO,18.75,37.1,3.16,26.5,25.9
+Low Risk All 5,PNVL3,12.5,59.2,3.18,14.8,37.8
+Low Risk Brazilian 5,PNVL3,33.33,59.2,3.18,14.8,37.8
+Low Risk Brazilian 5,ALUP3,14.83,38.7,2.43,13.7,27.8
+Low Risk Brazilian 5,ENEV3,7.75,55.9,2.37,18.2,38.5
+Low Risk International 5,SCHW,26.13,225.2,3.34,33.0,71.4
+Low Risk International 5,BBD,26.13,9.3,2.42,5.3,19.4
+Low Risk International 5,KO,22.92,37.1,3.16,26.5,25.9
+Low Risk International 5,PYPL,17.73,207.7,2.65,27.3,32.2
+Low Risk International 5,DIS,7.08,375.8,2.69,49.6,68.6
+High Risk All 10,BPAC11,23.0,260.0,2.69,43.5,76.4
+High Risk All 10,CSMG3,10.08,133.0,2.58,59.3,87.5
+High Risk All 10,DIS,9.79,375.8,2.69,49.6,68.6
+High Risk All 10,SCHW,9.04,225.2,3.34,33.0,71.4
+High Risk All 10,INTC,8.74,141.8,2.1,125.4,100.0
+High Risk All 10,AMT,8.71,238.2,2.17,131.7,100.0
+High Risk All 10,EMR,7.92,220.6,2.27,60.3,70.7
+High Risk All 10,VRTX,7.74,188.2,2.31,62.6,61.0
+High Risk All 10,NVS,4.26,468.0,2.65,72.6,75.1
+High Risk Brazilian 10,LEVE3,22.96,65.4,2.42,24.4,51.8
+High Risk Brazilian 10,CSMG3,12.12,133.0,2.58,59.3,87.5
+High Risk Brazilian 10,CYRE3,10.84,109.3,2.6,29.3,65.0
+High Risk Brazilian 10,EQTL3,10.54,97.7,2.76,40.2,72.7
+High Risk Brazilian 10,PNVL3,9.01,59.2,3.18,14.8,37.8
+High Risk Brazilian 10,BPAC11,8.15,260.0,2.69,43.5,76.4
+High Risk Brazilian 10,RDOR3,6.3,58.8,2.03,26.6,61.9
+High Risk International 10,XOM,20.57,130.6,2.14,79.8,99.0
+High Risk International 10,TJX,12.58,94.6,1.66,108.0,99.6
+High Risk International 10,EMR,11.74,220.6,2.27,60.3,70.7
+High Risk International 10,SCHW,9.62,225.2,3.34,33.0,71.4
+High Risk International 10,MS,9.4,121.4,1.74,104.7,95.4
+High Risk International 10,AMT,9.34,238.2,2.17,131.7,100.0
+High Risk International 10,INTC,9.33,141.8,2.1,125.4,100.0
 High Risk International 10,VRTX,7.66,188.2,2.31,62.6,61.0
-High Risk International 10,EMR,6.7,220.6,2.27,60.3,70.7
-High Risk International 10,DIS,5.96,375.8,2.69,49.6,68.6
-High Risk International 10,AMT,5.33,238.2,2.17,131.7,100.0
+High Risk International 10,DIS,5.42,375.8,2.69,49.6,68.6
 High Risk International 10,NVS,4.34,468.0,2.65,72.6,75.1
-Medium Risk All 10,BPAC11,18.24,260.0,2.69,43.5,76.4
-Medium Risk All 10,PYPL,18.24,207.7,2.65,27.3,32.2
-Medium Risk All 10,EMR,9.87,220.6,2.27,60.3,70.7
-Medium Risk All 10,DIS,8.88,375.8,2.69,49.6,68.6
-Medium Risk All 10,VRTX,8.47,188.2,2.31,62.6,61.0
-Medium Risk All 10,EQTL3,7.81,97.7,2.76,40.2,72.7
-Medium Risk All 10,SCHW,7.26,225.2,3.34,33.0,71.4
-Medium Risk All 10,NVS,4.03,468.0,2.65,72.6,75.1
-Medium Risk Brazilian 10,LEVE3,23.4,65.4,2.42,24.4,51.8
-Medium Risk Brazilian 10,BPAC11,22.01,260.0,2.69,43.5,76.4
-Medium Risk Brazilian 10,PNVL3,8.57,59.2,3.18,14.8,37.8
-Medium Risk Brazilian 10,RDOR3,5.76,58.8,2.03,26.6,61.9
-Medium Risk Brazilian 10,ENEV3,4.72,55.9,2.37,18.2,38.5
-Medium Risk Brazilian 10,CYRE3,4.58,109.3,2.6,29.3,65.0
-Medium Risk Brazilian 10,CSMG3,4.49,133.0,2.58,59.3,87.5
-Medium Risk Brazilian 10,EQTL3,3.34,97.7,2.76,40.2,72.7
+Medium Risk All 10,DIS,15.79,375.8,2.69,49.6,68.6
+Medium Risk All 10,EMR,15.79,220.6,2.27,60.3,70.7
+Medium Risk All 10,BPAC11,15.36,260.0,2.69,43.5,76.4
+Medium Risk All 10,PYPL,15.36,207.7,2.65,27.3,32.2
+Medium Risk All 10,VRTX,7.13,188.2,2.31,62.6,61.0
+Medium Risk All 10,EQTL3,6.58,97.7,2.76,40.2,72.7
+Medium Risk All 10,SCHW,6.11,225.2,3.34,33.0,71.4
+Medium Risk All 10,NVS,3.4,468.0,2.65,72.6,75.1
+Medium Risk Brazilian 10,LEVE3,22.11,65.4,2.42,24.4,51.8
+Medium Risk Brazilian 10,CYRE3,13.46,109.3,2.6,29.3,65.0
+Medium Risk Brazilian 10,BPAC11,11.56,260.0,2.69,43.5,76.4
+Medium Risk Brazilian 10,PNVL3,8.82,59.2,3.18,14.8,37.8
+Medium Risk Brazilian 10,CSMG3,8.65,133.0,2.58,59.3,87.5
+Medium Risk Brazilian 10,RDOR3,5.92,58.8,2.03,26.6,61.9
+Medium Risk Brazilian 10,ENEV3,4.46,55.9,2.37,18.2,38.5
+Medium Risk Brazilian 10,EQTL3,3.15,97.7,2.76,40.2,72.7
 Medium Risk International 10,PYPL,24.52,207.7,2.65,27.3,32.2
 Medium Risk International 10,SCHW,15.12,225.2,3.34,33.0,71.4
 Medium Risk International 10,XOM,15.04,130.6,2.14,79.8,99.0
-Medium Risk International 10,CMG,11.44,119.5,2.28,27.2,57.2
+Medium Risk International 10,EMR,9.4,220.6,2.27,60.3,70.7
+Medium Risk International 10,CMG,8.53,119.5,2.28,27.2,57.2
+Medium Risk International 10,MMM,7.59,133.3,1.95,47.2,57.9
 Medium Risk International 10,VRTX,7.46,188.2,2.31,62.6,61.0
-Medium Risk International 10,EMR,6.29,220.6,2.27,60.3,70.7
-Medium Risk International 10,DIS,5.62,375.8,2.69,49.6,68.6
-Medium Risk International 10,KO,5.55,37.1,3.16,26.5,25.9
-Medium Risk International 10,MMM,5.08,133.3,1.95,47.2,57.9
+Medium Risk International 10,DIS,4.33,375.8,2.69,49.6,68.6
+Medium Risk International 10,KO,4.13,37.1,3.16,26.5,25.9
 Medium Risk International 10,NVS,3.87,468.0,2.65,72.6,75.1
-Low Risk All 10,BBD,26.11,9.3,2.42,5.3,19.4
-Low Risk All 10,KO,17.65,37.1,3.16,26.5,25.9
-Low Risk All 10,BLAU3,12.01,36.3,2.4,12.0,32.4
-Low Risk All 10,PYPL,7.89,207.7,2.65,27.3,32.2
-Low Risk All 10,SCHW,7.17,225.2,3.34,33.0,71.4
-Low Risk All 10,PNVL3,5.64,59.2,3.18,14.8,37.8
-Low Risk All 10,ALUP3,5.05,38.7,2.43,13.7,27.8
-Low Risk All 10,ENEV3,3.03,55.9,2.37,18.2,38.5
-Low Risk Brazilian 10,ABEV3,30.0,24.5,2.17,9.2,20.7
-Low Risk Brazilian 10,CBAV3,10.31,7.4,2.29,1.7,1.7
-Low Risk Brazilian 10,ALUP3,5.51,38.7,2.43,13.7,27.8
-Low Risk Brazilian 10,CAML3,4.04,19.5,2.26,8.5,25.3
-Low Risk Brazilian 10,BLAU3,3.38,36.3,2.4,12.0,32.4
-Low Risk Brazilian 10,ENEV3,2.56,55.9,2.37,18.2,38.5
-Low Risk Brazilian 10,PNVL3,1.96,59.2,3.18,14.8,37.8
-Low Risk International 10,CIG,21.05,3.0,1.4,2.2,6.2
-Low Risk International 10,PYPL,19.92,207.7,2.65,27.3,32.2
-Low Risk International 10,DIS,15.79,375.8,2.69,49.6,68.6
-Low Risk International 10,BBD,8.86,9.3,2.42,5.3,19.4
-Low Risk International 10,SCHW,8.07,225.2,3.34,33.0,71.4
-Low Risk International 10,CMG,8.02,119.5,2.28,27.2,57.2
-Low Risk International 10,PFE,6.7,35.4,1.61,12.1,23.3
-Low Risk International 10,ABEV,4.2,3.7,1.51,2.6,7.0
-Low Risk International 10,NVS,3.82,468.0,2.65,72.6,75.1
-Low Risk International 10,KO,3.58,37.1,3.16,26.5,25.9
-High Risk All 20,BPAC11,13.36,260.0,2.69,43.5,76.4
-High Risk All 20,TJX,13.36,94.6,1.66,108.0,99.6
-High Risk All 20,PYPL,13.36,207.7,2.65,27.3,32.2
-High Risk All 20,EQTL3,7.07,97.7,2.76,40.2,72.7
-High Risk All 20,SLB,7.07,81.8,1.58,109.9,100.0
-High Risk All 20,CYRE3,6.42,109.3,2.6,29.3,65.0
-High Risk All 20,CSMG3,6.29,133.0,2.58,59.3,87.5
-High Risk All 20,CMG,4.94,119.5,2.28,27.2,57.2
-High Risk All 20,INTC,3.24,141.8,2.1,125.4,100.0
-High Risk All 20,MS,3.23,121.4,1.74,104.7,95.4
-High Risk All 20,VRTX,2.74,188.2,2.31,62.6,61.0
-High Risk All 20,SCHW,1.98,225.2,3.34,33.0,71.4
-High Risk All 20,DIS,1.9,375.8,2.69,49.6,68.6
-High Risk All 20,XOM,1.87,130.6,2.14,79.8,99.0
-High Risk All 20,AMT,1.55,238.2,2.17,131.7,100.0
-High Risk All 20,AEP,1.31,85.4,1.58,59.6,91.7
-High Risk All 20,EMR,1.19,220.6,2.27,60.3,70.7
-High Risk All 20,NVS,1.11,468.0,2.65,72.6,75.1
-High Risk All 20,MMM,0.94,133.3,1.95,47.2,57.9
-High Risk Brazilian 20,LEVE3,25.51,65.4,2.42,24.4,51.8
-High Risk Brazilian 20,BPAC11,14.95,260.0,2.69,43.5,76.4
-High Risk Brazilian 20,EQTL3,11.72,97.7,2.76,40.2,72.7
-High Risk Brazilian 20,PNVL3,9.32,59.2,3.18,14.8,37.8
-High Risk Brazilian 20,RDOR3,6.52,58.8,2.03,26.6,61.9
-High Risk Brazilian 20,CSMG3,5.06,133.0,2.58,59.3,87.5
-High Risk Brazilian 20,CYRE3,4.61,109.3,2.6,29.3,65.0
-High Risk International 20,PYPL,17.87,207.7,2.65,27.3,32.2
-High Risk International 20,SLB,10.4,81.8,1.58,109.9,100.0
-High Risk International 20,XOM,9.43,130.6,2.14,79.8,99.0
-High Risk International 20,TJX,9.18,94.6,1.66,108.0,99.6
-High Risk International 20,CMG,9.18,119.5,2.28,27.2,57.2
-High Risk International 20,DIS,6.4,375.8,2.69,49.6,68.6
-High Risk International 20,MS,5.18,121.4,1.74,104.7,95.4
-High Risk International 20,AMT,5.16,238.2,2.17,131.7,100.0
-High Risk International 20,INTC,5.16,141.8,2.1,125.4,100.0
-High Risk International 20,AEP,4.64,85.4,1.58,59.6,91.7
-High Risk International 20,VRTX,4.24,188.2,2.31,62.6,61.0
-High Risk International 20,SCHW,4.08,225.2,3.34,33.0,71.4
-High Risk International 20,EMR,3.88,220.6,2.27,60.3,70.7
-High Risk International 20,MMM,2.91,133.3,1.95,47.2,57.9
-High Risk International 20,NVS,2.31,468.0,2.65,72.6,75.1
-Medium Risk All 20,BPAC11,22.97,260.0,2.69,43.5,76.4
-Medium Risk All 20,PYPL,12.47,207.7,2.65,27.3,32.2
-Medium Risk All 20,KO,9.87,37.1,3.16,26.5,25.9
-Medium Risk All 20,BLAU3,5.32,36.3,2.4,12.0,32.4
-Medium Risk All 20,VRTX,4.46,188.2,2.31,62.6,61.0
-Medium Risk All 20,LEVE3,3.6,65.4,2.42,24.4,51.8
-Medium Risk All 20,SCHW,3.23,225.2,3.34,33.0,71.4
-Medium Risk All 20,ENEV3,3.11,55.9,2.37,18.2,38.5
-Medium Risk All 20,CMG,3.1,119.5,2.28,27.2,57.2
-Medium Risk All 20,PNVL3,2.59,59.2,3.18,14.8,37.8
-Medium Risk All 20,RDOR3,2.4,58.8,2.03,26.6,61.9
-Medium Risk All 20,CYRE3,1.97,109.3,2.6,29.3,65.0
-Medium Risk All 20,EQTL3,1.78,97.7,2.76,40.2,72.7
-Medium Risk All 20,NVS,1.62,468.0,2.65,72.6,75.1
-Medium Risk All 20,DIS,1.49,375.8,2.69,49.6,68.6
-Medium Risk All 20,CSMG3,1.16,133.0,2.58,59.3,87.5
-Medium Risk All 20,EMR,0.91,220.6,2.27,60.3,70.7
-Medium Risk All 20,MMM,0.74,133.3,1.95,47.2,57.9
-Medium Risk Brazilian 20,ITSA4,34.59,18.4,2.2,10.4,28.8
-Medium Risk Brazilian 20,LEVE3,10.76,65.4,2.42,24.4,51.8
-Medium Risk Brazilian 20,ABEV3,7.7,24.5,2.17,9.2,20.7
-Medium Risk Brazilian 20,ALUP3,7.11,38.7,2.43,13.7,27.8
-Medium Risk Brazilian 20,INTB3,4.76,13.7,1.82,20.3,38.9
-Medium Risk Brazilian 20,WIZC3,4.76,17.0,2.23,8.4,29.3
-Medium Risk Brazilian 20,BPAC11,3.86,260.0,2.69,43.5,76.4
-Medium Risk Brazilian 20,BLAU3,3.14,36.3,2.4,12.0,32.4
-Medium Risk Brazilian 20,CAML3,2.22,19.5,2.26,8.5,25.3
-Medium Risk Brazilian 20,ENEV3,1.51,55.9,2.37,18.2,38.5
-Medium Risk Brazilian 20,PNVL3,1.35,59.2,3.18,14.8,37.8
-Medium Risk Brazilian 20,EQTL3,1.01,97.7,2.76,40.2,72.7
-Medium Risk Brazilian 20,RDOR3,0.87,58.8,2.03,26.6,61.9
-Medium Risk Brazilian 20,CYRE3,0.73,109.3,2.6,29.3,65.0
-Medium Risk Brazilian 20,CSMG3,0.65,133.0,2.58,59.3,87.5
-Medium Risk International 20,PYPL,20.8,207.7,2.65,27.3,32.2
-Medium Risk International 20,SAP,20.5,22.0,1.82,75.8,88.1
-Medium Risk International 20,KO,9.29,37.1,3.16,26.5,25.9
-Medium Risk International 20,XOM,8.15,130.6,2.14,79.8,99.0
-Medium Risk International 20,SCHW,6.21,225.2,3.34,33.0,71.4
-Medium Risk International 20,CMG,5.98,119.5,2.28,27.2,57.2
-Medium Risk International 20,VRTX,5.73,188.2,2.31,62.6,61.0
-Medium Risk International 20,INTC,4.94,141.8,2.1,125.4,100.0
-Medium Risk International 20,DIS,4.52,375.8,2.69,49.6,68.6
-Medium Risk International 20,EMR,3.95,220.6,2.27,60.3,70.7
-Medium Risk International 20,AMT,3.6,238.2,2.17,131.7,100.0
-Medium Risk International 20,MMM,3.19,133.3,1.95,47.2,57.9
-Medium Risk International 20,NVS,3.14,468.0,2.65,72.6,75.1
-Low Risk All 20,BBD,22.36,9.3,2.42,5.3,19.4
-Low Risk All 20,ITSA4,12.06,18.4,2.2,10.4,28.8
-Low Risk All 20,KO,9.81,37.1,3.16,26.5,25.9
-Low Risk All 20,ABEV3,5.28,24.5,2.17,9.2,20.7
-Low Risk All 20,ALUP3,4.51,38.7,2.43,13.7,27.8
-Low Risk All 20,PYPL,3.91,207.7,2.65,27.3,32.2
-Low Risk All 20,BLAU3,2.95,36.3,2.4,12.0,32.4
-Low Risk All 20,KLBN3,2.95,5.7,2.17,2.2,9.3
-Low Risk All 20,WIZC3,2.95,17.0,2.23,8.4,29.3
-Low Risk All 20,RANI3,2.95,2.3,1.88,6.4,13.7
-Low Risk All 20,SCHW,2.85,225.2,3.34,33.0,71.4
-Low Risk All 20,LEVE3,2.55,65.4,2.42,24.4,51.8
-Low Risk All 20,ENEV3,2.1,55.9,2.37,18.2,38.5
-Low Risk All 20,CAML3,1.8,19.5,2.26,8.5,25.3
-Low Risk All 20,PNVL3,0.92,59.2,3.18,14.8,37.8
-Low Risk All 20,DIS,0.12,375.8,2.69,49.6,68.6
-Low Risk All 20,CBAV3,0.06,7.4,2.29,1.7,1.7
-Low Risk Brazilian 20,ITSA4,41.18,18.4,2.2,10.4,28.8
-Low Risk Brazilian 20,ABEV3,15.87,24.5,2.17,9.2,20.7
-Low Risk Brazilian 20,ALUP3,2.95,38.7,2.43,13.7,27.8
-Low Risk Brazilian 20,CBAV3,2.65,7.4,2.29,1.7,1.7
-Low Risk Brazilian 20,KLBN3,2.65,5.7,2.17,2.2,9.3
-Low Risk Brazilian 20,RANI3,2.65,2.3,1.88,6.4,13.7
-Low Risk Brazilian 20,INTB3,2.65,13.7,1.82,20.3,38.9
-Low Risk Brazilian 20,LEVE3,1.78,65.4,2.42,24.4,51.8
-Low Risk Brazilian 20,WIZC3,1.5,17.0,2.23,8.4,29.3
-Low Risk Brazilian 20,BLAU3,0.99,36.3,2.4,12.0,32.4
-Low Risk Brazilian 20,ENEV3,0.89,55.9,2.37,18.2,38.5
-Low Risk Brazilian 20,CAML3,0.85,19.5,2.26,8.5,25.3
-Low Risk Brazilian 20,PNVL3,0.47,59.2,3.18,14.8,37.8
-Low Risk Brazilian 20,YDUQ3,0.32,39.0,1.79,16.2,35.9
-Low Risk Brazilian 20,CYRE3,0.21,109.3,2.6,29.3,65.0
-Low Risk Brazilian 20,FLRY3,0.05,2.1,1.74,13.8,33.9
+Low Risk All 10,BBD,26.86,9.3,2.42,5.3,19.4
+Low Risk All 10,KO,18.75,37.1,3.16,26.5,25.9
+Low Risk All 10,PYPL,8.85,207.7,2.65,27.3,32.2
+Low Risk All 10,BLAU3,8.5,36.3,2.4,12.0,32.4
+Low Risk All 10,SCHW,8.04,225.2,3.34,33.0,71.4
+Low Risk All 10,ALUP3,5.36,38.7,2.43,13.7,27.8
+Low Risk All 10,PNVL3,4.0,59.2,3.18,14.8,37.8
+Low Risk All 10,ENEV3,3.22,55.9,2.37,18.2,38.5
+Low Risk Brazilian 10,CAML3,13.71,19.5,2.26,8.5,25.3
+Low Risk Brazilian 10,CBAV3,12.5,7.4,2.29,1.7,1.7
+Low Risk Brazilian 10,ABEV3,11.29,24.5,2.17,9.2,20.7
+Low Risk Brazilian 10,BLAU3,10.55,36.3,2.4,12.0,32.4
+Low Risk Brazilian 10,PNVL3,6.12,59.2,3.18,14.8,37.8
+Low Risk Brazilian 10,ALUP3,4.59,38.7,2.43,13.7,27.8
+Low Risk Brazilian 10,ENEV3,2.13,55.9,2.37,18.2,38.5
+Low Risk International 10,CIG,25.0,3.0,1.4,2.2,6.2
+Low Risk International 10,PYPL,23.65,207.7,2.65,27.3,32.2
+Low Risk International 10,BBD,10.52,9.3,2.42,5.3,19.4
+Low Risk International 10,SCHW,9.58,225.2,3.34,33.0,71.4
+Low Risk International 10,PFE,7.96,35.4,1.61,12.1,23.3
+Low Risk International 10,CMG,7.7,119.5,2.28,27.2,57.2
+Low Risk International 10,NVS,4.54,468.0,2.65,72.6,75.1
+Low Risk International 10,ABEV,4.03,3.7,1.51,2.6,7.0
+Low Risk International 10,DIS,3.59,375.8,2.69,49.6,68.6
+Low Risk International 10,KO,3.43,37.1,3.16,26.5,25.9
+High Risk All 20,BPAC11,12.07,260.0,2.69,43.5,76.4
+High Risk All 20,PYPL,12.07,207.7,2.65,27.3,32.2
+High Risk All 20,TJX,10.24,94.6,1.66,108.0,99.6
+High Risk All 20,CYRE3,8.02,109.3,2.6,29.3,65.0
+High Risk All 20,CSMG3,7.86,133.0,2.58,59.3,87.5
+High Risk All 20,EQTL3,7.17,97.7,2.76,40.2,72.7
+High Risk All 20,SLB,7.17,81.8,1.58,109.9,100.0
+High Risk All 20,CMG,4.73,119.5,2.28,27.2,57.2
+High Risk All 20,DIS,3.57,375.8,2.69,49.6,68.6
+High Risk All 20,INTC,2.93,141.8,2.1,125.4,100.0
+High Risk All 20,MS,2.92,121.4,1.74,104.7,95.4
+High Risk All 20,AMT,2.92,238.2,2.17,131.7,100.0
+High Risk All 20,VRTX,2.47,188.2,2.31,62.6,61.0
+High Risk All 20,XOM,1.9,130.6,2.14,79.8,99.0
+High Risk All 20,SCHW,1.79,225.2,3.34,33.0,71.4
+High Risk All 20,EMR,1.48,220.6,2.27,60.3,70.7
+High Risk All 20,AEP,1.33,85.4,1.58,59.6,91.7
+High Risk All 20,MMM,1.18,133.3,1.95,47.2,57.9
+High Risk All 20,NVS,1.0,468.0,2.65,72.6,75.1
+High Risk Brazilian 20,LEVE3,22.96,65.4,2.42,24.4,51.8
+High Risk Brazilian 20,CSMG3,12.12,133.0,2.58,59.3,87.5
+High Risk Brazilian 20,CYRE3,10.84,109.3,2.6,29.3,65.0
+High Risk Brazilian 20,EQTL3,10.54,97.7,2.76,40.2,72.7
+High Risk Brazilian 20,PNVL3,9.01,59.2,3.18,14.8,37.8
+High Risk Brazilian 20,BPAC11,8.15,260.0,2.69,43.5,76.4
+High Risk Brazilian 20,RDOR3,6.3,58.8,2.03,26.6,61.9
+High Risk International 20,PYPL,19.65,207.7,2.65,27.3,32.2
+High Risk International 20,SLB,10.2,81.8,1.58,109.9,100.0
+High Risk International 20,XOM,9.25,130.6,2.14,79.8,99.0
+High Risk International 20,TJX,7.63,94.6,1.66,108.0,99.6
+High Risk International 20,CMG,7.63,119.5,2.28,27.2,57.2
+High Risk International 20,MS,5.69,121.4,1.74,104.7,95.4
+High Risk International 20,AMT,5.68,238.2,2.17,131.7,100.0
+High Risk International 20,INTC,5.67,141.8,2.1,125.4,100.0
+High Risk International 20,EMR,5.32,220.6,2.27,60.3,70.7
+High Risk International 20,VRTX,4.66,188.2,2.31,62.6,61.0
+High Risk International 20,AEP,4.55,85.4,1.58,59.6,91.7
+High Risk International 20,SCHW,4.49,225.2,3.34,33.0,71.4
+High Risk International 20,MMM,4.3,133.3,1.95,47.2,57.9
+High Risk International 20,DIS,2.73,375.8,2.69,49.6,68.6
+High Risk International 20,NVS,2.54,468.0,2.65,72.6,75.1
+Medium Risk All 20,BPAC11,19.04,260.0,2.69,43.5,76.4
+Medium Risk All 20,PYPL,15.12,207.7,2.65,27.3,32.2
+Medium Risk All 20,KO,8.06,37.1,3.16,26.5,25.9
+Medium Risk All 20,CYRE3,7.07,109.3,2.6,29.3,65.0
+Medium Risk All 20,BLAU3,4.78,36.3,2.4,12.0,32.4
+Medium Risk All 20,CSMG3,3.97,133.0,2.58,59.3,87.5
+Medium Risk All 20,EMR,3.25,220.6,2.27,60.3,70.7
+Medium Risk All 20,ENEV3,2.97,55.9,2.37,18.2,38.5
+Medium Risk All 20,LEVE3,2.94,65.4,2.42,24.4,51.8
+Medium Risk All 20,SCHW,2.68,225.2,3.34,33.0,71.4
+Medium Risk All 20,CMG,2.53,119.5,2.28,27.2,57.2
+Medium Risk All 20,PNVL3,2.33,59.2,3.18,14.8,37.8
+Medium Risk All 20,DIS,2.26,375.8,2.69,49.6,68.6
+Medium Risk All 20,RDOR3,2.16,58.8,2.03,26.6,61.9
+Medium Risk All 20,EQTL3,1.7,97.7,2.76,40.2,72.7
+Medium Risk All 20,MMM,1.51,133.3,1.95,47.2,57.9
+Medium Risk All 20,VRTX,0.93,188.2,2.31,62.6,61.0
+Medium Risk All 20,NVS,0.34,468.0,2.65,72.6,75.1
+Medium Risk Brazilian 20,INTB3,17.46,13.7,1.82,20.3,38.9
+Medium Risk Brazilian 20,WIZC3,17.46,17.0,2.23,8.4,29.3
+Medium Risk Brazilian 20,ITSA4,11.19,18.4,2.2,10.4,28.8
+Medium Risk Brazilian 20,ABEV3,6.62,24.5,2.17,9.2,20.7
+Medium Risk Brazilian 20,BLAU3,6.19,36.3,2.4,12.0,32.4
+Medium Risk Brazilian 20,ALUP3,6.11,38.7,2.43,13.7,27.8
+Medium Risk Brazilian 20,CAML3,5.71,19.5,2.26,8.5,25.3
+Medium Risk Brazilian 20,LEVE3,3.53,65.4,2.42,24.4,51.8
+Medium Risk Brazilian 20,CYRE3,2.67,109.3,2.6,29.3,65.0
+Medium Risk Brazilian 20,PNVL3,2.67,59.2,3.18,14.8,37.8
+Medium Risk Brazilian 20,CSMG3,2.38,133.0,2.58,59.3,87.5
+Medium Risk Brazilian 20,RDOR3,1.71,58.8,2.03,26.6,61.9
+Medium Risk Brazilian 20,ENEV3,1.29,55.9,2.37,18.2,38.5
+Medium Risk Brazilian 20,BPAC11,1.25,260.0,2.69,43.5,76.4
+Medium Risk Brazilian 20,EQTL3,0.87,97.7,2.76,40.2,72.7
+Medium Risk International 20,PYPL,22.07,207.7,2.65,27.3,32.2
+Medium Risk International 20,SAP,15.51,22.0,1.82,75.8,88.1
+Medium Risk International 20,XOM,8.65,130.6,2.14,79.8,99.0
+Medium Risk International 20,KO,7.41,37.1,3.16,26.5,25.9
+Medium Risk International 20,EMR,7.35,220.6,2.27,60.3,70.7
+Medium Risk International 20,SCHW,6.59,225.2,3.34,33.0,71.4
+Medium Risk International 20,VRTX,6.08,188.2,2.31,62.6,61.0
+Medium Risk International 20,MMM,5.93,133.3,1.95,47.2,57.9
+Medium Risk International 20,INTC,4.79,141.8,2.1,125.4,100.0
+Medium Risk International 20,CMG,4.77,119.5,2.28,27.2,57.2
+Medium Risk International 20,AMT,4.7,238.2,2.17,131.7,100.0
+Medium Risk International 20,NVS,3.33,468.0,2.65,72.6,75.1
+Medium Risk International 20,DIS,2.82,375.8,2.69,49.6,68.6
+Low Risk All 20,BBD,10.79,9.3,2.42,5.3,19.4
+Low Risk All 20,ITSA4,10.79,18.4,2.2,10.4,28.8
+Low Risk All 20,WIZC3,10.79,17.0,2.23,8.4,29.3
+Low Risk All 20,BLAU3,8.03,36.3,2.4,12.0,32.4
+Low Risk All 20,KLBN3,5.23,5.7,2.17,2.2,9.3
+Low Risk All 20,RANI3,5.23,2.3,1.88,6.4,13.7
+Low Risk All 20,CAML3,5.17,19.5,2.26,8.5,25.3
+Low Risk All 20,KO,4.77,37.1,3.16,26.5,25.9
+Low Risk All 20,ALUP3,4.04,38.7,2.43,13.7,27.8
+Low Risk All 20,ABEV3,3.71,24.5,2.17,9.2,20.7
+Low Risk All 20,PYPL,2.69,207.7,2.65,27.3,32.2
+Low Risk All 20,PNVL3,2.5,59.2,3.18,14.8,37.8
+Low Risk All 20,ENEV3,1.88,55.9,2.37,18.2,38.5
+Low Risk All 20,LEVE3,1.8,65.4,2.42,24.4,51.8
+Low Risk All 20,SCHW,1.78,225.2,3.34,33.0,71.4
+Low Risk All 20,DIS,0.34,375.8,2.69,49.6,68.6
+Low Risk All 20,CBAV3,0.1,7.4,2.29,1.7,1.7
+Low Risk Brazilian 20,INTB3,22.5,13.7,1.82,20.3,38.9
+Low Risk Brazilian 20,WIZC3,13.3,17.0,2.23,8.4,29.3
+Low Risk Brazilian 20,ITSA4,10.18,18.4,2.2,10.4,28.8
+Low Risk Brazilian 20,CAML3,7.55,19.5,2.26,8.5,25.3
+Low Risk Brazilian 20,BLAU3,4.67,36.3,2.4,12.0,32.4
+Low Risk Brazilian 20,PNVL3,4.13,59.2,3.18,14.8,37.8
+Low Risk Brazilian 20,ABEV3,3.36,24.5,2.17,9.2,20.7
+Low Risk Brazilian 20,CBAV3,3.31,7.4,2.29,1.7,1.7
+Low Risk Brazilian 20,KLBN3,3.31,5.7,2.17,2.2,9.3
+Low Risk Brazilian 20,RANI3,3.31,2.3,1.88,6.4,13.7
+Low Risk Brazilian 20,ALUP3,2.26,38.7,2.43,13.7,27.8
+Low Risk Brazilian 20,LEVE3,1.36,65.4,2.42,24.4,51.8
+Low Risk Brazilian 20,YDUQ3,1.23,39.0,1.79,16.2,35.9
+Low Risk Brazilian 20,ENEV3,0.68,55.9,2.37,18.2,38.5
+Low Risk Brazilian 20,CYRE3,0.27,109.3,2.6,29.3,65.0
+Low Risk Brazilian 20,FLRY3,0.2,2.1,1.74,13.8,33.9
 Low Risk International 20,PYPL,21.84,207.7,2.65,27.3,32.2
 Low Risk International 20,CIG,10.7,3.0,1.4,2.2,6.2
 Low Risk International 20,BBD,10.47,9.3,2.42,5.3,19.4
 Low Risk International 20,PBR,10.35,5.0,0.57,16.7,56.2
-Low Risk International 20,VALE,7.79,4.7,0.49,13.4,57.0
-Low Risk International 20,ABEV,6.06,3.7,1.51,2.6,7.0
+Low Risk International 20,VALE,9.9,4.7,0.49,13.4,57.0
 Low Risk International 20,PFE,5.93,35.4,1.61,12.1,23.3
-Low Risk International 20,CMG,5.13,119.5,2.28,27.2,57.2
-Low Risk International 20,KO,4.59,37.1,3.16,26.5,25.9
+Low Risk International 20,ABEV,4.95,3.7,1.51,2.6,7.0
 Low Risk International 20,SCHW,4.53,225.2,3.34,33.0,71.4
-Low Risk International 20,DIS,3.36,375.8,2.69,49.6,68.6
+Low Risk International 20,CMG,4.2,119.5,2.28,27.2,57.2
+Low Risk International 20,KO,3.75,37.1,3.16,26.5,25.9
+Low Risk International 20,EMR,3.19,220.6,2.27,60.3,70.7
 Low Risk International 20,VRTX,3.1,188.2,2.31,62.6,61.0
-Low Risk International 20,EMR,2.51,220.6,2.27,60.3,70.7
-Low Risk International 20,MMM,2.13,133.3,1.95,47.2,57.9
+Low Risk International 20,DIS,2.89,375.8,2.69,49.6,68.6
+Low Risk International 20,MMM,2.7,133.3,1.95,47.2,57.9
 Low Risk International 20,NVS,1.5,468.0,2.65,72.6,75.1
-Sector Technology All,KLAC,16.67,11.0,0.99,117.7,100.0
-Sector Technology All,INTC,15.62,141.8,2.1,125.4,100.0
-Sector Technology All,SAP,15.61,22.0,1.82,75.8,88.1
-Sector Technology All,ASML,15.52,40.0,1.19,147.6,100.0
-Sector Technology All,AMAT,14.04,-98.9,-0.72,120.6,100.0
-Sector Technology All,TSM,13.96,-77.9,1.35,155.5,100.0
-Sector Technology All,ADI,4.4,-100.0,-2.11,147.4,100.0
-Sector Technology All,LRCX,4.19,-100.0,-1.18,139.8,100.0
-Sector Technology International,KLAC,16.67,11.0,0.99,117.7,100.0
-Sector Technology International,INTC,15.62,141.8,2.1,125.4,100.0
-Sector Technology International,SAP,15.61,22.0,1.82,75.8,88.1
-Sector Technology International,ASML,15.52,40.0,1.19,147.6,100.0
-Sector Technology International,AMAT,14.04,-98.9,-0.72,120.6,100.0
-Sector Technology International,TSM,13.96,-77.9,1.35,155.5,100.0
-Sector Technology International,ADI,4.4,-100.0,-2.11,147.4,100.0
-Sector Technology International,LRCX,4.19,-100.0,-1.18,139.8,100.0
-Sector Finances All,BPAC11,18.06,260.0,2.69,43.5,76.4
-Sector Finances All,PYPL,18.06,207.7,2.65,27.3,32.2
-Sector Finances All,GS,13.57,-100.0,-2.01,128.8,100.0
-Sector Finances All,BBD,9.72,9.3,2.42,5.3,19.4
-Sector Finances All,SCHW,8.95,225.2,3.34,33.0,71.4
-Sector Finances All,MS,8.95,121.4,1.74,104.7,95.4
-Sector Finances All,ITSA4,8.95,18.4,2.2,10.4,28.8
-Sector Finances All,BLK,8.95,-10.7,1.55,86.9,90.8
-Sector Finances Brazilian,ITSA4,40.06,18.4,2.2,10.4,28.8
-Sector Finances Brazilian,BPAC11,19.88,260.0,2.69,43.5,76.4
+Sector Technology All,SAP,15.02,22.0,1.82,75.8,88.1
+Sector Technology All,ADI,13.57,-100.0,-2.11,147.4,100.0
+Sector Technology All,TSM,13.41,-77.9,1.35,155.5,100.0
+Sector Technology All,AMAT,9.86,-98.9,-0.72,120.6,100.0
+Sector Technology All,KLAC,8.91,11.0,0.99,117.7,100.0
+Sector Technology All,INTC,8.86,141.8,2.1,125.4,100.0
+Sector Technology All,AMT,8.83,238.2,2.17,131.7,100.0
+Sector Technology All,ASML,8.79,40.0,1.19,147.6,100.0
+Sector Technology All,LRCX,7.47,-100.0,-1.18,139.8,100.0
+Sector Technology All,INTB3,5.29,13.7,1.82,20.3,38.9
+Sector Technology Brazilian,INTB3,100.0,13.7,1.82,20.3,38.9
+Sector Technology International,SAP,16.3,22.0,1.82,75.8,88.1
+Sector Technology International,TSM,14.66,-77.9,1.35,155.5,100.0
+Sector Technology International,KLAC,13.23,11.0,0.99,117.7,100.0
+Sector Technology International,AMAT,12.99,-98.9,-0.72,120.6,100.0
+Sector Technology International,INTC,12.09,141.8,2.1,125.4,100.0
+Sector Technology International,ASML,12.0,40.0,1.19,147.6,100.0
+Sector Technology International,AMT,11.93,238.2,2.17,131.7,100.0
+Sector Technology International,LRCX,3.95,-100.0,-1.18,139.8,100.0
+Sector Technology International,ADI,2.86,-100.0,-2.11,147.4,100.0
+Sector Finances All,BPAC11,18.27,260.0,2.69,43.5,76.4
+Sector Finances All,PYPL,18.27,207.7,2.65,27.3,32.2
+Sector Finances All,GS,12.79,-100.0,-2.01,128.8,100.0
+Sector Finances All,WIZC3,9.22,17.0,2.23,8.4,29.3
+Sector Finances All,BBD,7.78,9.3,2.42,5.3,19.4
+Sector Finances All,SCHW,7.16,225.2,3.34,33.0,71.4
+Sector Finances All,MS,7.16,121.4,1.74,104.7,95.4
+Sector Finances All,ITSA4,7.16,18.4,2.2,10.4,28.8
+Sector Finances All,BLK,7.16,-10.7,1.55,86.9,90.8
+Sector Finances Brazilian,WIZC3,30.59,17.0,2.23,8.4,29.3
+Sector Finances Brazilian,ITSA4,30.59,18.4,2.2,10.4,28.8
+Sector Finances Brazilian,BPAC11,8.22,260.0,2.69,43.5,76.4
 Sector Finances International,SCHW,16.67,225.2,3.34,33.0,71.4
 Sector Finances International,MS,16.67,121.4,1.74,104.7,95.4
 Sector Finances International,BBD,16.67,9.3,2.42,5.3,19.4
 Sector Finances International,BLK,16.67,-10.7,1.55,86.9,90.8
 Sector Finances International,GS,16.67,-100.0,-2.01,128.8,100.0
 Sector Finances International,PYPL,16.67,207.7,2.65,27.3,32.2
-Sector Energy All,CIG,17.32,3.0,1.4,2.2,6.2
-Sector Energy All,ENEV3,10.95,55.9,2.37,18.2,38.5
-Sector Energy All,EQTL3,7.5,97.7,2.76,40.2,72.7
-Sector Energy All,SLB,6.2,81.8,1.58,109.9,100.0
-Sector Energy All,XOM,3.76,130.6,2.14,79.8,99.0
-Sector Energy All,AEP,1.98,85.4,1.58,59.6,91.7
-Sector Energy All,ALUP3,0.35,38.7,2.43,13.7,27.8
-Sector Energy Brazilian,TAEE3,17.34,4.8,0.68,7.6,19.1
-Sector Energy Brazilian,ALUP3,12.56,38.7,2.43,13.7,27.8
-Sector Energy Brazilian,ENEV3,5.33,55.9,2.37,18.2,38.5
-Sector Energy Brazilian,CPFE3,4.54,8.1,0.54,28.7,55.3
-Sector Energy Brazilian,EQTL3,3.78,97.7,2.76,40.2,72.7
+Sector Energy All,INTB3,17.15,13.7,1.82,20.3,38.9
+Sector Energy All,ENEV3,11.28,55.9,2.37,18.2,38.5
+Sector Energy All,EQTL3,7.59,97.7,2.76,40.2,72.7
+Sector Energy All,SLB,6.35,81.8,1.58,109.9,100.0
+Sector Energy All,XOM,3.82,130.6,2.14,79.8,99.0
+Sector Energy All,AEP,2.03,85.4,1.58,59.6,91.7
+Sector Energy All,ALUP3,0.34,38.7,2.43,13.7,27.8
+Sector Energy Brazilian,ALUP3,14.29,38.7,2.43,13.7,27.8
+Sector Energy Brazilian,TAEE3,14.24,4.8,0.68,7.6,19.1
+Sector Energy Brazilian,INTB3,10.71,13.7,1.82,20.3,38.9
+Sector Energy Brazilian,CPFE3,8.15,8.1,0.54,28.7,55.3
+Sector Energy Brazilian,RECV3,5.04,12.9,1.1,10.6,24.2
+Sector Energy Brazilian,ENEV3,2.86,55.9,2.37,18.2,38.5
+Sector Energy Brazilian,EQTL3,1.83,97.7,2.76,40.2,72.7
 Sector Energy International,CIG,24.48,3.0,1.4,2.2,6.2
 Sector Energy International,SLB,19.66,81.8,1.58,109.9,100.0
 Sector Energy International,PBR,17.89,5.0,0.57,16.7,56.2
 Sector Energy International,XOM,15.9,130.6,2.14,79.8,99.0
 Sector Energy International,OXY,12.0,14.0,0.76,58.6,92.5
 Sector Energy International,AEP,10.07,85.4,1.58,59.6,91.7
-Sector Consumer All,KO,19.0,37.1,3.16,26.5,25.9
-Sector Consumer All,ABEV3,19.0,24.5,2.17,9.2,20.7
-Sector Consumer All,ABEV,19.0,3.7,1.51,2.6,7.0
-Sector Consumer All,MGLU3,19.0,12.1,0.98,20.8,46.6
-Sector Consumer All,LEVE3,14.29,65.4,2.42,24.4,51.8
-Sector Consumer All,CMG,6.19,119.5,2.28,27.2,57.2
-Sector Consumer All,TJX,3.53,94.6,1.66,108.0,99.6
-Sector Consumer Brazilian,LEVE3,33.33,65.4,2.42,24.4,51.8
-Sector Consumer Brazilian,ABEV3,33.33,24.5,2.17,9.2,20.7
-Sector Consumer Brazilian,MGLU3,33.33,12.1,0.98,20.8,46.6
-Sector Consumer International,KO,30.37,37.1,3.16,26.5,25.9
-Sector Consumer International,ABEV,30.37,3.7,1.51,2.6,7.0
-Sector Consumer International,CMG,24.64,119.5,2.28,27.2,57.2
-Sector Consumer International,TJX,14.62,94.6,1.66,108.0,99.6
-Sector Health All,NVS,24.6,468.0,2.65,72.6,75.1
-Sector Health All,VRTX,24.6,188.2,2.31,62.6,61.0
-Sector Health All,RADL3,24.6,-5.9,0.21,23.6,56.5
-Sector Health All,PFE,16.7,35.4,1.61,12.1,23.3
-Sector Health All,IDXX,9.5,-100.0,-2.41,141.9,100.0
-Sector Health Brazilian,RADL3,100.0,-5.9,0.21,23.6,56.5
+Sector Consumer All,KO,14.36,37.1,3.16,26.5,25.9
+Sector Consumer All,CAML3,14.36,19.5,2.26,8.5,25.3
+Sector Consumer All,ABEV3,14.36,24.5,2.17,9.2,20.7
+Sector Consumer All,ABEV,14.36,3.7,1.51,2.6,7.0
+Sector Consumer All,SLCE3,14.36,0.6,1.2,11.2,21.8
+Sector Consumer All,LEVE3,9.72,65.4,2.42,24.4,51.8
+Sector Consumer All,YDUQ3,6.34,39.0,1.79,16.2,35.9
+Sector Consumer All,CMG,6.25,119.5,2.28,27.2,57.2
+Sector Consumer All,TJX,4.59,94.6,1.66,108.0,99.6
+Sector Consumer All,DIS,1.32,375.8,2.69,49.6,68.6
+Sector Consumer Brazilian,CAML3,19.76,19.5,2.26,8.5,25.3
+Sector Consumer Brazilian,ABEV3,19.76,24.5,2.17,9.2,20.7
+Sector Consumer Brazilian,SLCE3,19.76,0.6,1.2,11.2,21.8
+Sector Consumer Brazilian,MGLU3,19.76,12.1,0.98,20.8,46.6
+Sector Consumer Brazilian,LEVE3,14.09,65.4,2.42,24.4,51.8
+Sector Consumer Brazilian,YDUQ3,6.88,39.0,1.79,16.2,35.9
+Sector Consumer International,KO,24.46,37.1,3.16,26.5,25.9
+Sector Consumer International,ABEV,24.46,3.7,1.51,2.6,7.0
+Sector Consumer International,CMG,23.61,119.5,2.28,27.2,57.2
+Sector Consumer International,TJX,19.96,94.6,1.66,108.0,99.6
+Sector Consumer International,DIS,7.51,375.8,2.69,49.6,68.6
+Sector Health All,NVS,15.72,468.0,2.65,72.6,75.1
+Sector Health All,BLAU3,15.72,36.3,2.4,12.0,32.4
+Sector Health All,RDOR3,15.72,58.8,2.03,26.6,61.9
+Sector Health All,RADL3,15.72,-5.9,0.21,23.6,56.5
+Sector Health All,PNVL3,11.32,59.2,3.18,14.8,37.8
+Sector Health All,VRTX,11.32,188.2,2.31,62.6,61.0
+Sector Health All,FLRY3,6.2,2.1,1.74,13.8,33.9
+Sector Health All,PFE,6.2,35.4,1.61,12.1,23.3
+Sector Health All,IDXX,2.09,-100.0,-2.41,141.9,100.0
+Sector Health Brazilian,BLAU3,26.33,36.3,2.4,12.0,32.4
+Sector Health Brazilian,FLRY3,26.33,2.1,1.74,13.8,33.9
+Sector Health Brazilian,PNVL3,22.09,59.2,3.18,14.8,37.8
+Sector Health Brazilian,RDOR3,16.1,58.8,2.03,26.6,61.9
+Sector Health Brazilian,RADL3,9.14,-5.9,0.21,23.6,56.5
 Sector Health International,NVS,28.61,468.0,2.65,72.6,75.1
 Sector Health International,VRTX,28.61,188.2,2.31,62.6,61.0
 Sector Health International,PFE,26.54,35.4,1.61,12.1,23.3
@@ -997,17 +1020,19 @@ Kelly International,AMAT,6.3,-98.9,-0.72,120.6,100.0
 Kelly International,ALB,3.53,-92.8,-0.44,89.9,99.8
 Kelly International,CMG,3.47,119.5,2.28,27.2,57.2
 Kelly International,CMI,0.92,-72.1,0.76,105.3,100.0
-Sector Technology All 3,INTC,33.58,141.8,2.1,125.4,100.0
-Sector Technology All 3,SAP,33.58,22.0,1.82,75.8,88.1
-Sector Technology All 3,ASML,32.84,40.0,1.19,147.6,100.0
-Sector Technology International 3,INTC,33.58,141.8,2.1,125.4,100.0
-Sector Technology International 3,SAP,33.58,22.0,1.82,75.8,88.1
-Sector Technology International 3,ASML,32.84,40.0,1.19,147.6,100.0
+Sector Technology All 3,AMT,33.33,238.2,2.17,131.7,100.0
+Sector Technology All 3,INTC,33.33,141.8,2.1,125.4,100.0
+Sector Technology All 3,SAP,33.33,22.0,1.82,75.8,88.1
+Sector Technology Brazilian 3,INTB3,100.0,13.7,1.82,20.3,38.9
+Sector Technology International 3,AMT,33.33,238.2,2.17,131.7,100.0
+Sector Technology International 3,INTC,33.33,141.8,2.1,125.4,100.0
+Sector Technology International 3,SAP,33.33,22.0,1.82,75.8,88.1
 Sector Finances All 3,SCHW,33.33,225.2,3.34,33.0,71.4
 Sector Finances All 3,BPAC11,33.33,260.0,2.69,43.5,76.4
 Sector Finances All 3,PYPL,33.33,207.7,2.65,27.3,32.2
-Sector Finances Brazilian 3,ITSA4,40.06,18.4,2.2,10.4,28.8
-Sector Finances Brazilian 3,BPAC11,19.88,260.0,2.69,43.5,76.4
+Sector Finances Brazilian 3,WIZC3,39.26,17.0,2.23,8.4,29.3
+Sector Finances Brazilian 3,ITSA4,39.26,18.4,2.2,10.4,28.8
+Sector Finances Brazilian 3,BPAC11,21.48,260.0,2.69,43.5,76.4
 Sector Finances International 3,SCHW,33.33,225.2,3.34,33.0,71.4
 Sector Finances International 3,PYPL,33.33,207.7,2.65,27.3,32.2
 Sector Finances International 3,MS,33.33,121.4,1.74,104.7,95.4
@@ -1016,19 +1041,21 @@ Sector Energy Brazilian 3,EQTL3,19.02,97.7,2.76,40.2,72.7
 Sector Energy International 3,XOM,33.33,130.6,2.14,79.8,99.0
 Sector Energy International 3,AEP,33.33,85.4,1.58,59.6,91.7
 Sector Energy International 3,SLB,33.33,81.8,1.58,109.9,100.0
-Sector Consumer All 3,KO,37.32,37.1,3.16,26.5,25.9
-Sector Consumer All 3,LEVE3,37.32,65.4,2.42,24.4,51.8
-Sector Consumer All 3,CMG,25.36,119.5,2.28,27.2,57.2
+Sector Consumer All 3,KO,37.97,37.1,3.16,26.5,25.9
+Sector Consumer All 3,CMG,37.97,119.5,2.28,27.2,57.2
+Sector Consumer All 3,DIS,24.07,375.8,2.69,49.6,68.6
 Sector Consumer Brazilian 3,LEVE3,33.33,65.4,2.42,24.4,51.8
+Sector Consumer Brazilian 3,CAML3,33.33,19.5,2.26,8.5,25.3
 Sector Consumer Brazilian 3,ABEV3,33.33,24.5,2.17,9.2,20.7
-Sector Consumer Brazilian 3,MGLU3,33.33,12.1,0.98,20.8,46.6
-Sector Consumer International 3,KO,34.73,37.1,3.16,26.5,25.9
-Sector Consumer International 3,CMG,34.73,119.5,2.28,27.2,57.2
-Sector Consumer International 3,TJX,30.54,94.6,1.66,108.0,99.6
+Sector Consumer International 3,KO,37.97,37.1,3.16,26.5,25.9
+Sector Consumer International 3,CMG,37.97,119.5,2.28,27.2,57.2
+Sector Consumer International 3,DIS,24.07,375.8,2.69,49.6,68.6
 Sector Health All 3,NVS,33.33,468.0,2.65,72.6,75.1
+Sector Health All 3,PNVL3,33.33,59.2,3.18,14.8,37.8
 Sector Health All 3,VRTX,33.33,188.2,2.31,62.6,61.0
-Sector Health All 3,PFE,33.33,35.4,1.61,12.1,23.3
-Sector Health Brazilian 3,RADL3,100.0,-5.9,0.21,23.6,56.5
+Sector Health Brazilian 3,PNVL3,34.31,59.2,3.18,14.8,37.8
+Sector Health Brazilian 3,BLAU3,34.31,36.3,2.4,12.0,32.4
+Sector Health Brazilian 3,RDOR3,31.39,58.8,2.03,26.6,61.9
 Sector Health International 3,NVS,33.33,468.0,2.65,72.6,75.1
 Sector Health International 3,VRTX,33.33,188.2,2.31,62.6,61.0
 Sector Health International 3,PFE,33.33,35.4,1.61,12.1,23.3
@@ -1198,23 +1225,25 @@ Kelly Brazilian 3,BLAU3,7.94,36.3,2.4,12.0,32.4
 Kelly International 3,ADI,35.23,-100.0,-2.11,147.4,100.0
 Kelly International 3,AEP,35.23,85.4,1.58,59.6,91.7
 Kelly International 3,ABEV,29.55,3.7,1.51,2.6,7.0
-Sector Technology All 5,INTC,23.66,141.8,2.1,125.4,100.0
-Sector Technology All 5,SAP,23.66,22.0,1.82,75.8,88.1
-Sector Technology All 5,ASML,23.66,40.0,1.19,147.6,100.0
-Sector Technology All 5,KLAC,23.66,11.0,0.99,117.7,100.0
-Sector Technology All 5,TSM,5.38,-77.9,1.35,155.5,100.0
-Sector Technology International 5,INTC,23.66,141.8,2.1,125.4,100.0
-Sector Technology International 5,SAP,23.66,22.0,1.82,75.8,88.1
-Sector Technology International 5,ASML,23.66,40.0,1.19,147.6,100.0
-Sector Technology International 5,KLAC,23.66,11.0,0.99,117.7,100.0
-Sector Technology International 5,TSM,5.38,-77.9,1.35,155.5,100.0
+Sector Technology All 5,AMT,23.74,238.2,2.17,131.7,100.0
+Sector Technology All 5,INTC,23.74,141.8,2.1,125.4,100.0
+Sector Technology All 5,SAP,23.74,22.0,1.82,75.8,88.1
+Sector Technology All 5,INTB3,15.37,13.7,1.82,20.3,38.9
+Sector Technology All 5,ASML,13.42,40.0,1.19,147.6,100.0
+Sector Technology Brazilian 5,INTB3,100.0,13.7,1.82,20.3,38.9
+Sector Technology International 5,SAP,20.28,22.0,1.82,75.8,88.1
+Sector Technology International 5,AMT,20.13,238.2,2.17,131.7,100.0
+Sector Technology International 5,INTC,20.07,141.8,2.1,125.4,100.0
+Sector Technology International 5,ASML,19.77,40.0,1.19,147.6,100.0
+Sector Technology International 5,KLAC,19.75,11.0,0.99,117.7,100.0
 Sector Finances All 5,SCHW,25.26,225.2,3.34,33.0,71.4
 Sector Finances All 5,BBD,25.26,9.3,2.42,5.3,19.4
 Sector Finances All 5,PYPL,21.08,207.7,2.65,27.3,32.2
 Sector Finances All 5,BPAC11,16.34,260.0,2.69,43.5,76.4
 Sector Finances All 5,MS,12.07,121.4,1.74,104.7,95.4
-Sector Finances Brazilian 5,ITSA4,40.06,18.4,2.2,10.4,28.8
-Sector Finances Brazilian 5,BPAC11,19.88,260.0,2.69,43.5,76.4
+Sector Finances Brazilian 5,WIZC3,30.59,17.0,2.23,8.4,29.3
+Sector Finances Brazilian 5,ITSA4,30.59,18.4,2.2,10.4,28.8
+Sector Finances Brazilian 5,BPAC11,8.22,260.0,2.69,43.5,76.4
 Sector Finances International 5,SCHW,22.93,225.2,3.34,33.0,71.4
 Sector Finances International 5,PYPL,22.93,207.7,2.65,27.3,32.2
 Sector Finances International 5,MS,22.93,121.4,1.74,104.7,95.4
@@ -1231,24 +1260,31 @@ Sector Energy International 5,XOM,21.27,130.6,2.14,79.8,99.0
 Sector Energy International 5,SLB,20.13,81.8,1.58,109.9,100.0
 Sector Energy International 5,OXY,17.35,14.0,0.76,58.6,92.5
 Sector Energy International 5,AEP,15.53,85.4,1.58,59.6,91.7
-Sector Consumer All 5,KO,25.24,37.1,3.16,26.5,25.9
-Sector Consumer All 5,LEVE3,25.24,65.4,2.42,24.4,51.8
-Sector Consumer All 5,ABEV3,25.24,24.5,2.17,9.2,20.7
-Sector Consumer All 5,CMG,15.31,119.5,2.28,27.2,57.2
-Sector Consumer All 5,TJX,8.98,94.6,1.66,108.0,99.6
-Sector Consumer Brazilian 5,LEVE3,33.33,65.4,2.42,24.4,51.8
-Sector Consumer Brazilian 5,ABEV3,33.33,24.5,2.17,9.2,20.7
-Sector Consumer Brazilian 5,MGLU3,33.33,12.1,0.98,20.8,46.6
-Sector Consumer International 5,KO,30.37,37.1,3.16,26.5,25.9
-Sector Consumer International 5,ABEV,30.37,3.7,1.51,2.6,7.0
-Sector Consumer International 5,CMG,24.64,119.5,2.28,27.2,57.2
-Sector Consumer International 5,TJX,14.62,94.6,1.66,108.0,99.6
-Sector Health All 5,NVS,24.6,468.0,2.65,72.6,75.1
-Sector Health All 5,VRTX,24.6,188.2,2.31,62.6,61.0
-Sector Health All 5,RADL3,24.6,-5.9,0.21,23.6,56.5
-Sector Health All 5,PFE,16.7,35.4,1.61,12.1,23.3
-Sector Health All 5,IDXX,9.5,-100.0,-2.41,141.9,100.0
-Sector Health Brazilian 5,RADL3,100.0,-5.9,0.21,23.6,56.5
+Sector Consumer All 5,KO,24.53,37.1,3.16,26.5,25.9
+Sector Consumer All 5,LEVE3,24.53,65.4,2.42,24.4,51.8
+Sector Consumer All 5,CAML3,24.53,19.5,2.26,8.5,25.3
+Sector Consumer All 5,CMG,20.12,119.5,2.28,27.2,57.2
+Sector Consumer All 5,DIS,6.3,375.8,2.69,49.6,68.6
+Sector Consumer Brazilian 5,CAML3,22.61,19.5,2.26,8.5,25.3
+Sector Consumer Brazilian 5,ABEV3,22.61,24.5,2.17,9.2,20.7
+Sector Consumer Brazilian 5,SLCE3,22.61,0.6,1.2,11.2,21.8
+Sector Consumer Brazilian 5,LEVE3,22.14,65.4,2.42,24.4,51.8
+Sector Consumer Brazilian 5,YDUQ3,10.03,39.0,1.79,16.2,35.9
+Sector Consumer International 5,KO,24.46,37.1,3.16,26.5,25.9
+Sector Consumer International 5,ABEV,24.46,3.7,1.51,2.6,7.0
+Sector Consumer International 5,CMG,23.61,119.5,2.28,27.2,57.2
+Sector Consumer International 5,TJX,19.96,94.6,1.66,108.0,99.6
+Sector Consumer International 5,DIS,7.51,375.8,2.69,49.6,68.6
+Sector Health All 5,BLAU3,21.51,36.3,2.4,12.0,32.4
+Sector Health All 5,PNVL3,21.49,59.2,3.18,14.8,37.8
+Sector Health All 5,RDOR3,21.47,58.8,2.03,26.6,61.9
+Sector Health All 5,VRTX,21.42,188.2,2.31,62.6,61.0
+Sector Health All 5,NVS,14.1,468.0,2.65,72.6,75.1
+Sector Health Brazilian 5,BLAU3,26.33,36.3,2.4,12.0,32.4
+Sector Health Brazilian 5,FLRY3,26.33,2.1,1.74,13.8,33.9
+Sector Health Brazilian 5,PNVL3,22.09,59.2,3.18,14.8,37.8
+Sector Health Brazilian 5,RDOR3,16.1,58.8,2.03,26.6,61.9
+Sector Health Brazilian 5,RADL3,9.14,-5.9,0.21,23.6,56.5
 Sector Health International 5,NVS,28.61,468.0,2.65,72.6,75.1
 Sector Health International 5,VRTX,28.61,188.2,2.31,62.6,61.0
 Sector Health International 5,PFE,26.54,35.4,1.61,12.1,23.3
@@ -1505,76 +1541,99 @@ Kelly International 5,AEP,24.7,85.4,1.58,59.6,91.7
 Kelly International 5,ABEV,20.72,3.7,1.51,2.6,7.0
 Kelly International 5,AMAT,19.16,-98.9,-0.72,120.6,100.0
 Kelly International 5,ALB,10.72,-92.8,-0.44,89.9,99.8
-Sector Technology All 10,KLAC,16.67,11.0,0.99,117.7,100.0
-Sector Technology All 10,INTC,15.62,141.8,2.1,125.4,100.0
-Sector Technology All 10,SAP,15.61,22.0,1.82,75.8,88.1
-Sector Technology All 10,ASML,15.52,40.0,1.19,147.6,100.0
-Sector Technology All 10,AMAT,14.04,-98.9,-0.72,120.6,100.0
-Sector Technology All 10,TSM,13.96,-77.9,1.35,155.5,100.0
-Sector Technology All 10,ADI,4.4,-100.0,-2.11,147.4,100.0
-Sector Technology All 10,LRCX,4.19,-100.0,-1.18,139.8,100.0
-Sector Technology International 10,KLAC,16.67,11.0,0.99,117.7,100.0
-Sector Technology International 10,INTC,15.62,141.8,2.1,125.4,100.0
-Sector Technology International 10,SAP,15.61,22.0,1.82,75.8,88.1
-Sector Technology International 10,ASML,15.52,40.0,1.19,147.6,100.0
-Sector Technology International 10,AMAT,14.04,-98.9,-0.72,120.6,100.0
-Sector Technology International 10,TSM,13.96,-77.9,1.35,155.5,100.0
-Sector Technology International 10,ADI,4.4,-100.0,-2.11,147.4,100.0
-Sector Technology International 10,LRCX,4.19,-100.0,-1.18,139.8,100.0
-Sector Finances All 10,BPAC11,18.06,260.0,2.69,43.5,76.4
-Sector Finances All 10,PYPL,18.06,207.7,2.65,27.3,32.2
-Sector Finances All 10,GS,13.57,-100.0,-2.01,128.8,100.0
-Sector Finances All 10,BBD,9.72,9.3,2.42,5.3,19.4
-Sector Finances All 10,SCHW,8.95,225.2,3.34,33.0,71.4
-Sector Finances All 10,MS,8.95,121.4,1.74,104.7,95.4
-Sector Finances All 10,ITSA4,8.95,18.4,2.2,10.4,28.8
-Sector Finances All 10,BLK,8.95,-10.7,1.55,86.9,90.8
-Sector Finances Brazilian 10,ITSA4,40.06,18.4,2.2,10.4,28.8
-Sector Finances Brazilian 10,BPAC11,19.88,260.0,2.69,43.5,76.4
+Sector Technology All 10,SAP,15.02,22.0,1.82,75.8,88.1
+Sector Technology All 10,ADI,13.57,-100.0,-2.11,147.4,100.0
+Sector Technology All 10,TSM,13.41,-77.9,1.35,155.5,100.0
+Sector Technology All 10,AMAT,9.86,-98.9,-0.72,120.6,100.0
+Sector Technology All 10,KLAC,8.91,11.0,0.99,117.7,100.0
+Sector Technology All 10,INTC,8.86,141.8,2.1,125.4,100.0
+Sector Technology All 10,AMT,8.83,238.2,2.17,131.7,100.0
+Sector Technology All 10,ASML,8.79,40.0,1.19,147.6,100.0
+Sector Technology All 10,LRCX,7.47,-100.0,-1.18,139.8,100.0
+Sector Technology All 10,INTB3,5.29,13.7,1.82,20.3,38.9
+Sector Technology Brazilian 10,INTB3,100.0,13.7,1.82,20.3,38.9
+Sector Technology International 10,SAP,16.3,22.0,1.82,75.8,88.1
+Sector Technology International 10,TSM,14.66,-77.9,1.35,155.5,100.0
+Sector Technology International 10,KLAC,13.23,11.0,0.99,117.7,100.0
+Sector Technology International 10,AMAT,12.99,-98.9,-0.72,120.6,100.0
+Sector Technology International 10,INTC,12.09,141.8,2.1,125.4,100.0
+Sector Technology International 10,ASML,12.0,40.0,1.19,147.6,100.0
+Sector Technology International 10,AMT,11.93,238.2,2.17,131.7,100.0
+Sector Technology International 10,LRCX,3.95,-100.0,-1.18,139.8,100.0
+Sector Technology International 10,ADI,2.86,-100.0,-2.11,147.4,100.0
+Sector Finances All 10,BPAC11,18.27,260.0,2.69,43.5,76.4
+Sector Finances All 10,PYPL,18.27,207.7,2.65,27.3,32.2
+Sector Finances All 10,GS,12.79,-100.0,-2.01,128.8,100.0
+Sector Finances All 10,WIZC3,9.22,17.0,2.23,8.4,29.3
+Sector Finances All 10,BBD,7.78,9.3,2.42,5.3,19.4
+Sector Finances All 10,SCHW,7.16,225.2,3.34,33.0,71.4
+Sector Finances All 10,MS,7.16,121.4,1.74,104.7,95.4
+Sector Finances All 10,ITSA4,7.16,18.4,2.2,10.4,28.8
+Sector Finances All 10,BLK,7.16,-10.7,1.55,86.9,90.8
+Sector Finances Brazilian 10,WIZC3,30.59,17.0,2.23,8.4,29.3
+Sector Finances Brazilian 10,ITSA4,30.59,18.4,2.2,10.4,28.8
+Sector Finances Brazilian 10,BPAC11,8.22,260.0,2.69,43.5,76.4
 Sector Finances International 10,SCHW,16.67,225.2,3.34,33.0,71.4
 Sector Finances International 10,MS,16.67,121.4,1.74,104.7,95.4
 Sector Finances International 10,BBD,16.67,9.3,2.42,5.3,19.4
 Sector Finances International 10,BLK,16.67,-10.7,1.55,86.9,90.8
 Sector Finances International 10,GS,16.67,-100.0,-2.01,128.8,100.0
 Sector Finances International 10,PYPL,16.67,207.7,2.65,27.3,32.2
-Sector Energy All 10,CIG,17.32,3.0,1.4,2.2,6.2
-Sector Energy All 10,ENEV3,10.95,55.9,2.37,18.2,38.5
-Sector Energy All 10,EQTL3,7.5,97.7,2.76,40.2,72.7
-Sector Energy All 10,SLB,6.2,81.8,1.58,109.9,100.0
-Sector Energy All 10,XOM,3.76,130.6,2.14,79.8,99.0
-Sector Energy All 10,AEP,1.98,85.4,1.58,59.6,91.7
-Sector Energy All 10,ALUP3,0.35,38.7,2.43,13.7,27.8
-Sector Energy Brazilian 10,TAEE3,17.34,4.8,0.68,7.6,19.1
-Sector Energy Brazilian 10,ALUP3,12.56,38.7,2.43,13.7,27.8
-Sector Energy Brazilian 10,ENEV3,5.33,55.9,2.37,18.2,38.5
-Sector Energy Brazilian 10,CPFE3,4.54,8.1,0.54,28.7,55.3
-Sector Energy Brazilian 10,EQTL3,3.78,97.7,2.76,40.2,72.7
+Sector Energy All 10,INTB3,17.15,13.7,1.82,20.3,38.9
+Sector Energy All 10,ENEV3,11.28,55.9,2.37,18.2,38.5
+Sector Energy All 10,EQTL3,7.59,97.7,2.76,40.2,72.7
+Sector Energy All 10,SLB,6.35,81.8,1.58,109.9,100.0
+Sector Energy All 10,XOM,3.82,130.6,2.14,79.8,99.0
+Sector Energy All 10,AEP,2.03,85.4,1.58,59.6,91.7
+Sector Energy All 10,ALUP3,0.34,38.7,2.43,13.7,27.8
+Sector Energy Brazilian 10,ALUP3,14.29,38.7,2.43,13.7,27.8
+Sector Energy Brazilian 10,TAEE3,14.24,4.8,0.68,7.6,19.1
+Sector Energy Brazilian 10,INTB3,10.71,13.7,1.82,20.3,38.9
+Sector Energy Brazilian 10,CPFE3,8.15,8.1,0.54,28.7,55.3
+Sector Energy Brazilian 10,RECV3,5.04,12.9,1.1,10.6,24.2
+Sector Energy Brazilian 10,ENEV3,2.86,55.9,2.37,18.2,38.5
+Sector Energy Brazilian 10,EQTL3,1.83,97.7,2.76,40.2,72.7
 Sector Energy International 10,CIG,24.48,3.0,1.4,2.2,6.2
 Sector Energy International 10,SLB,19.66,81.8,1.58,109.9,100.0
 Sector Energy International 10,PBR,17.89,5.0,0.57,16.7,56.2
 Sector Energy International 10,XOM,15.9,130.6,2.14,79.8,99.0
 Sector Energy International 10,OXY,12.0,14.0,0.76,58.6,92.5
 Sector Energy International 10,AEP,10.07,85.4,1.58,59.6,91.7
-Sector Consumer All 10,KO,19.0,37.1,3.16,26.5,25.9
-Sector Consumer All 10,ABEV3,19.0,24.5,2.17,9.2,20.7
-Sector Consumer All 10,ABEV,19.0,3.7,1.51,2.6,7.0
-Sector Consumer All 10,MGLU3,19.0,12.1,0.98,20.8,46.6
-Sector Consumer All 10,LEVE3,14.29,65.4,2.42,24.4,51.8
-Sector Consumer All 10,CMG,6.19,119.5,2.28,27.2,57.2
-Sector Consumer All 10,TJX,3.53,94.6,1.66,108.0,99.6
-Sector Consumer Brazilian 10,LEVE3,33.33,65.4,2.42,24.4,51.8
-Sector Consumer Brazilian 10,ABEV3,33.33,24.5,2.17,9.2,20.7
-Sector Consumer Brazilian 10,MGLU3,33.33,12.1,0.98,20.8,46.6
-Sector Consumer International 10,KO,30.37,37.1,3.16,26.5,25.9
-Sector Consumer International 10,ABEV,30.37,3.7,1.51,2.6,7.0
-Sector Consumer International 10,CMG,24.64,119.5,2.28,27.2,57.2
-Sector Consumer International 10,TJX,14.62,94.6,1.66,108.0,99.6
-Sector Health All 10,NVS,24.6,468.0,2.65,72.6,75.1
-Sector Health All 10,VRTX,24.6,188.2,2.31,62.6,61.0
-Sector Health All 10,RADL3,24.6,-5.9,0.21,23.6,56.5
-Sector Health All 10,PFE,16.7,35.4,1.61,12.1,23.3
-Sector Health All 10,IDXX,9.5,-100.0,-2.41,141.9,100.0
-Sector Health Brazilian 10,RADL3,100.0,-5.9,0.21,23.6,56.5
+Sector Consumer All 10,KO,14.36,37.1,3.16,26.5,25.9
+Sector Consumer All 10,CAML3,14.36,19.5,2.26,8.5,25.3
+Sector Consumer All 10,ABEV3,14.36,24.5,2.17,9.2,20.7
+Sector Consumer All 10,ABEV,14.36,3.7,1.51,2.6,7.0
+Sector Consumer All 10,SLCE3,14.36,0.6,1.2,11.2,21.8
+Sector Consumer All 10,LEVE3,9.72,65.4,2.42,24.4,51.8
+Sector Consumer All 10,YDUQ3,6.34,39.0,1.79,16.2,35.9
+Sector Consumer All 10,CMG,6.25,119.5,2.28,27.2,57.2
+Sector Consumer All 10,TJX,4.59,94.6,1.66,108.0,99.6
+Sector Consumer All 10,DIS,1.32,375.8,2.69,49.6,68.6
+Sector Consumer Brazilian 10,CAML3,19.76,19.5,2.26,8.5,25.3
+Sector Consumer Brazilian 10,ABEV3,19.76,24.5,2.17,9.2,20.7
+Sector Consumer Brazilian 10,SLCE3,19.76,0.6,1.2,11.2,21.8
+Sector Consumer Brazilian 10,MGLU3,19.76,12.1,0.98,20.8,46.6
+Sector Consumer Brazilian 10,LEVE3,14.09,65.4,2.42,24.4,51.8
+Sector Consumer Brazilian 10,YDUQ3,6.88,39.0,1.79,16.2,35.9
+Sector Consumer International 10,KO,24.46,37.1,3.16,26.5,25.9
+Sector Consumer International 10,ABEV,24.46,3.7,1.51,2.6,7.0
+Sector Consumer International 10,CMG,23.61,119.5,2.28,27.2,57.2
+Sector Consumer International 10,TJX,19.96,94.6,1.66,108.0,99.6
+Sector Consumer International 10,DIS,7.51,375.8,2.69,49.6,68.6
+Sector Health All 10,NVS,15.72,468.0,2.65,72.6,75.1
+Sector Health All 10,BLAU3,15.72,36.3,2.4,12.0,32.4
+Sector Health All 10,RDOR3,15.72,58.8,2.03,26.6,61.9
+Sector Health All 10,RADL3,15.72,-5.9,0.21,23.6,56.5
+Sector Health All 10,PNVL3,11.32,59.2,3.18,14.8,37.8
+Sector Health All 10,VRTX,11.32,188.2,2.31,62.6,61.0
+Sector Health All 10,FLRY3,6.2,2.1,1.74,13.8,33.9
+Sector Health All 10,PFE,6.2,35.4,1.61,12.1,23.3
+Sector Health All 10,IDXX,2.09,-100.0,-2.41,141.9,100.0
+Sector Health Brazilian 10,BLAU3,26.33,36.3,2.4,12.0,32.4
+Sector Health Brazilian 10,FLRY3,26.33,2.1,1.74,13.8,33.9
+Sector Health Brazilian 10,PNVL3,22.09,59.2,3.18,14.8,37.8
+Sector Health Brazilian 10,RDOR3,16.1,58.8,2.03,26.6,61.9
+Sector Health Brazilian 10,RADL3,9.14,-5.9,0.21,23.6,56.5
 Sector Health International 10,NVS,28.61,468.0,2.65,72.6,75.1
 Sector Health International 10,VRTX,28.61,188.2,2.31,62.6,61.0
 Sector Health International 10,PFE,26.54,35.4,1.61,12.1,23.3
@@ -2045,80 +2104,106 @@ Kelly International 10,BBD,10.26,9.3,2.42,5.3,19.4
 Kelly International 10,ABEV,9.35,3.7,1.51,2.6,7.0
 Kelly International 10,AMAT,8.65,-98.9,-0.72,120.6,100.0
 Kelly International 10,ALB,4.84,-92.8,-0.44,89.9,99.8
-Sector Technology All 20,KLAC,16.67,11.0,0.99,117.7,100.0
-Sector Technology All 20,INTC,15.62,141.8,2.1,125.4,100.0
-Sector Technology All 20,SAP,15.61,22.0,1.82,75.8,88.1
-Sector Technology All 20,ASML,15.52,40.0,1.19,147.6,100.0
-Sector Technology All 20,AMAT,14.04,-98.9,-0.72,120.6,100.0
-Sector Technology All 20,TSM,13.96,-77.9,1.35,155.5,100.0
-Sector Technology All 20,ADI,4.4,-100.0,-2.11,147.4,100.0
-Sector Technology All 20,LRCX,4.19,-100.0,-1.18,139.8,100.0
-Sector Technology International 20,KLAC,16.67,11.0,0.99,117.7,100.0
-Sector Technology International 20,INTC,15.62,141.8,2.1,125.4,100.0
-Sector Technology International 20,SAP,15.61,22.0,1.82,75.8,88.1
-Sector Technology International 20,ASML,15.52,40.0,1.19,147.6,100.0
-Sector Technology International 20,AMAT,14.04,-98.9,-0.72,120.6,100.0
-Sector Technology International 20,TSM,13.96,-77.9,1.35,155.5,100.0
-Sector Technology International 20,ADI,4.4,-100.0,-2.11,147.4,100.0
-Sector Technology International 20,LRCX,4.19,-100.0,-1.18,139.8,100.0
-Sector Finances All 20,BPAC11,18.06,260.0,2.69,43.5,76.4
-Sector Finances All 20,PYPL,18.06,207.7,2.65,27.3,32.2
-Sector Finances All 20,GS,13.57,-100.0,-2.01,128.8,100.0
-Sector Finances All 20,BBD,9.72,9.3,2.42,5.3,19.4
-Sector Finances All 20,SCHW,8.95,225.2,3.34,33.0,71.4
-Sector Finances All 20,MS,8.95,121.4,1.74,104.7,95.4
-Sector Finances All 20,ITSA4,8.95,18.4,2.2,10.4,28.8
-Sector Finances All 20,BLK,8.95,-10.7,1.55,86.9,90.8
-Sector Finances Brazilian 20,ITSA4,40.06,18.4,2.2,10.4,28.8
-Sector Finances Brazilian 20,BPAC11,19.88,260.0,2.69,43.5,76.4
+Sector Technology All 20,SAP,15.02,22.0,1.82,75.8,88.1
+Sector Technology All 20,ADI,13.57,-100.0,-2.11,147.4,100.0
+Sector Technology All 20,TSM,13.41,-77.9,1.35,155.5,100.0
+Sector Technology All 20,AMAT,9.86,-98.9,-0.72,120.6,100.0
+Sector Technology All 20,KLAC,8.91,11.0,0.99,117.7,100.0
+Sector Technology All 20,INTC,8.86,141.8,2.1,125.4,100.0
+Sector Technology All 20,AMT,8.83,238.2,2.17,131.7,100.0
+Sector Technology All 20,ASML,8.79,40.0,1.19,147.6,100.0
+Sector Technology All 20,LRCX,7.47,-100.0,-1.18,139.8,100.0
+Sector Technology All 20,INTB3,5.29,13.7,1.82,20.3,38.9
+Sector Technology Brazilian 20,INTB3,100.0,13.7,1.82,20.3,38.9
+Sector Technology International 20,SAP,16.3,22.0,1.82,75.8,88.1
+Sector Technology International 20,TSM,14.66,-77.9,1.35,155.5,100.0
+Sector Technology International 20,KLAC,13.23,11.0,0.99,117.7,100.0
+Sector Technology International 20,AMAT,12.99,-98.9,-0.72,120.6,100.0
+Sector Technology International 20,INTC,12.09,141.8,2.1,125.4,100.0
+Sector Technology International 20,ASML,12.0,40.0,1.19,147.6,100.0
+Sector Technology International 20,AMT,11.93,238.2,2.17,131.7,100.0
+Sector Technology International 20,LRCX,3.95,-100.0,-1.18,139.8,100.0
+Sector Technology International 20,ADI,2.86,-100.0,-2.11,147.4,100.0
+Sector Finances All 20,BPAC11,18.27,260.0,2.69,43.5,76.4
+Sector Finances All 20,PYPL,18.27,207.7,2.65,27.3,32.2
+Sector Finances All 20,GS,12.79,-100.0,-2.01,128.8,100.0
+Sector Finances All 20,WIZC3,9.22,17.0,2.23,8.4,29.3
+Sector Finances All 20,BBD,7.78,9.3,2.42,5.3,19.4
+Sector Finances All 20,SCHW,7.16,225.2,3.34,33.0,71.4
+Sector Finances All 20,MS,7.16,121.4,1.74,104.7,95.4
+Sector Finances All 20,ITSA4,7.16,18.4,2.2,10.4,28.8
+Sector Finances All 20,BLK,7.16,-10.7,1.55,86.9,90.8
+Sector Finances Brazilian 20,WIZC3,30.59,17.0,2.23,8.4,29.3
+Sector Finances Brazilian 20,ITSA4,30.59,18.4,2.2,10.4,28.8
+Sector Finances Brazilian 20,BPAC11,8.22,260.0,2.69,43.5,76.4
 Sector Finances International 20,SCHW,16.67,225.2,3.34,33.0,71.4
 Sector Finances International 20,MS,16.67,121.4,1.74,104.7,95.4
 Sector Finances International 20,BBD,16.67,9.3,2.42,5.3,19.4
 Sector Finances International 20,BLK,16.67,-10.7,1.55,86.9,90.8
 Sector Finances International 20,GS,16.67,-100.0,-2.01,128.8,100.0
 Sector Finances International 20,PYPL,16.67,207.7,2.65,27.3,32.2
-Sector Energy All 20,CIG,11.41,3.0,1.4,2.2,6.2
-Sector Energy All 20,TAEE3,11.41,4.8,0.68,7.6,19.1
-Sector Energy All 20,CPFE3,11.41,8.1,0.54,28.7,55.3
-Sector Energy All 20,PBR,10.83,5.0,0.57,16.7,56.2
-Sector Energy All 20,ENEV3,6.88,55.9,2.37,18.2,38.5
-Sector Energy All 20,EQTL3,4.57,97.7,2.76,40.2,72.7
-Sector Energy All 20,SLB,3.54,81.8,1.58,109.9,100.0
-Sector Energy All 20,XOM,2.75,130.6,2.14,79.8,99.0
-Sector Energy All 20,OXY,1.56,14.0,0.76,58.6,92.5
-Sector Energy All 20,AEP,1.18,85.4,1.58,59.6,91.7
-Sector Energy All 20,ALUP3,0.23,38.7,2.43,13.7,27.8
-Sector Energy Brazilian 20,TAEE3,17.34,4.8,0.68,7.6,19.1
-Sector Energy Brazilian 20,ALUP3,12.56,38.7,2.43,13.7,27.8
-Sector Energy Brazilian 20,ENEV3,5.33,55.9,2.37,18.2,38.5
-Sector Energy Brazilian 20,CPFE3,4.54,8.1,0.54,28.7,55.3
-Sector Energy Brazilian 20,EQTL3,3.78,97.7,2.76,40.2,72.7
+Sector Energy All 20,INTB3,9.79,13.7,1.82,20.3,38.9
+Sector Energy All 20,CIG,9.79,3.0,1.4,2.2,6.2
+Sector Energy All 20,TAEE3,9.79,4.8,0.68,7.6,19.1
+Sector Energy All 20,PBR,9.79,5.0,0.57,16.7,56.2
+Sector Energy All 20,CPFE3,9.44,8.1,0.54,28.7,55.3
+Sector Energy All 20,RECV3,7.38,12.9,1.1,10.6,24.2
+Sector Energy All 20,ENEV3,4.82,55.9,2.37,18.2,38.5
+Sector Energy All 20,EQTL3,3.2,97.7,2.76,40.2,72.7
+Sector Energy All 20,SLB,2.37,81.8,1.58,109.9,100.0
+Sector Energy All 20,XOM,2.13,130.6,2.14,79.8,99.0
+Sector Energy All 20,OXY,1.09,14.0,0.76,58.6,92.5
+Sector Energy All 20,AEP,0.87,85.4,1.58,59.6,91.7
+Sector Energy All 20,ALUP3,0.2,38.7,2.43,13.7,27.8
+Sector Energy Brazilian 20,ALUP3,14.29,38.7,2.43,13.7,27.8
+Sector Energy Brazilian 20,TAEE3,14.24,4.8,0.68,7.6,19.1
+Sector Energy Brazilian 20,INTB3,10.71,13.7,1.82,20.3,38.9
+Sector Energy Brazilian 20,CPFE3,8.15,8.1,0.54,28.7,55.3
+Sector Energy Brazilian 20,RECV3,5.04,12.9,1.1,10.6,24.2
+Sector Energy Brazilian 20,ENEV3,2.86,55.9,2.37,18.2,38.5
+Sector Energy Brazilian 20,EQTL3,1.83,97.7,2.76,40.2,72.7
 Sector Energy International 20,CIG,24.48,3.0,1.4,2.2,6.2
 Sector Energy International 20,SLB,19.66,81.8,1.58,109.9,100.0
 Sector Energy International 20,PBR,17.89,5.0,0.57,16.7,56.2
 Sector Energy International 20,XOM,15.9,130.6,2.14,79.8,99.0
 Sector Energy International 20,OXY,12.0,14.0,0.76,58.6,92.5
 Sector Energy International 20,AEP,10.07,85.4,1.58,59.6,91.7
-Sector Consumer All 20,KO,19.0,37.1,3.16,26.5,25.9
-Sector Consumer All 20,ABEV3,19.0,24.5,2.17,9.2,20.7
-Sector Consumer All 20,ABEV,19.0,3.7,1.51,2.6,7.0
-Sector Consumer All 20,MGLU3,19.0,12.1,0.98,20.8,46.6
-Sector Consumer All 20,LEVE3,14.29,65.4,2.42,24.4,51.8
-Sector Consumer All 20,CMG,6.19,119.5,2.28,27.2,57.2
-Sector Consumer All 20,TJX,3.53,94.6,1.66,108.0,99.6
-Sector Consumer Brazilian 20,LEVE3,33.33,65.4,2.42,24.4,51.8
-Sector Consumer Brazilian 20,ABEV3,33.33,24.5,2.17,9.2,20.7
-Sector Consumer Brazilian 20,MGLU3,33.33,12.1,0.98,20.8,46.6
-Sector Consumer International 20,KO,30.37,37.1,3.16,26.5,25.9
-Sector Consumer International 20,ABEV,30.37,3.7,1.51,2.6,7.0
-Sector Consumer International 20,CMG,24.64,119.5,2.28,27.2,57.2
-Sector Consumer International 20,TJX,14.62,94.6,1.66,108.0,99.6
-Sector Health All 20,NVS,24.6,468.0,2.65,72.6,75.1
-Sector Health All 20,VRTX,24.6,188.2,2.31,62.6,61.0
-Sector Health All 20,RADL3,24.6,-5.9,0.21,23.6,56.5
-Sector Health All 20,PFE,16.7,35.4,1.61,12.1,23.3
-Sector Health All 20,IDXX,9.5,-100.0,-2.41,141.9,100.0
-Sector Health Brazilian 20,RADL3,100.0,-5.9,0.21,23.6,56.5
+Sector Consumer All 20,KO,13.11,37.1,3.16,26.5,25.9
+Sector Consumer All 20,CAML3,13.11,19.5,2.26,8.5,25.3
+Sector Consumer All 20,ABEV,13.11,3.7,1.51,2.6,7.0
+Sector Consumer All 20,SLCE3,13.11,0.6,1.2,11.2,21.8
+Sector Consumer All 20,MGLU3,13.11,12.1,0.98,20.8,46.6
+Sector Consumer All 20,ABEV3,13.05,24.5,2.17,9.2,20.7
+Sector Consumer All 20,LEVE3,7.19,65.4,2.42,24.4,51.8
+Sector Consumer All 20,YDUQ3,4.93,39.0,1.79,16.2,35.9
+Sector Consumer All 20,CMG,4.59,119.5,2.28,27.2,57.2
+Sector Consumer All 20,TJX,3.64,94.6,1.66,108.0,99.6
+Sector Consumer All 20,DIS,1.03,375.8,2.69,49.6,68.6
+Sector Consumer Brazilian 20,CAML3,19.76,19.5,2.26,8.5,25.3
+Sector Consumer Brazilian 20,ABEV3,19.76,24.5,2.17,9.2,20.7
+Sector Consumer Brazilian 20,SLCE3,19.76,0.6,1.2,11.2,21.8
+Sector Consumer Brazilian 20,MGLU3,19.76,12.1,0.98,20.8,46.6
+Sector Consumer Brazilian 20,LEVE3,14.09,65.4,2.42,24.4,51.8
+Sector Consumer Brazilian 20,YDUQ3,6.88,39.0,1.79,16.2,35.9
+Sector Consumer International 20,KO,24.46,37.1,3.16,26.5,25.9
+Sector Consumer International 20,ABEV,24.46,3.7,1.51,2.6,7.0
+Sector Consumer International 20,CMG,23.61,119.5,2.28,27.2,57.2
+Sector Consumer International 20,TJX,19.96,94.6,1.66,108.0,99.6
+Sector Consumer International 20,DIS,7.51,375.8,2.69,49.6,68.6
+Sector Health All 20,NVS,15.72,468.0,2.65,72.6,75.1
+Sector Health All 20,BLAU3,15.72,36.3,2.4,12.0,32.4
+Sector Health All 20,RDOR3,15.72,58.8,2.03,26.6,61.9
+Sector Health All 20,RADL3,15.72,-5.9,0.21,23.6,56.5
+Sector Health All 20,PNVL3,11.32,59.2,3.18,14.8,37.8
+Sector Health All 20,VRTX,11.32,188.2,2.31,62.6,61.0
+Sector Health All 20,FLRY3,6.2,2.1,1.74,13.8,33.9
+Sector Health All 20,PFE,6.2,35.4,1.61,12.1,23.3
+Sector Health All 20,IDXX,2.09,-100.0,-2.41,141.9,100.0
+Sector Health Brazilian 20,BLAU3,26.33,36.3,2.4,12.0,32.4
+Sector Health Brazilian 20,FLRY3,26.33,2.1,1.74,13.8,33.9
+Sector Health Brazilian 20,PNVL3,22.09,59.2,3.18,14.8,37.8
+Sector Health Brazilian 20,RDOR3,16.1,58.8,2.03,26.6,61.9
+Sector Health Brazilian 20,RADL3,9.14,-5.9,0.21,23.6,56.5
 Sector Health International 20,NVS,28.61,468.0,2.65,72.6,75.1
 Sector Health International 20,VRTX,28.61,188.2,2.31,62.6,61.0
 Sector Health International 20,PFE,26.54,35.4,1.61,12.1,23.3
